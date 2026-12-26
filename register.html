@@ -1,0 +1,553 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Đăng ký thành viên AZURE VIETNAM để nhận mã ưu đãi du lịch và lưu danh sách hành trình yêu thích." />
+  <title>Đăng Ký Thành Viên | AZURE VIETNAM</title>
+
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/pages.css" />
+</head>
+
+<body data-page="register" data-root="">
+  <div class="auth-page">
+    <aside class="auth-visual">
+      <img
+        src="assets/images/register/p1.jpg"
+        alt="Phố cổ Hội An Việt Nam"
+        class="auth-visual-bg"
+      />
+      <div class="auth-visual-overlay" aria-hidden="true"></div>
+
+      <div class="auth-visual-top">
+        <a href="index.html" class="brand-logo" aria-label="AZURE VIETNAM">
+          <span class="brand-mark" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+              <path d="M12 2L14.8 8.6L22 9.4L16.5 14L18.2 21L12 17.3L5.8 21L7.5 14L2 9.4L9.2 8.6L12 2Z" />
+            </svg>
+          </span>
+          <span class="brand-text">
+            <span class="brand-name" data-i18n="brand.name">AZURE VIETNAM</span>
+            <span class="brand-tagline" data-i18n="brand.tagline">Hành Trình Tinh Hoa</span>
+          </span>
+        </a>
+
+        <div class="auth-lang-pills" role="group" aria-label="Chọn ngôn ngữ">
+          <button type="button" class="auth-lang-btn lang-option is-active" data-lang="vi">VI</button>
+          <button type="button" class="auth-lang-btn lang-option" data-lang="en">EN</button>
+          <button type="button" class="auth-lang-btn lang-option" data-lang="zh">ZH</button>
+        </div>
+      </div>
+
+      <div class="auth-visual-bottom">
+        <span class="auth-quote-mark" aria-hidden="true">“</span>
+        <p class="auth-quote-text" data-i18n="auth.reg.quote">
+          Trở thành hội viên để mở khóa những đặc quyền nghỉ dưỡng, ưu đãi mùa du lịch và hành trình thiết kế riêng.
+        </p>
+        <p class="auth-quote-author" data-i18n="auth.reg.quoteAuthor">AZURE VIETNAM • Private Club</p>
+        <div class="auth-dots" aria-hidden="true">
+          <span class="auth-dot"></span>
+          <span class="auth-dot is-active"></span>
+          <span class="auth-dot"></span>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Form đăng ký -->
+    <main class="auth-form-panel">
+      <div class="auth-form-container">
+        <a href="index.html" class="auth-back-link" data-i18n="auth.backHome">← Về trang chủ</a>
+
+        <h1 class="auth-heading" data-i18n="auth.reg.title">Tạo Tài Khoản Mới</h1>
+        <p class="auth-subheading" data-i18n="auth.reg.subtitle">
+          Bắt đầu hành trình khám phá vẻ đẹp 3 miền Việt Nam cùng chúng tôi.
+        </p>
+
+        <form id="register-form" novalidate>
+          <div class="auth-field">
+            <label for="reg-fullname" class="auth-label" data-i18n="auth.reg.fullname">Họ và tên</label>
+            <div class="auth-input-wrap">
+              <svg class="auth-input-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2" /><circle cx="12" cy="7" r="4" /></svg>
+              <input
+                type="text"
+                id="reg-fullname"
+                name="fullname"
+                class="auth-input"
+                autocomplete="name"
+                data-i18n-placeholder="auth.reg.fullnamePh"
+                placeholder="Nguyễn Văn A"
+                required
+              />
+            </div>
+            <span id="reg-fullname-error" class="auth-field-error" role="alert"></span>
+          </div>
+
+          <div class="auth-field">
+            <label for="reg-email" class="auth-label" data-i18n="auth.emailLabel">Địa chỉ Email</label>
+            <div class="auth-input-wrap">
+              <svg class="auth-input-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" /><polyline points="22,6 12,13 2,6" /></svg>
+              <input
+                type="email"
+                id="reg-email"
+                name="email"
+                class="auth-input"
+                autocomplete="email"
+                placeholder="name@example.com"
+                required
+              />
+            </div>
+            <span id="reg-email-error" class="auth-field-error" role="alert"></span>
+          </div>
+
+          <div class="auth-field">
+            <label for="reg-phone" class="auth-label" data-i18n="auth.reg.phone">Số điện thoại</label>
+            <div class="auth-input-wrap">
+              <svg class="auth-input-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" /></svg>
+              <input
+                type="tel"
+                id="reg-phone"
+                name="phone"
+                class="auth-input"
+                autocomplete="tel"
+                placeholder="09xx xxx xxx"
+                required
+              />
+            </div>
+            <span id="reg-phone-error" class="auth-field-error" role="alert"></span>
+          </div>
+
+          <div class="auth-field">
+            <label for="reg-password" class="auth-label" data-i18n="auth.password">Mật khẩu</label>
+            <div class="auth-input-wrap">
+              <svg class="auth-input-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><rect x="3" y="11" width="18" height="11" rx="2" ry="2" /><path d="M7 11V7a5 5 0 0 1 10 0v4" /></svg>
+              <input
+                type="password"
+                id="reg-password"
+                name="password"
+                class="auth-input"
+                autocomplete="new-password"
+                data-i18n-placeholder="auth.reg.pwdPh"
+                placeholder="Tối thiểu 6 ký tự"
+                required
+              />
+              <button type="button" class="auth-eye-btn" data-toggle-password="reg-password" aria-label="Ẩn/hiện mật khẩu">
+                <svg class="eye-on" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z" /><circle cx="12" cy="12" r="3" /></svg>
+                <svg class="eye-off" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M17.94 17.94A10.07 10.07 0 0 1 12 20c-7 0-11-8-11-8a18.45 18.45 0 0 1 5.06-5.94M9.9 4.24A9.12 9.12 0 0 1 12 4c7 0 11 8 11 8a18.5 18.5 0 0 1-2.16 3.19m-6.72-1.07a3 3 0 1 1-4.24-4.24" /><line x1="1" y1="1" x2="23" y2="23" /></svg>
+              </button>
+            </div>
+            <span id="reg-password-error" class="auth-field-error" role="alert"></span>
+            <div class="pwd-strength" id="pwd-strength" data-level="0">
+              <div class="pwd-strength-bars" aria-hidden="true">
+                <span class="pwd-bar"></span>
+                <span class="pwd-bar"></span>
+                <span class="pwd-bar"></span>
+                <span class="pwd-bar"></span>
+              </div>
+              <span class="pwd-strength-text" id="pwd-strength-text" data-i18n="auth.pwd.hint">
+                Sử dụng chữ hoa, số và ký tự đặc biệt
+              </span>
+            </div>
+          </div>
+
+          <div class="auth-field">
+            <label for="reg-confirm-password" class="auth-label" data-i18n="auth.reg.confirmPwd">Xác nhận mật khẩu</label>
+            <div class="auth-input-wrap">
+              <svg class="auth-input-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><rect x="3" y="11" width="18" height="11" rx="2" ry="2" /><path d="M7 11V7a5 5 0 0 1 10 0v4" /></svg>
+              <input
+                type="password"
+                id="reg-confirm-password"
+                name="confirm_password"
+                class="auth-input"
+                autocomplete="new-password"
+                data-i18n-placeholder="auth.reg.confirmPwdPh"
+                placeholder="Nhập lại mật khẩu"
+                required
+              />
+              <button type="button" class="auth-eye-btn" data-toggle-password="reg-confirm-password" aria-label="Ẩn/hiện mật khẩu">
+                <svg class="eye-on" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z" /><circle cx="12" cy="12" r="3" /></svg>
+                <svg class="eye-off" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M17.94 17.94A10.07 10.07 0 0 1 12 20c-7 0-11-8-11-8a18.45 18.45 0 0 1 5.06-5.94M9.9 4.24A9.12 9.12 0 0 1 12 4c7 0 11 8 11 8a18.5 18.5 0 0 1-2.16 3.19m-6.72-1.07a3 3 0 1 1-4.24-4.24" /><line x1="1" y1="1" x2="23" y2="23" /></svg>
+              </button>
+            </div>
+            <span id="reg-confirm-error" class="auth-field-error" role="alert"></span>
+          </div>
+
+          <div class="auth-field">
+            <label class="auth-checkbox-label">
+              <input type="checkbox" id="reg-terms" name="terms" required />
+              <span data-i18n-html="auth.reg.terms">
+                Tôi đồng ý với <a href="policy.html#terms" class="auth-link">Điều khoản dịch vụ</a> và <a href="policy.html#privacy" class="auth-link">Chính sách bảo mật</a> của AZURE VIETNAM.
+              </span>
+            </label>
+            <span id="reg-terms-error" class="auth-field-error" role="alert"></span>
+          </div>
+
+          <div id="register-error-msg" class="form-error" style="display: none;"></div>
+
+          <button type="submit" id="btn-register-submit" class="btn btn-primary auth-submit-btn" data-i18n="nav.register">
+            Đăng ký
+          </button>
+        </form>
+
+        <p class="auth-switch-text" style="margin-top: 22px;">
+          <span data-i18n="auth.hasAccount">Đã có tài khoản?</span>
+          <a href="login.html" class="auth-link" data-i18n="auth.loginNow">Đăng nhập ngay</a>
+        </p>
+      </div>
+    </main>
+  </div>
+
+  <script src="js/lang.js"></script>
+  <script src="js/main.js"></script>
+  <script>
+    (function () {
+      'use strict';
+
+      if (typeof window.registerTranslations === 'function') {
+        window.registerTranslations({
+          vi: {
+            'auth.reg.pageTitle': 'Đăng Ký Thành Viên | AZURE VIETNAM',
+            'auth.backHome': '← Về trang chủ',
+            'auth.reg.quote': 'Trở thành hội viên để mở khóa những đặc quyền nghỉ dưỡng, ưu đãi mùa du lịch và hành trình thiết kế riêng.',
+            'auth.reg.quoteAuthor': 'AZURE VIETNAM • Private Club',
+            'auth.reg.title': 'Tạo Tài Khoản Mới',
+            'auth.reg.subtitle': 'Bắt đầu hành trình khám phá vẻ đẹp 3 miền Việt Nam cùng chúng tôi.',
+            'auth.reg.fullname': 'Họ và tên',
+            'auth.reg.fullnamePh': 'Nguyễn Văn A',
+            'auth.emailLabel': 'Địa chỉ Email',
+            'auth.reg.phone': 'Số điện thoại',
+            'auth.password': 'Mật khẩu',
+            'auth.reg.pwdPh': 'Tối thiểu 6 ký tự',
+            'auth.reg.confirmPwd': 'Xác nhận mật khẩu',
+            'auth.reg.confirmPwdPh': 'Nhập lại mật khẩu',
+            'auth.reg.terms': 'Tôi đồng ý với <a href="policy.html#terms" class="auth-link">Điều khoản dịch vụ</a> và <a href="policy.html#privacy" class="auth-link">Chính sách bảo mật</a> của AZURE VIETNAM.',
+            'auth.hasAccount': 'Đã có tài khoản?',
+            'auth.loginNow': 'Đăng nhập ngay',
+            'auth.pwd.hint': 'Sử dụng chữ hoa, số và ký tự đặc biệt',
+            'auth.pwd.weak': 'Độ mạnh: Yếu',
+            'auth.pwd.fair': 'Độ mạnh: Trung bình',
+            'auth.pwd.good': 'Độ mạnh: Khá tốt',
+            'auth.pwd.strong': 'Độ mạnh: Rất mạnh',
+            'auth.err.fullnameRequired': 'Vui lòng nhập họ và tên của bạn (ít nhất 2 ký tự).',
+            'auth.err.emailRequired': 'Vui lòng nhập địa chỉ email.',
+            'auth.err.emailInvalid': 'Địa chỉ email không đúng định dạng (VD: name@example.com).',
+            'auth.err.emailExists': 'Email này đã được đăng ký. Vui lòng dùng email khác hoặc đăng nhập.',
+            'auth.err.phoneRequired': 'Vui lòng nhập số điện thoại.',
+            'auth.err.phoneInvalid': 'Số điện thoại Việt Nam không hợp lệ (cần đủ 10 số, đầu 03/05/07/08/09 hoặc +84).',
+            'auth.err.phoneExists': 'Số điện thoại này đã được đăng ký. Vui lòng dùng số khác hoặc đăng nhập.',
+            'auth.err.pwdRequired': 'Vui lòng nhập mật khẩu.',
+            'auth.err.pwdShort': 'Mật khẩu phải có ít nhất 6 ký tự.',
+            'auth.err.confirmMismatch': 'Mật khẩu xác nhận không khớp.',
+            'auth.err.termsRequired': 'Vui lòng đồng ý với Điều khoản dịch vụ và Chính sách bảo mật.',
+            'auth.reg.successToast': 'Đăng ký thành công! Vui lòng đăng nhập.'
+          },
+          en: {
+            'auth.reg.pageTitle': 'Create Account | AZURE VIETNAM',
+            'auth.backHome': '← Back to Home',
+            'auth.reg.quote': 'Join our private club to unlock resort privileges, seasonal vouchers, and bespoke Vietnamese itineraries.',
+            'auth.reg.quoteAuthor': 'AZURE VIETNAM • Private Club',
+            'auth.reg.title': 'Create Your Account',
+            'auth.reg.subtitle': 'Begin your journey across Northern, Central, and Southern Vietnam.',
+            'auth.reg.fullname': 'Full Name',
+            'auth.reg.fullnamePh': 'John Doe',
+            'auth.emailLabel': 'Email Address',
+            'auth.reg.phone': 'Phone Number',
+            'auth.password': 'Password',
+            'auth.reg.pwdPh': 'Minimum 6 characters',
+            'auth.reg.confirmPwd': 'Confirm Password',
+            'auth.reg.confirmPwdPh': 'Re-enter your password',
+            'auth.reg.terms': 'I agree to AZURE VIETNAM’s <a href="policy.html#terms" class="auth-link">Terms of Service</a> and <a href="policy.html#privacy" class="auth-link">Privacy Policy</a>.',
+            'auth.hasAccount': 'Already have an account?',
+            'auth.loginNow': 'Sign in now',
+            'auth.pwd.hint': 'Use uppercase, numbers & symbols',
+            'auth.pwd.weak': 'Strength: Weak',
+            'auth.pwd.fair': 'Strength: Fair',
+            'auth.pwd.good': 'Strength: Good',
+            'auth.pwd.strong': 'Strength: Strong',
+            'auth.err.fullnameRequired': 'Please enter your full name (at least 2 characters).',
+            'auth.err.emailRequired': 'Please enter your email address.',
+            'auth.err.emailInvalid': 'Please enter a valid email address (e.g. name@example.com).',
+            'auth.err.emailExists': 'This email is already registered. Please sign in or use another email.',
+            'auth.err.phoneRequired': 'Please enter your phone number.',
+            'auth.err.phoneInvalid': 'Please enter a valid 10-digit Vietnamese phone number (03/05/07/08/09 or +84).',
+            'auth.err.phoneExists': 'This phone number is already registered. Please sign in or use another number.',
+            'auth.err.pwdRequired': 'Please enter a password.',
+            'auth.err.pwdShort': 'Password must be at least 6 characters long.',
+            'auth.err.confirmMismatch': 'Confirmation password does not match.',
+            'auth.err.termsRequired': 'Please agree to the Terms of Service and Privacy Policy.',
+            'auth.reg.successToast': 'Registration successful! Please sign in.'
+          },
+          zh: {
+            'auth.reg.pageTitle': '注册会员 | AZURE VIETNAM',
+            'auth.backHome': '← 返回首页',
+            'auth.reg.quote': '成为尊贵会员，解锁度假礼遇、季度专属优惠码以及私人定制越南行程。',
+            'auth.reg.quoteAuthor': 'AZURE VIETNAM • 尊享俱乐部',
+            'auth.reg.title': '创建新账号',
+            'auth.reg.subtitle': '与我们一同开启探索越南北中南三境的精彩旅程。',
+            'auth.reg.fullname': '姓名',
+            'auth.reg.fullnamePh': '请输入您的姓名',
+            'auth.emailLabel': '电子邮箱',
+            'auth.reg.phone': '手机号码',
+            'auth.password': '密码',
+            'auth.reg.pwdPh': '至少 6 位字符',
+            'auth.reg.confirmPwd': '确认密码',
+            'auth.reg.confirmPwdPh': '请再次输入密码',
+            'auth.reg.terms': '我已阅读并同意 AZURE VIETNAM 的 <a href="policy.html#terms" class="auth-link">服务条款</a> 与 <a href="policy.html#privacy" class="auth-link">隐私政策</a>。',
+            'auth.hasAccount': '已有账号？',
+            'auth.loginNow': '立即登录',
+            'auth.pwd.hint': '建议包含大写字母、数字和特殊符号',
+            'auth.pwd.weak': '密码强度：弱',
+            'auth.pwd.fair': '密码强度：一般',
+            'auth.pwd.good': '密码强度：良好',
+            'auth.pwd.strong': '密码强度：极强',
+            'auth.err.fullnameRequired': '请输入您的姓名（至少 2 个字符）。',
+            'auth.err.emailRequired': '请输入电子邮箱地址。',
+            'auth.err.emailInvalid': '电子邮箱格式不正确（例如：name@example.com）。',
+            'auth.err.emailExists': '该电子邮箱已被注册，请直接登录或更换其他邮箱。',
+            'auth.err.phoneRequired': '请输入手机号码。',
+            'auth.err.phoneInvalid': '请输入有效的10位越南手机号（03/05/07/08/09 或 +84 开头）。',
+            'auth.err.phoneExists': '该手机号码已被注册，请直接登录或更换其他号码。',
+            'auth.err.pwdRequired': '请输入密码。',
+            'auth.err.pwdShort': '密码长度至少为 6 位字符。',
+            'auth.err.confirmMismatch': '两次输入的密码不一致。',
+            'auth.err.termsRequired': '请勾选同意服务条款与隐私政策。',
+            'auth.reg.successToast': '注册成功！请登录您的账号。'
+          }
+        });
+      }
+
+      function syncTitle() {
+        if (typeof window.t === 'function') document.title = window.t('auth.reg.pageTitle', document.title);
+      }
+      syncTitle();
+      window.addEventListener('languageChanged', syncTitle);
+
+      document.querySelectorAll('[data-toggle-password]').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const input = document.getElementById(btn.dataset.togglePassword);
+          if (!input) return;
+          const isPassword = input.type === 'password';
+          input.type = isPassword ? 'text' : 'password';
+          btn.classList.toggle('is-visible', isPassword);
+        });
+      });
+
+      const pwdInput = document.getElementById('reg-password');
+      const strengthBox = document.getElementById('pwd-strength');
+      const strengthText = document.getElementById('pwd-strength-text');
+
+      function evaluateStrength(val) {
+        if (!val) return 0;
+        let score = 0;
+        if (val.length >= 6) score += 1;
+        if (val.length >= 8 && /[A-Z]/.test(val)) score += 1;
+        if (/\d/.test(val)) score += 1;
+        if (/[^A-Za-z0-9]/.test(val)) score += 1;
+        return Math.min(4, Math.max(1, score));
+      }
+
+      function renderStrength() {
+        if (!pwdInput || !strengthBox || !strengthText) return;
+        const level = evaluateStrength(pwdInput.value);
+        strengthBox.dataset.level = String(level);
+        const keyMap = ['auth.pwd.hint', 'auth.pwd.weak', 'auth.pwd.fair', 'auth.pwd.good', 'auth.pwd.strong'];
+        const key = keyMap[level];
+        strengthText.setAttribute('data-i18n', key);
+        if (typeof window.t === 'function') strengthText.textContent = window.t(key);
+      }
+
+      pwdInput?.addEventListener('input', renderStrength);
+      window.addEventListener('languageChanged', renderStrength);
+
+      const EMAIL_REGEX = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
+      const VN_PHONE_REGEX = /^(0|\+84|84)(3|5|7|8|9)\d{8}$/;
+      const USERS_STORAGE_KEY = 'azure_vietnam_users';
+      const PREFILL_KEY = 'azure_prefill_login';
+
+      function tr(key, fallback) {
+        return typeof window.t === 'function' ? window.t(key, fallback) : (fallback || key);
+      }
+
+      function normalizePhone(raw) {
+        const cleaned = String(raw || '').replace(/[\s.\-()]+/g, '');
+        if (!VN_PHONE_REGEX.test(cleaned)) return '';
+        if (cleaned.startsWith('+84')) return '0' + cleaned.slice(3);
+        if (cleaned.startsWith('84')) return '0' + cleaned.slice(2);
+        return cleaned;
+      }
+
+      function getSavedUsers() {
+        try {
+          const list = JSON.parse(sessionStorage.getItem(USERS_STORAGE_KEY) || '[]');
+          return Array.isArray(list) ? list : [];
+        } catch (e) {
+          return [];
+        }
+      }
+
+      function setFieldError(inputEl, errorEl, errKey) {
+        if (inputEl && inputEl.type !== 'checkbox') inputEl.classList.add('is-invalid');
+        if (errorEl) {
+          errorEl.dataset.errKey = errKey;
+          errorEl.textContent = tr(errKey);
+          errorEl.classList.add('is-visible');
+        }
+      }
+
+      function clearFieldError(inputEl, errorEl) {
+        if (inputEl && inputEl.type !== 'checkbox') inputEl.classList.remove('is-invalid');
+        if (errorEl) {
+          delete errorEl.dataset.errKey;
+          errorEl.textContent = '';
+          errorEl.classList.remove('is-visible');
+        }
+      }
+
+      const regForm = document.getElementById('register-form');
+      const fullnameInput = document.getElementById('reg-fullname');
+      const fullnameErr = document.getElementById('reg-fullname-error');
+      const emailInput = document.getElementById('reg-email');
+      const emailErr = document.getElementById('reg-email-error');
+      const phoneInput = document.getElementById('reg-phone');
+      const phoneErr = document.getElementById('reg-phone-error');
+      const pwdErr = document.getElementById('reg-password-error');
+      const confirmInput = document.getElementById('reg-confirm-password');
+      const confirmErr = document.getElementById('reg-confirm-error');
+      const termsInput = document.getElementById('reg-terms');
+      const termsErr = document.getElementById('reg-terms-error');
+      const regGlobalErr = document.getElementById('register-error-msg');
+
+      function refreshVisibleErrors() {
+        document.querySelectorAll('.auth-field-error.is-visible[data-err-key]').forEach((el) => {
+          el.textContent = tr(el.dataset.errKey);
+        });
+      }
+      window.addEventListener('languageChanged', refreshVisibleErrors);
+
+      [
+        [fullnameInput, fullnameErr],
+        [emailInput, emailErr],
+        [phoneInput, phoneErr],
+        [pwdInput, pwdErr],
+        [confirmInput, confirmErr]
+      ].forEach(([inp, err]) => {
+        inp?.addEventListener('input', () => {
+          clearFieldError(inp, err);
+          if (regGlobalErr) regGlobalErr.style.display = 'none';
+        });
+      });
+
+      termsInput?.addEventListener('change', () => {
+        clearFieldError(termsInput, termsErr);
+        if (regGlobalErr) regGlobalErr.style.display = 'none';
+      });
+
+      regForm?.addEventListener('submit', (e) => {
+        e.preventDefault();
+        clearFieldError(fullnameInput, fullnameErr);
+        clearFieldError(emailInput, emailErr);
+        clearFieldError(phoneInput, phoneErr);
+        clearFieldError(pwdInput, pwdErr);
+        clearFieldError(confirmInput, confirmErr);
+        clearFieldError(termsInput, termsErr);
+        if (regGlobalErr) regGlobalErr.style.display = 'none';
+
+        const fullname = (fullnameInput?.value || '').trim();
+        const email = (emailInput?.value || '').trim();
+        const rawPhone = (phoneInput?.value || '').trim();
+        const normalizedPhone = normalizePhone(rawPhone);
+        const password = pwdInput?.value || '';
+        const confirmPwd = confirmInput?.value || '';
+        const agreed = Boolean(termsInput?.checked);
+
+        if (fullnameInput) fullnameInput.value = fullname;
+        if (emailInput) emailInput.value = email;
+
+        let firstInvalid = null;
+
+        if (fullname.length < 2) {
+          setFieldError(fullnameInput, fullnameErr, 'auth.err.fullnameRequired');
+          firstInvalid = firstInvalid || fullnameInput;
+        }
+
+        if (!email) {
+          setFieldError(emailInput, emailErr, 'auth.err.emailRequired');
+          firstInvalid = firstInvalid || emailInput;
+        } else if (!EMAIL_REGEX.test(email)) {
+          setFieldError(emailInput, emailErr, 'auth.err.emailInvalid');
+          firstInvalid = firstInvalid || emailInput;
+        }
+
+        if (!rawPhone) {
+          setFieldError(phoneInput, phoneErr, 'auth.err.phoneRequired');
+          firstInvalid = firstInvalid || phoneInput;
+        } else if (!normalizedPhone) {
+          setFieldError(phoneInput, phoneErr, 'auth.err.phoneInvalid');
+          firstInvalid = firstInvalid || phoneInput;
+        }
+
+        if (!password) {
+          setFieldError(pwdInput, pwdErr, 'auth.err.pwdRequired');
+          firstInvalid = firstInvalid || pwdInput;
+        } else if (password.length < 6) {
+          setFieldError(pwdInput, pwdErr, 'auth.err.pwdShort');
+          firstInvalid = firstInvalid || pwdInput;
+        }
+
+        if (!confirmPwd || confirmPwd !== password) {
+          setFieldError(confirmInput, confirmErr, 'auth.err.confirmMismatch');
+          firstInvalid = firstInvalid || confirmInput;
+        }
+
+        if (!agreed) {
+          setFieldError(termsInput, termsErr, 'auth.err.termsRequired');
+          firstInvalid = firstInvalid || termsInput;
+        }
+
+        if (firstInvalid) {
+          firstInvalid.focus();
+          return;
+        }
+
+        const users = getSavedUsers();
+        const emailTaken = users.some((u) => String(u.email || '').toLowerCase() === email.toLowerCase());
+        if (emailTaken) {
+          setFieldError(emailInput, emailErr, 'auth.err.emailExists');
+          emailInput?.focus();
+          return;
+        }
+
+        const phoneTaken = users.some((u) => normalizePhone(u.phone) === normalizedPhone);
+        if (phoneTaken) {
+          setFieldError(phoneInput, phoneErr, 'auth.err.phoneExists');
+          phoneInput?.focus();
+          return;
+        }
+
+        users.push({
+          fullname,
+          email,
+          phone: normalizedPhone,
+          password,
+          createdAt: new Date().toISOString()
+        });
+        try {
+          sessionStorage.setItem(USERS_STORAGE_KEY, JSON.stringify(users));
+          sessionStorage.setItem(PREFILL_KEY, email);
+        } catch (err) {}
+
+        regForm.reset();
+        renderStrength();
+
+        if (typeof window.showToast === 'function') {
+          window.showToast(tr('auth.reg.successToast'), 'success', 2600);
+        }
+
+        setTimeout(() => {
+          window.location.href = 'login.html';
+        }, 900);
+      });
+    })();
+  </script>
+</body>
+</html>

@@ -1,0 +1,1315 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta
+    name="description"
+    content="AZURE VIETNAM — 5 hành trình du lịch Miền Bắc cùng tinh hoa ẩm thực, văn hóa nghìn năm và lễ hội đặc sắc xứ Bắc."
+  />
+  <title>Miền Bắc — Kỳ Quan Di Sản &amp; Hồn Xứ Bắc | AZURE VIETNAM</title>
+
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/pages.css" />
+</head>
+
+<body data-page="bac" data-root="">
+  <!-- Header -->
+  <header id="site-header" class="site-header header-transparent">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-logo" aria-label="AZURE VIETNAM">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 2L14.8 8.6L22 9.4L16.5 14L18.2 21L12 17.3L5.8 21L7.5 14L2 9.4L9.2 8.6L12 2Z" />
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name" data-i18n="brand.name">AZURE VIETNAM</span>
+          <span class="brand-tagline" data-i18n="brand.tagline">Hành Trình Tinh Hoa</span>
+        </span>
+      </a>
+
+      <nav class="header-nav" aria-label="Điều hướng chính">
+        <ul class="nav-list">
+          <li><a href="index.html" class="nav-link" data-nav="home" data-i18n="nav.home">Trang chủ</a></li>
+          <li><a href="mien-bac.html" class="nav-link" data-nav="bac" data-i18n="nav.north">Miền Bắc</a></li>
+          <li><a href="mien-trung.html" class="nav-link" data-nav="trung" data-i18n="nav.central">Miền Trung</a></li>
+          <li><a href="mien-nam.html" class="nav-link" data-nav="nam" data-i18n="nav.south">Miền Nam</a></li>
+          <li><a href="vouchers.html" class="nav-link" data-nav="vouchers" data-i18n="nav.vouchers">Ưu đãi</a></li>
+          <li><a href="contact.html" class="nav-link" data-nav="contact" data-i18n="nav.contact">Liên hệ</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <div class="lang-switcher" id="desktop-lang-switcher">
+          <button type="button" class="lang-trigger" aria-haspopup="listbox" aria-expanded="false" aria-label="Chọn ngôn ngữ">
+            <span data-lang-current-code>VI</span>
+            <svg class="lang-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline points="6 9 12 15 18 9" />
+            </svg>
+          </button>
+
+          <div class="lang-dropdown" role="listbox">
+            <button type="button" class="lang-option is-active" data-lang="vi">
+              <span class="lang-option-left"><span>Tiếng Việt</span></span>
+              <span class="lang-option-code">VI</span>
+            </button>
+            <button type="button" class="lang-option" data-lang="en">
+              <span class="lang-option-left"><span>English</span></span>
+              <span class="lang-option-code">EN</span>
+            </button>
+            <button type="button" class="lang-option" data-lang="zh">
+              <span class="lang-option-left"><span>简体中文</span></span>
+              <span class="lang-option-code">ZH</span>
+            </button>
+          </div>
+        </div>
+
+        <a href="cart.html" id="header-cart-link" class="header-cart-btn" data-i18n-aria="nav.cartAria" aria-label="Xem giỏ tour">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z" />
+            <line x1="3" y1="6" x2="21" y2="6" />
+            <path d="M16 10a4 4 0 0 1-8 0" />
+          </svg>
+          <span id="cart-count" class="cart-badge">0</span>
+        </a>
+
+        <a href="login.html" id="header-login-btn" class="btn btn-primary header-login-btn" data-i18n="nav.login">Đăng nhập</a>
+
+        <button type="button" id="mobile-menu-btn" class="hamburger-btn" aria-expanded="false" aria-controls="mobile-drawer" data-i18n-aria="nav.menuOpen" aria-label="Mở menu điều hướng">
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div id="mobile-drawer-overlay" class="mobile-drawer-overlay" aria-hidden="true"></div>
+  <aside id="mobile-drawer" class="mobile-drawer" aria-hidden="true" aria-label="Menu di động">
+    <div class="mobile-drawer-head">
+      <a href="index.html" class="brand-logo">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+            <path d="M12 2L14.8 8.6L22 9.4L16.5 14L18.2 21L12 17.3L5.8 21L7.5 14L2 9.4L9.2 8.6L12 2Z" />
+          </svg>
+        </span>
+        <span class="brand-name" data-i18n="brand.name">AZURE VIETNAM</span>
+      </a>
+      <button type="button" id="mobile-drawer-close" class="mobile-drawer-close" data-i18n-aria="nav.menuClose" aria-label="Đóng menu điều hướng">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+          <line x1="18" y1="6" x2="6" y2="18" />
+          <line x1="6" y1="6" x2="18" y2="18" />
+        </svg>
+      </button>
+    </div>
+
+    <ul class="mobile-nav-list">
+      <li><a href="index.html" class="mobile-nav-link" data-nav="home" data-i18n="nav.home">Trang chủ</a></li>
+      <li><a href="mien-bac.html" class="mobile-nav-link" data-nav="bac" data-i18n="nav.north">Miền Bắc</a></li>
+      <li><a href="mien-trung.html" class="mobile-nav-link" data-nav="trung" data-i18n="nav.central">Miền Trung</a></li>
+      <li><a href="mien-nam.html" class="mobile-nav-link" data-nav="nam" data-i18n="nav.south">Miền Nam</a></li>
+      <li><a href="vouchers.html" class="mobile-nav-link" data-nav="vouchers" data-i18n="nav.vouchers">Ưu đãi</a></li>
+      <li><a href="contact.html" class="mobile-nav-link" data-nav="contact" data-i18n="nav.contact">Liên hệ</a></li>
+    </ul>
+
+    <div class="mobile-drawer-footer">
+      <div class="mobile-lang-bar" role="group" aria-label="Chọn ngôn ngữ">
+        <button type="button" class="lang-option is-active" data-lang="vi">VI</button>
+        <button type="button" class="lang-option" data-lang="en">EN</button>
+        <button type="button" class="lang-option" data-lang="zh">ZH</button>
+      </div>
+      <a href="login.html" class="btn btn-primary" data-i18n="nav.login">Đăng nhập</a>
+    </div>
+  </aside>
+
+  <main>
+    <!-- Banner đầu trang -->
+    <section class="region-hero" id="region-hero">
+      <div class="region-hero-media">
+
+        <img
+          src="assets/images/mien-bac/p1.avif"
+          alt="Nghìn năm văn hiến"
+          class="region-hero-img"
+        />
+      </div>
+      <div class="region-hero-overlay" aria-hidden="true"></div>
+
+      <div class="container">
+        <div class="region-hero-content">
+          <nav class="breadcrumb" aria-label="Breadcrumb">
+            <a href="index.html" data-i18n="nav.home">Trang chủ</a>
+            <span class="breadcrumb-sep" aria-hidden="true">/</span>
+            <span class="breadcrumb-current" data-i18n="common.regionNorth">Miền Bắc</span>
+          </nav>
+
+          <h1 class="region-hero-title" data-i18n="bac.hero.title">
+            Miền Bắc — Kỳ Quan Di Sản &amp; Nghìn Năm Văn Hiến
+          </h1>
+
+          <p class="region-hero-quote" data-i18n="bac.hero.desc">
+            Hành trình chạm vào vịnh biển xanh ngọc, đỉnh mây Tây Bắc hùng vĩ, văn hóa Thăng Long nghìn năm và bản giao hưởng ẩm thực tinh tế bậc nhất Việt Nam.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Danh sách tour -->
+    <section class="section-padding" id="regional-tours-section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow" data-i18n="bac.tours.eyebrow">Tuyển Chọn Miền Bắc</span>
+          <h2 class="section-title" data-i18n-html="bac.tours.title">
+            5 Hành Trình <span class="text-italic-accent">Tinh Hoa Phương Bắc</span>
+          </h2>
+          <p class="section-subtitle" data-i18n="bac.tours.subtitle">
+            Những tuyến tour chọn lọc kết nối trọn vẹn kỳ quan vịnh biển, di sản kinh kỳ nghìn năm và núi non Tây Bắc hùng vĩ.
+          </p>
+        </div>
+
+        <div class="tour-grid" id="tour-list-container">
+
+          <article
+            class="tour-card reveal"
+            data-tour-id="tour-01"
+            data-region="bac"
+            data-price="6890000"
+            data-duration="3"
+            data-rating="4.9"
+            data-tour-name="Vịnh Hạ Long — Nghỉ Dưỡng Resort 5 Sao & Sun World Hạ Long"
+          >
+            <div class="tour-card-media">
+
+              <img src="assets/images/mien-bac/p2.avif" alt="Vịnh Hạ Long" class="tour-card-img" loading="lazy" />
+              <div class="tour-card-badges">
+                <span class="tour-badge-duration">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10" /><polyline points="12 6 12 12 16 14" /></svg>
+                  <span data-i18n="bac.t01.duration">3 Ngày 2 Đêm</span>
+                </span>
+                <span class="badge badge-gold" data-i18n="common.hotBadge">Nổi bật</span>
+              </div>
+              <button type="button" class="tour-wishlist-btn" data-wishlist-id="tour-01" data-i18n-aria="common.saveFavorite" aria-label="Lưu yêu thích">
+                <svg viewBox="0 0 24 24"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z" /></svg>
+              </button>
+            </div>
+
+            <div class="tour-card-body">
+              <div class="tour-card-meta">
+                <span class="tour-card-location">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" /><circle cx="12" cy="10" r="3" /></svg>
+                  <span data-i18n="bac.t01.location">Quảng Ninh • Miền Bắc</span>
+                </span>
+                <span class="tour-rating">
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" /></svg>
+                  4.9 <span class="tour-rating-count">(128)</span>
+                </span>
+              </div>
+
+              <h3 class="tour-card-title">
+                <a href="tours/tour-01.html" data-i18n="bac.t01.title">Vịnh Hạ Long — Nghỉ Dưỡng Resort 5 Sao &amp; Sun World Hạ Long</a>
+              </h3>
+              <p class="tour-card-desc" data-i18n="bac.t01.desc">
+                Nghỉ dưỡng biển đẳng cấp tại Oakwood Hạ Long Resort 5★ bên bờ Bãi Cháy, vui chơi trọn gói Sun World Hạ Long và du ngoạn vịnh di sản trên tàu 5 sao trong ngày.
+              </p>
+
+              <div class="tour-specs-box">
+                <span class="tour-spec-item">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10" /><path d="M12 8v4l3 3" /></svg>
+                  <span data-i18n="bac.t01.spec1">Khởi hành: Hà Nội</span>
+                </span>
+                <span class="tour-spec-item">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z" /></svg>
+                  <span data-i18n="bac.t01.spec2">Oakwood Hạ Long Resort 5★</span>
+                </span>
+              </div>
+
+              <div class="tour-card-tags">
+                <span class="tour-highlight-tag" data-i18n="bac.t01.tag1">Sun World Hạ Long</span>
+                <span class="tour-highlight-tag" data-i18n="bac.t01.tag2">Tàu vịnh 5 sao</span>
+              </div>
+
+              <div class="tour-card-footer">
+                <div class="tour-price-group">
+                  <span class="tour-price-label" data-i18n="common.fromPrice">Giá từ</span>
+                  <span class="tour-price-old">7.800.000đ</span>
+                  <span class="tour-price-current">6.890.000đ</span>
+                </div>
+                <div class="tour-card-actions">
+                  <a href="tours/tour-01.html" class="btn btn-outline tour-detail-btn" data-i18n="common.viewDetails">Xem chi tiết</a>
+                  <button type="button" class="tour-add-cart-btn btn-add-cart-quick btn-add-to-cart" data-tour-id="tour-01" data-price="6890000" data-i18n-aria="common.addToCart" aria-label="Thêm vào giỏ">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z" /><line x1="3" y1="6" x2="21" y2="6" /><line x1="12" y1="11" x2="12" y2="17" /><line x1="9" y1="14" x2="15" y2="14" /></svg>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article
+            class="tour-card reveal reveal-delay-1"
+            data-tour-id="tour-02"
+            data-region="bac"
+            data-price="5450000"
+            data-duration="3"
+            data-rating="4.8"
+            data-tour-name="Sapa — Săn Mây Đỉnh Fansipan & Bản Làng Tây Bắc"
+          >
+            <div class="tour-card-media">
+
+              <img src="assets/images/mien-bac/p3.avif" alt="Ruộng bậc thang Tây Bắc" class="tour-card-img" loading="lazy" />
+              <div class="tour-card-badges">
+                <span class="tour-badge-duration">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10" /><polyline points="12 6 12 12 16 14" /></svg>
+                  <span data-i18n="bac.t02.duration">3 Ngày 2 Đêm</span>
+                </span>
+              </div>
+              <button type="button" class="tour-wishlist-btn" data-wishlist-id="tour-02" data-i18n-aria="common.saveFavorite" aria-label="Lưu yêu thích">
+                <svg viewBox="0 0 24 24"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z" /></svg>
+              </button>
+            </div>
+
+            <div class="tour-card-body">
+              <div class="tour-card-meta">
+                <span class="tour-card-location">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" /><circle cx="12" cy="10" r="3" /></svg>
+                  <span data-i18n="bac.t02.location">Lào Cai • Miền Bắc</span>
+                </span>
+                <span class="tour-rating">
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" /></svg>
+                  4.8 <span class="tour-rating-count">(156)</span>
+                </span>
+              </div>
+
+              <h3 class="tour-card-title">
+                <a href="tours/tour-02.html" data-i18n="bac.t02.title">Sapa — Săn Mây Đỉnh Fansipan &amp; Bản Làng Tây Bắc</a>
+              </h3>
+              <p class="tour-card-desc" data-i18n="bac.t02.desc">
+                Chinh phục đỉnh Fansipan 3.143m bằng cáp treo xuyên mây, dạo bước bản Cát Cát – Tả Van, ngắm thung lũng Mường Hoa và thư giãn tắm lá thuốc cổ truyền Dao Đỏ.
+              </p>
+
+              <div class="tour-specs-box">
+                <span class="tour-spec-item">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10" /><path d="M12 8v4l3 3" /></svg>
+                  <span data-i18n="bac.t02.spec1">Khởi hành: Hà Nội</span>
+                </span>
+                <span class="tour-spec-item">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z" /></svg>
+                  <span data-i18n="bac.t02.spec2">Hotel de la Coupole — MGallery 5★</span>
+                </span>
+              </div>
+
+              <div class="tour-card-tags">
+                <span class="tour-highlight-tag" data-i18n="bac.t02.tag1">Cáp treo Fansipan</span>
+                <span class="tour-highlight-tag" data-i18n="bac.t02.tag2">Tắm lá Dao Đỏ</span>
+              </div>
+
+              <div class="tour-card-footer">
+                <div class="tour-price-group">
+                  <span class="tour-price-label" data-i18n="common.fromPrice">Giá từ</span>
+                  <span class="tour-price-old">6.200.000đ</span>
+                  <span class="tour-price-current">5.450.000đ</span>
+                </div>
+                <div class="tour-card-actions">
+                  <a href="tours/tour-02.html" class="btn btn-outline tour-detail-btn" data-i18n="common.viewDetails">Xem chi tiết</a>
+                  <button type="button" class="tour-add-cart-btn btn-add-cart-quick btn-add-to-cart" data-tour-id="tour-02" data-price="5450000" data-i18n-aria="common.addToCart" aria-label="Thêm vào giỏ">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z" /><line x1="3" y1="6" x2="21" y2="6" /><line x1="12" y1="11" x2="12" y2="17" /><line x1="9" y1="14" x2="15" y2="14" /></svg>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article
+            class="tour-card reveal reveal-delay-2"
+            data-tour-id="tour-03"
+            data-region="bac"
+            data-price="3890000"
+            data-duration="2"
+            data-rating="4.9"
+            data-tour-name="Ninh Bình — Di Sản Tràng An, Cố Đô Hoa Lư & Hang Múa"
+          >
+            <div class="tour-card-media">
+
+              <img src="assets/images/mien-bac/p4.avif" alt="Tràng An" class="tour-card-img" loading="lazy" />
+              <div class="tour-card-badges">
+                <span class="tour-badge-duration">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10" /><polyline points="12 6 12 12 16 14" /></svg>
+                  <span data-i18n="bac.t03.duration">2 Ngày 1 Đêm</span>
+                </span>
+              </div>
+              <button type="button" class="tour-wishlist-btn" data-wishlist-id="tour-03" data-i18n-aria="common.saveFavorite" aria-label="Lưu yêu thích">
+                <svg viewBox="0 0 24 24"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z" /></svg>
+              </button>
+            </div>
+
+            <div class="tour-card-body">
+              <div class="tour-card-meta">
+                <span class="tour-card-location">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" /><circle cx="12" cy="10" r="3" /></svg>
+                  <span data-i18n="bac.t03.location">Ninh Bình • Miền Bắc</span>
+                </span>
+                <span class="tour-rating">
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" /></svg>
+                  4.9 <span class="tour-rating-count">(189)</span>
+                </span>
+              </div>
+
+              <h3 class="tour-card-title">
+                <a href="tours/tour-03.html" data-i18n="bac.t03.title">Ninh Bình — Di Sản Tràng An, Cố Đô Hoa Lư &amp; Hang Múa</a>
+              </h3>
+              <p class="tour-card-desc" data-i18n="bac.t03.desc">
+                Ngồi thuyền nan xuyên thủy động Tràng An, thăm Cố đô Hoa Lư và Chùa Bái Đính, chinh phục đỉnh Ngọa Long Hang Múa và nghỉ dưỡng tại Emeralda Resort Ninh Bình 5★.
+              </p>
+
+              <div class="tour-specs-box">
+                <span class="tour-spec-item">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10" /><path d="M12 8v4l3 3" /></svg>
+                  <span data-i18n="bac.t03.spec1">Khởi hành: Hà Nội</span>
+                </span>
+                <span class="tour-spec-item">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z" /></svg>
+                  <span data-i18n="bac.t03.spec2">Emeralda Resort Ninh Bình 5★</span>
+                </span>
+              </div>
+
+              <div class="tour-card-tags">
+                <span class="tour-highlight-tag" data-i18n="bac.t03.tag1">Thuyền nan Tràng An</span>
+                <span class="tour-highlight-tag" data-i18n="bac.t03.tag2">Đỉnh Hang Múa</span>
+              </div>
+
+              <div class="tour-card-footer">
+                <div class="tour-price-group">
+                  <span class="tour-price-label" data-i18n="common.fromPrice">Giá từ</span>
+                  <span class="tour-price-old">4.500.000đ</span>
+                  <span class="tour-price-current">3.890.000đ</span>
+                </div>
+                <div class="tour-card-actions">
+                  <a href="tours/tour-03.html" class="btn btn-outline tour-detail-btn" data-i18n="common.viewDetails">Xem chi tiết</a>
+                  <button type="button" class="tour-add-cart-btn btn-add-cart-quick btn-add-to-cart" data-tour-id="tour-03" data-price="3890000" data-i18n-aria="common.addToCart" aria-label="Thêm vào giỏ">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z" /><line x1="3" y1="6" x2="21" y2="6" /><line x1="12" y1="11" x2="12" y2="17" /><line x1="9" y1="14" x2="15" y2="14" /></svg>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article
+            class="tour-card reveal"
+            data-tour-id="tour-04"
+            data-region="bac"
+            data-price="7690000"
+            data-duration="4"
+            data-rating="5.0"
+            data-tour-name="Hà Giang — Cao Nguyên Đá Đồng Văn, Đèo Mã Pí Lèng & Sông Nho Quế"
+          >
+            <div class="tour-card-media">
+
+              <img src="assets/images/mien-bac/p5.avif" alt="Sông Nho Quế Hà Giang" class="tour-card-img" loading="lazy" />
+              <div class="tour-card-badges">
+                <span class="tour-badge-duration">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10" /><polyline points="12 6 12 12 16 14" /></svg>
+                  <span data-i18n="bac.t04.duration">4 Ngày 3 Đêm</span>
+                </span>
+                <span class="badge badge-gold" data-i18n="common.hotBadge">Nổi bật</span>
+              </div>
+              <button type="button" class="tour-wishlist-btn" data-wishlist-id="tour-04" data-i18n-aria="common.saveFavorite" aria-label="Lưu yêu thích">
+                <svg viewBox="0 0 24 24"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z" /></svg>
+              </button>
+            </div>
+
+            <div class="tour-card-body">
+              <div class="tour-card-meta">
+                <span class="tour-card-location">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" /><circle cx="12" cy="10" r="3" /></svg>
+                  <span data-i18n="bac.t04.location">Hà Giang • Miền Bắc</span>
+                </span>
+                <span class="tour-rating">
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" /></svg>
+                  5.0 <span class="tour-rating-count">(236)</span>
+                </span>
+              </div>
+
+              <h3 class="tour-card-title">
+                <a href="tours/tour-04.html" data-i18n="bac.t04.title">Hà Giang — Cao Nguyên Đá Đồng Văn, Đèo Mã Pí Lèng &amp; Sông Nho Quế</a>
+              </h3>
+              <p class="tour-card-desc" data-i18n="bac.t04.desc">
+                Chinh phục đèo Mã Pí Lèng, du thuyền sông Nho Quế qua hẻm vực Tu Sản, thăm Cột cờ Lũng Cú, làng Lô Lô Chải và lưu trú trọn 3 đêm tại H'mong Village Resort Hà Giang 4★.
+              </p>
+
+              <div class="tour-specs-box">
+                <span class="tour-spec-item">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10" /><path d="M12 8v4l3 3" /></svg>
+                  <span data-i18n="bac.t04.spec1">Khởi hành: Hà Nội</span>
+                </span>
+                <span class="tour-spec-item">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z" /></svg>
+                  <span data-i18n="bac.t04.spec2">H'mong Village Resort Hà Giang 4★</span>
+                </span>
+              </div>
+
+              <div class="tour-card-tags">
+                <span class="tour-highlight-tag" data-i18n="bac.t04.tag1">Hẻm vực Tu Sản</span>
+                <span class="tour-highlight-tag" data-i18n="bac.t04.tag2">Làng Lô Lô Chải</span>
+              </div>
+
+              <div class="tour-card-footer">
+                <div class="tour-price-group">
+                  <span class="tour-price-label" data-i18n="common.fromPrice">Giá từ</span>
+                  <span class="tour-price-old">8.690.000đ</span>
+                  <span class="tour-price-current">7.690.000đ</span>
+                </div>
+                <div class="tour-card-actions">
+                  <a href="tours/tour-04.html" class="btn btn-outline tour-detail-btn" data-i18n="common.viewDetails">Xem chi tiết</a>
+                  <button type="button" class="tour-add-cart-btn btn-add-cart-quick btn-add-to-cart" data-tour-id="tour-04" data-price="7690000" data-i18n-aria="common.addToCart" aria-label="Thêm vào giỏ">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z" /><line x1="3" y1="6" x2="21" y2="6" /><line x1="12" y1="11" x2="12" y2="17" /><line x1="9" y1="14" x2="15" y2="14" /></svg>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article
+            class="tour-card reveal reveal-delay-1"
+            data-tour-id="tour-05"
+            data-region="bac"
+            data-price="21900000"
+            data-duration="7"
+            data-rating="4.9"
+            data-tour-name="Đại Hành Trình Miền Bắc — Hà Nội, Ninh Bình & Vịnh Hạ Long"
+          >
+            <div class="tour-card-media">
+
+              <img src="assets/images/mien-bac/p6.avif" alt="Phố cổ Hà Nội" class="tour-card-img" loading="lazy" />
+              <div class="tour-card-badges">
+                <span class="tour-badge-duration">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10" /><polyline points="12 6 12 12 16 14" /></svg>
+                  <span data-i18n="bac.t05.duration">7 Ngày 6 Đêm</span>
+                </span>
+                <span class="badge badge-gold" data-i18n="common.hotBadge">Nổi bật</span>
+              </div>
+              <button type="button" class="tour-wishlist-btn" data-wishlist-id="tour-05" data-i18n-aria="common.saveFavorite" aria-label="Lưu yêu thích">
+                <svg viewBox="0 0 24 24"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z" /></svg>
+              </button>
+            </div>
+
+            <div class="tour-card-body">
+              <div class="tour-card-meta">
+                <span class="tour-card-location">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" /><circle cx="12" cy="10" r="3" /></svg>
+                  <span data-i18n="bac.t05.location">Hà Nội • Ninh Bình • Hạ Long</span>
+                </span>
+                <span class="tour-rating">
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" /></svg>
+                  4.9 <span class="tour-rating-count">(152)</span>
+                </span>
+              </div>
+
+              <h3 class="tour-card-title">
+                <a href="tours/tour-05.html" data-i18n="bac.t05.title">Đại Hành Trình Miền Bắc — Hà Nội, Ninh Bình &amp; Vịnh Hạ Long</a>
+              </h3>
+              <p class="tour-card-desc" data-i18n="bac.t05.desc">
+                Trọn gói vé máy bay Vietnam Airlines khứ hồi từ TP.HCM, lưu trú cố định 6 đêm tại InterContinental Hanoi Westlake 5★ kết hợp Limousine VIP du ngoạn Tràng An, Vịnh Hạ Long và Bát Tràng.
+              </p>
+
+              <div class="tour-specs-box">
+                <span class="tour-spec-item">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10" /><path d="M12 8v4l3 3" /></svg>
+                  <span data-i18n="bac.t05.spec1">Khởi hành: TP. HCM</span>
+                </span>
+                <span class="tour-spec-item">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z" /></svg>
+                  <span data-i18n="bac.t05.spec2">InterContinental Hanoi Westlake 5★</span>
+                </span>
+              </div>
+
+              <div class="tour-card-tags">
+                <span class="tour-highlight-tag" data-i18n="bac.t05.tag1">Hoàng thành Thăng Long</span>
+                <span class="tour-highlight-tag" data-i18n="bac.t05.tag2">Làng gốm Bát Tràng</span>
+              </div>
+
+              <div class="tour-card-footer">
+                <div class="tour-price-group">
+                  <span class="tour-price-label" data-i18n="common.fromPrice">Giá từ</span>
+                  <span class="tour-price-old">24.500.000đ</span>
+                  <span class="tour-price-current">21.900.000đ</span>
+                </div>
+                <div class="tour-card-actions">
+                  <a href="tours/tour-05.html" class="btn btn-outline tour-detail-btn" data-i18n="common.viewDetails">Xem chi tiết</a>
+                  <button type="button" class="tour-add-cart-btn btn-add-cart-quick btn-add-to-cart" data-tour-id="tour-05" data-price="21900000" data-i18n-aria="common.addToCart" aria-label="Thêm vào giỏ">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z" /><line x1="3" y1="6" x2="21" y2="6" /><line x1="12" y1="11" x2="12" y2="17" /><line x1="9" y1="14" x2="15" y2="14" /></svg>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Ẩm thực -->
+    <section class="section-padding bg-tint" id="northern-cuisine">
+      <div class="container">
+        <div class="section-header text-center reveal">
+          <span class="section-eyebrow" data-i18n="bac.food.eyebrow">Bản Đồ Mỹ Vị Phương Bắc</span>
+          <h2 class="section-title" data-i18n-html="bac.food.title">
+            Tinh Hoa <span class="text-italic-accent">Ẩm Thực Miền Bắc</span>
+          </h2>
+          <p class="section-subtitle" data-i18n="bac.food.subtitle">
+            Không phô trương gia vị nồng gắt, ẩm thực xứ Bắc chinh phục thực khách quốc tế bằng sự thanh tao, chuẩn mực và chiều sâu hương vị trau chuốt qua hàng thế kỷ.
+          </p>
+        </div>
+
+        <div class="culinary-grid">
+          <article class="culinary-card reveal">
+            <div class="culinary-media">
+              <img src="assets/images/mien-bac/p7.jfif" alt="Phở bò Hà Nội cổ truyền" loading="lazy" />
+              <span class="culinary-origin" data-i18n="bac.food.m1Origin">Hà Nội</span>
+              <span class="culinary-num-badge" aria-hidden="true">01</span>
+            </div>
+            <div class="culinary-body">
+              <span class="culinary-flavor-tag" data-i18n="bac.food.m1Tag">Thanh tao • Thảo mộc</span>
+              <h3 class="culinary-title" data-i18n="bac.food.m1Title">Phở Bò Hà Nội</h3>
+              <p class="culinary-desc" data-i18n="bac.food.m1Desc">
+                Nước dùng trong vắt ninh xương ống suốt 12 giờ cùng gừng nướng, quế chi và hoa hồi, chan lên bánh phở mềm mượt và thịt bò thái mỏng dậy hương sương sớm phố cổ.
+              </p>
+              <div class="culinary-note" data-i18n="bac.food.m1Note">Thưởng thức trọn vị nhất vào bình minh tại phố cổ Hà Nội</div>
+            </div>
+          </article>
+
+          <article class="culinary-card reveal reveal-delay-1">
+            <div class="culinary-media">
+              <img src="assets/images/mien-bac/p8.jpg" alt="Chả cá Lã Vọng vàng ruộm" loading="lazy" />
+              <span class="culinary-origin" data-i18n="bac.food.m2Origin">Hà Nội</span>
+              <span class="culinary-num-badge" aria-hidden="true">02</span>
+            </div>
+            <div class="culinary-body">
+              <span class="culinary-flavor-tag" data-i18n="bac.food.m2Tag">Thơm nồng • Nghệ &amp; Thì là</span>
+              <h3 class="culinary-title" data-i18n="bac.food.m2Title">Chả Cá Lã Vọng</h3>
+              <p class="culinary-desc" data-i18n="bac.food.m2Desc">
+                Miếng cá lăng ngọt thịt ướp nghệ và riềng mẻ nướng vàng, đảo nóng xèo xèo trên chảo cùng thì là, hành hoa xanh mướt, dùng kèm bún rối và lạc rang bùi ngậy.
+              </p>
+              <div class="culinary-note" data-i18n="bac.food.m2Note">Tuyệt tác trăm năm được vinh danh trên bản đồ ẩm thực thế giới</div>
+            </div>
+          </article>
+
+          <article class="culinary-card reveal reveal-delay-2">
+            <div class="culinary-media">
+
+              <img src="assets/images/mien-bac/p9.jpg" alt="Bún chả than hoa" loading="lazy" />
+              <span class="culinary-origin" data-i18n="bac.food.m3Origin">Hà Nội</span>
+              <span class="culinary-num-badge" aria-hidden="true">03</span>
+            </div>
+            <div class="culinary-body">
+              <span class="culinary-flavor-tag" data-i18n="bac.food.m3Tag">Đậm đà • Khói than & Chua ngọt</span>
+              <h3 class="culinary-title" data-i18n="bac.food.m3Title">Bún Chả</h3>
+              <p class="culinary-desc" data-i18n="bac.food.m3Desc">
+                Đặc sản trưa Hà Nội kinh điển với thịt nướng than hoa thơm lừng ăn kèm bún tươi, rau sống và nước mắm đu đủ chua ngọt hài hòa.
+              </p>
+              <div class="culinary-note" data-i18n="bac.food.m3Note">Hành trình vị giác đường phố làm say lòng mọi du khách quốc tế</div>
+            </div>
+          </article>
+
+          <article class="culinary-card reveal reveal-delay-3">
+            <div class="culinary-media">
+
+              <img src="assets/images/mien-bac/p10.jpg" alt="Bánh đa cua Hải Phòng" loading="lazy" />
+              <span class="culinary-origin" data-i18n="bac.food.m4Origin">Hải Phòng</span>
+              <span class="culinary-num-badge" aria-hidden="true">04</span>
+            </div>
+            <div class="culinary-body">
+              <span class="culinary-flavor-tag" data-i18n="bac.food.m4Tag">Đậm đà • Gạch cua & Bánh đa đỏ</span>
+              <h3 class="culinary-title" data-i18n="bac.food.m4Title">Bánh Đa Cua Hải Phòng</h3>
+              <p class="culinary-desc" data-i18n="bac.food.m4Desc">
+                Đặc sản trứ danh đất Cảng với sợi bánh đa đỏ dẻo dai, nước dùng ngọt thanh từ cua đồng hòa quyện gạch cua béo ngậy, chả lá lốt, tôm, bề bề và rau muống giòn mát.
+              </p>
+              <div class="culinary-note" data-i18n="bac.food.m4Note">Hương vị biển cả và ẩm thực phố Cảng khó quên</div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Văn hóa và di sản -->
+    <section class="section-padding" id="northern-culture">
+      <div class="container">
+        <div class="section-header text-center reveal">
+          <span class="section-eyebrow" data-i18n="bac.culture.eyebrow">Chiều Sâu Di Sản Nghìn Năm</span>
+          <h2 class="section-title" data-i18n-html="bac.culture.title">
+            Văn Hóa <span class="text-italic-accent">Kinh Kỳ &amp; Vùng Cao</span>
+          </h2>
+          <p class="section-subtitle" data-i18n="bac.culture.subtitle">
+            Cái nôi của văn minh sông Hồng — nơi nghệ thuật dân gian độc bản, phố nghề trăm tuổi và sắc màu thổ cẩm vùng cao vẫn bừng sáng giữa đời sống đương đại.
+          </p>
+        </div>
+
+        <div class="culture-editorial-list">
+          <article class="culture-editorial-row reveal">
+            <div class="culture-media">
+
+              <img src="assets/images/mien-bac/p11.png" alt="Quan họ Bắc Ninh và dân ca Kinh Bắc" loading="lazy" />
+              <span class="culture-pillar-index">01 / HERITAGE</span>
+            </div>
+            <div class="culture-content">
+              <span class="culture-kicker" data-i18n="bac.culture.c1Kicker">Di Sản UNESCO • Kinh Bắc</span>
+              <h3 class="culture-title" data-i18n="bac.culture.c1Title">Quan Họ Bắc Ninh &amp; Dân Ca Kinh Bắc</h3>
+              <p class="culture-desc" data-i18n="bac.culture.c1Desc">
+                Lối hát giao duyên mượt mà giữa liền anh áo the khăn xếp và liền chị nón quai thao từ lâu đã trở thành biểu tượng văn hóa trọng nghĩa tình của vùng đồng bằng Bắc Bộ. Mỗi câu ca vang lên bên bến nước sân đình kèm miếng trầu cánh phượng đều gói trọn sự hiếu khách tao nhã của người Việt xưa.
+              </p>
+              <div class="culture-highlight-box">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <circle cx="12" cy="12" r="10" /><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76" />
+                </svg>
+                <span data-i18n-html="bac.culture.c1Note"><strong>Trải nghiệm gợi ý:</strong> Lắng nghe canh hát Quan họ mộc trên thuyền rồng hồ Vua Bà và thưởng trà sen truyền thống.</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="culture-editorial-row is-reversed reveal">
+            <div class="culture-media">
+
+              <img src="assets/images/mien-bac/p12.jpg" alt="Làng Gốm Cổ Truyền Bát Tràng" loading="lazy" />
+              <span class="culture-pillar-index">02 / HERITAGE</span>
+            </div>
+            <div class="culture-content">
+              <span class="culture-kicker" data-i18n="bac.culture.c2Kicker">Tinh Hoa Thủ Công • Gia Lâm – Hà Nội</span>
+              <h3 class="culture-title" data-i18n="bac.culture.c2Title">Làng Gốm Cổ Truyền Bát Tràng</h3>
+              <p class="culture-desc" data-i18n="bac.culture.c2Desc">
+                Hơn bảy thế kỷ giữ lửa bên bờ sông Hồng, Bát Tràng lưu giữ tinh hoa nghệ thuật gốm sứ Việt qua từng đường nét tạo hình thủ công và những bài men cổ độc đáo như men lam, men rạn, men ngọc. Mỗi tác phẩm là sự kết tinh hài hòa giữa đất, nước, lửa và bàn tay tài hoa của các thế hệ nghệ nhân.
+              </p>
+              <div class="culture-highlight-box">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <circle cx="12" cy="12" r="10" /><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76" />
+                </svg>
+                <span data-i18n-html="bac.culture.c2Note"><strong>Trải nghiệm gợi ý:</strong> Dạo bước giữa những con ngõ cổ rêu phong, tự tay vuốt nặn gốm trên bàn xoay và khám phá Bảo tàng Gốm Bát Tràng độc đáo.</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="culture-editorial-row reveal">
+            <div class="culture-media">
+
+              <img src="assets/images/mien-bac/p13.jpg" alt="Bản sắc vùng cao và phiên chợ thổ cẩm Tây Bắc" loading="lazy" />
+              <span class="culture-pillar-index">03 / HERITAGE</span>
+            </div>
+            <div class="culture-content">
+              <span class="culture-kicker" data-i18n="bac.culture.c3Kicker">Đa Sắc Tộc • Tây Bắc &amp; Đông Bắc</span>
+              <h3 class="culture-title" data-i18n="bac.culture.c3Title">Bản Sắc Vùng Cao &amp; Phiên Chợ Thổ Cẩm Tây Bắc</h3>
+              <p class="culture-desc" data-i18n="bac.culture.c3Desc">
+                Trên những sườn mây Sapa và cao nguyên đá Hà Giang, đồng bào H’Mông, Dao Đỏ, Tày, Lô Lô vẫn bền bỉ lưu giữ nếp nhà trình tường và nghệ thuật vẽ sáp ong nhuộm chàm kỳ công. Mỗi phiên chợ cuối tuần là một ngày hội của sắc váy thổ cẩm, tiếng khèn gọi bạn và những nụ cười hồn hậu giữa núi rừng.
+              </p>
+              <div class="culture-highlight-box">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <circle cx="12" cy="12" r="10" /><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76" />
+                </svg>
+                <span data-i18n-html="bac.culture.c3Note"><strong>Trải nghiệm gợi ý:</strong> Hòa mình vào phiên chợ sớm vùng cao Bắc Hà – Đồng Văn và học vẽ sáp ong trên vải lanh thủ công.</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Lễ hội -->
+    <section class="section-padding bg-tint" id="northern-festivals">
+      <div class="container">
+        <div class="section-header text-center reveal">
+          <span class="section-eyebrow" data-i18n="bac.fest.eyebrow">Mùa Trẩy Hội Xứ Bắc</span>
+          <h2 class="section-title" data-i18n-html="bac.fest.title">
+            Lễ Hội Truyền Thống <span class="text-italic-accent">Đặc Sắc Quanh Năm</span>
+          </h2>
+          <p class="section-subtitle" data-i18n="bac.fest.subtitle">
+            Hòa mình vào không khí linh thiêng, rực rỡ cờ hoa và những phong tục lâu đời làm nên sức hút kỳ diệu của du lịch văn hóa Miền Bắc.
+          </p>
+        </div>
+
+        <div class="festival-grid">
+          <article class="festival-card reveal">
+            <div class="festival-media">
+
+              <img src="assets/images/mien-bac/p14.webp" alt="Hội Lim Bắc Ninh mùa xuân" loading="lazy" />
+              <span class="festival-time-badge" data-i18n="bac.fest.f1Time">12 – 13 Tháng Giêng ÂL</span>
+            </div>
+            <div class="festival-body">
+              <span class="festival-location" data-i18n="bac.fest.f1Loc">Tiên Du • Bắc Ninh</span>
+              <h3 class="festival-title" data-i18n="bac.fest.f1Title">Hội Lim — Ngày Hội Dân Ca Quan Họ</h3>
+              <p class="festival-desc" data-i18n="bac.fest.f1Desc">
+                Lễ hội mùa xuân lớn nhất vùng Kinh Bắc, nơi hàng chục câu lạc bộ Quan họ hội tụ hát đối trên đồi Lim, dưới thuyền rồng và trong các canh hát đêm. Du khách còn được hòa mình vào các trò chơi dân gian như đánh đu, kéo co và dệt cửi truyền thống.
+              </p>
+            </div>
+          </article>
+
+          <article class="festival-card reveal reveal-delay-1">
+            <div class="festival-media">
+
+              <img src="assets/images/mien-bac/p15.jpg" alt="Lễ hội Chùa Hương trên dòng suối Yến" loading="lazy" />
+              <span class="festival-time-badge" data-i18n="bac.fest.f2Time">Tháng 1 – Tháng 3 ÂL</span>
+            </div>
+            <div class="festival-body">
+              <span class="festival-location" data-i18n="bac.fest.f2Loc">Mỹ Đức • Hà Nội</span>
+              <h3 class="festival-title" data-i18n="bac.fest.f2Title">Lễ Hội Chùa Hương — Hành Trình Về Miền Đất Phật</h3>
+              <p class="festival-desc" data-i18n="bac.fest.f2Desc">
+                Lễ hội kéo dài và đông vui bậc nhất cả nước. Du khách ngồi đò xuôi dòng suối Yến thơ mộng giữa núi non trùng điệp, vãn cảnh chùa Thiên Trù và hành hương lên động Hương Tích — nơi được mệnh danh là “Nam Thiên Đệ Nhất Động”.
+              </p>
+            </div>
+          </article>
+
+          <article class="festival-card reveal">
+            <div class="festival-media">
+              <img src="assets/images/mien-bac/p16.jpg" alt="Lễ hội Đền Hùng Phú Thọ" loading="lazy" />
+              <span class="festival-time-badge" data-i18n="bac.fest.f3Time">Mùng 10 Tháng 3 ÂL</span>
+            </div>
+            <div class="festival-body">
+              <span class="festival-location" data-i18n="bac.fest.f3Loc">Việt Trì • Phú Thọ</span>
+              <h3 class="festival-title" data-i18n="bac.fest.f3Title">Lễ Hội Đền Hùng — Giỗ Tổ Hùng Vương</h3>
+              <p class="festival-desc" data-i18n="bac.fest.f3Desc">
+                Quốc lễ thiêng liêng tôn vinh cội nguồn dân tộc Việt với nghi thức rước kiệu trang nghiêm trên núi Nghĩa Lĩnh, hội thi gói bánh chưng, giã bánh giầy và những làn điệu Hát Xoan cổ truyền đã được UNESCO ghi danh.
+              </p>
+            </div>
+          </article>
+
+          <article class="festival-card reveal reveal-delay-1">
+            <div class="festival-media">
+              <img src="assets/images/mien-bac/p17.jpg" alt="Lễ hội Hoa Tam Giác Mạch Hà Giang" loading="lazy" />
+              <span class="festival-time-badge" data-i18n="bac.fest.f4Time">Tháng 10 – Tháng 11</span>
+            </div>
+            <div class="festival-body">
+              <span class="festival-location" data-i18n="bac.fest.f4Loc">Đồng Văn • Hà Giang</span>
+              <h3 class="festival-title" data-i18n="bac.fest.f4Title">Lễ Hội Hoa Tam Giác Mạch &amp; Sắc Thu Cao Nguyên</h3>
+              <p class="festival-desc" data-i18n="bac.fest.f4Desc">
+                Khi những thung lũng đá xám Đồng Văn khoác lên tấm áo hồng tím dịu dàng của hoa tam giác mạch, cả cao nguyên rộn ràng với đêm hội khèn Mông, trình diễn trang phục dân tộc và thưởng thức bánh tam giác mạch nướng thơm lừng.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Chân trang -->
+  <div class="footer-wave from-tint" aria-hidden="true">
+    <svg viewBox="0 0 1440 84" preserveAspectRatio="none">
+      <path d="M0,48 C280,92 560,6 880,44 C1120,72 1300,30 1440,18 L1440,84 L0,84 Z" />
+    </svg>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container footer-main">
+      <div class="footer-grid">
+        <div>
+          <a href="index.html" class="brand-logo footer-brand-logo">
+            <span class="brand-mark" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <path d="M12 2L14.8 8.6L22 9.4L16.5 14L18.2 21L12 17.3L5.8 21L7.5 14L2 9.4L9.2 8.6L12 2Z" />
+              </svg>
+            </span>
+            <span class="brand-text">
+              <span class="brand-name" data-i18n="brand.name">AZURE VIETNAM</span>
+              <span class="brand-tagline" data-i18n="brand.tagline">Hành Trình Tinh Hoa</span>
+            </span>
+          </a>
+          <p class="footer-desc" data-i18n="footer.desc">
+            Kiến tạo những hành trình du lịch bản địa tinh tế, tôn vinh vẻ đẹp thiên nhiên, chiều sâu văn hóa và nghệ thuật ẩm thực Việt Nam.
+          </p>
+        </div>
+
+        <div>
+          <h3 class="footer-col-title" data-i18n="footer.colExplore">Khám Phá Miền Đất</h3>
+          <ul class="footer-links">
+            <li><a href="index.html" data-i18n="nav.home">Trang chủ</a></li>
+            <li><a href="mien-bac.html" data-i18n="nav.north">Miền Bắc</a></li>
+            <li><a href="mien-trung.html" data-i18n="nav.central">Miền Trung</a></li>
+            <li><a href="mien-nam.html" data-i18n="nav.south">Miền Nam</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-col-title" data-i18n="footer.colSupport">Hỗ Trợ Du Khách</h3>
+          <ul class="footer-links">
+
+            <li><a href="cart.html" data-i18n="footer.linkCart">Giỏ hành trình</a></li>
+            <li><a href="vouchers.html" data-i18n="footer.linkVouchers">Kho mã ưu đãi</a></li>
+            <li><a href="contact.html" data-i18n="footer.linkContact">Tư vấn riêng 24/7</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-col-title" data-i18n="footer.colContact">Kết Nối &amp; Bản Tin</h3>
+          <ul class="footer-contact-list">
+            <li class="footer-contact-item"><span data-i18n="footer.address">Tầng 12, Số 88 Đồng Khởi, Quận 1, TP. Hồ Chí Minh</span></li>
+            <li class="footer-contact-item"><span data-i18n="footer.phone">1900 6886 (08:00 – 22:00)</span></li>
+            <li class="footer-contact-item"><span data-i18n="footer.email">concierge@azurevietnam.vn</span></li>
+          </ul>
+          <form id="footer-newsletter-form" class="footer-newsletter" novalidate>
+            <input type="email" name="newsletter_email" data-i18n-placeholder="footer.newsletterPlaceholder" placeholder="Nhập email nhận ưu đãi riêng..." required />
+            <button type="submit" data-i18n="footer.newsletterBtn">Đăng ký</button>
+          </form>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <span data-i18n="footer.copyright">© 2026 AZURE VIETNAM. Bảo lưu mọi quyền.</span>
+        <div class="footer-legal-links">
+          <a href="policy.html#privacy" data-i18n="footer.privacy">Chính sách bảo mật</a>
+          <a href="policy.html#terms" data-i18n="footer.terms">Điều khoản dịch vụ</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <div id="music-pill" class="music-pill" role="region" aria-label="Trình phát nhạc nền">
+    <button type="button" id="music-toggle-btn" class="music-play-btn" aria-pressed="false" data-i18n-aria="music.toggleAria" aria-label="Phát hoặc tạm dừng nhạc nền">
+      <span class="music-pulse-dot" aria-hidden="true"></span>
+      <svg class="icon-play" viewBox="0 0 24 24" aria-hidden="true"><polygon points="6 4 20 12 6 20 6 4" /></svg>
+      <svg class="icon-pause" viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="4" width="4" height="16" rx="1" /><rect x="14" y="4" width="4" height="16" rx="1" /></svg>
+    </button>
+    <div class="music-eq" aria-hidden="true"><span class="eq-bar"></span><span class="eq-bar"></span><span class="eq-bar"></span></div>
+    <div class="music-info">
+      <span id="music-status-label" class="music-status-label" data-i18n="music.paused">Tạm dừng</span>
+      <div class="music-track-viewport">
+        <span id="music-track-title" class="music-track-title" data-i18n="music.track.bac">Âm Vang Miền Bắc — Hà Nội &amp; Vịnh Di Sản</span>
+      </div>
+    </div>
+    <div class="music-volume-wrap">
+      <svg class="music-volume-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+        <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5" />
+        <path d="M15.54 8.46a5 5 0 0 1 0 7.07" />
+      </svg>
+      <input type="range" id="music-volume-slider" class="music-volume-slider" min="0" max="1" step="0.01" value="0.45" data-i18n-aria="music.volumeAria" aria-label="Điều chỉnh âm lượng nhạc nền" />
+    </div>
+  </div>
+
+  <script src="js/lang.js"></script>
+  <script src="js/audio.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/cart.js"></script>
+
+  <script>
+    (function () {
+      'use strict';
+
+      /* Dữ liệu đa ngôn ngữ của trang */
+      if (typeof window.registerTranslations === 'function') {
+        window.registerTranslations({
+          vi: {
+            'bac.pageTitle': 'Miền Bắc — Kỳ Quan Di Sản & Hồn Xứ Bắc | AZURE VIETNAM',
+            'bac.hero.title': 'Miền Bắc — Kỳ Quan Di Sản & Nghìn Năm Văn Hiến',
+            'bac.hero.desc': 'Hành trình chạm vào vịnh biển xanh ngọc, đỉnh mây Tây Bắc hùng vĩ, văn hóa Thăng Long nghìn năm và bản giao hưởng ẩm thực tinh tế bậc nhất Việt Nam.',
+
+            'bac.tours.eyebrow': 'Tuyển Chọn Miền Bắc',
+            'bac.tours.title': '5 Hành Trình <span class="text-italic-accent">Tinh Hoa Phương Bắc</span>',
+            'bac.tours.subtitle': 'Những tuyến tour chọn lọc kết nối trọn vẹn kỳ quan vịnh biển, di sản kinh kỳ nghìn năm và núi non Tây Bắc hùng vĩ.',
+
+            'bac.t01.duration': '3 Ngày 2 Đêm',
+            'bac.t01.location': 'Quảng Ninh • Miền Bắc',
+            'bac.t01.title': 'Vịnh Hạ Long — Nghỉ Dưỡng Resort 5 Sao & Sun World Hạ Long',
+            'bac.t01.desc': 'Nghỉ dưỡng biển đẳng cấp tại Oakwood Hạ Long Resort 5★ bên bờ Bãi Cháy, vui chơi trọn gói Sun World Hạ Long và du ngoạn vịnh di sản trên tàu 5 sao trong ngày.',
+            'bac.t01.spec1': 'Khởi hành: Hà Nội',
+            'bac.t01.spec2': 'Oakwood Hạ Long Resort 5★',
+            'bac.t01.tag1': 'Sun World Hạ Long',
+            'bac.t01.tag2': 'Tàu vịnh 5 sao',
+
+            'bac.t02.duration': '3 Ngày 2 Đêm',
+            'bac.t02.location': 'Lào Cai • Miền Bắc',
+            'bac.t02.title': 'Sapa — Săn Mây Đỉnh Fansipan & Bản Làng Tây Bắc',
+            'bac.t02.desc': 'Chinh phục đỉnh Fansipan 3.143m bằng cáp treo xuyên mây, dạo bước bản Cát Cát – Tả Van, ngắm thung lũng Mường Hoa và thư giãn tắm lá thuốc cổ truyền Dao Đỏ.',
+            'bac.t02.spec1': 'Khởi hành: Hà Nội',
+            'bac.t02.spec2': 'Hotel de la Coupole — MGallery 5★',
+            'bac.t02.tag1': 'Cáp treo Fansipan',
+            'bac.t02.tag2': 'Tắm lá Dao Đỏ',
+
+            'bac.t03.duration': '2 Ngày 1 Đêm',
+            'bac.t03.location': 'Ninh Bình • Miền Bắc',
+            'bac.t03.title': 'Ninh Bình — Di Sản Tràng An, Cố Đô Hoa Lư & Hang Múa',
+            'bac.t03.desc': 'Ngồi thuyền nan xuyên thủy động Tràng An, thăm Cố đô Hoa Lư và Chùa Bái Đính, chinh phục đỉnh Ngọa Long Hang Múa và nghỉ dưỡng tại Emeralda Resort Ninh Bình 5★.',
+            'bac.t03.spec1': 'Khởi hành: Hà Nội',
+            'bac.t03.spec2': 'Emeralda Resort Ninh Bình 5★',
+            'bac.t03.tag1': 'Thuyền nan Tràng An',
+            'bac.t03.tag2': 'Đỉnh Hang Múa',
+
+            'bac.t04.duration': '4 Ngày 3 Đêm',
+            'bac.t04.location': 'Hà Giang • Miền Bắc',
+            'bac.t04.title': 'Hà Giang — Cao Nguyên Đá Đồng Văn, Đèo Mã Pí Lèng & Sông Nho Quế',
+            'bac.t04.desc': 'Chinh phục đèo Mã Pí Lèng, du thuyền sông Nho Quế qua hẻm vực Tu Sản, thăm Cột cờ Lũng Cú, làng Lô Lô Chải và lưu trú trọn 3 đêm tại H\'mong Village Resort Hà Giang 4★.',
+            'bac.t04.spec1': 'Khởi hành: Hà Nội',
+            'bac.t04.spec2': 'H\'mong Village Resort Hà Giang 4★',
+            'bac.t04.tag1': 'Hẻm vực Tu Sản',
+            'bac.t04.tag2': 'Làng Lô Lô Chải',
+
+            'bac.t05.duration': '7 Ngày 6 Đêm',
+            'bac.t05.location': 'Hà Nội • Ninh Bình • Hạ Long',
+            'bac.t05.title': 'Đại Hành Trình Miền Bắc — Hà Nội, Ninh Bình & Vịnh Hạ Long',
+            'bac.t05.desc': 'Trọn gói vé máy bay Vietnam Airlines khứ hồi từ TP.HCM, lưu trú cố định 6 đêm tại InterContinental Hanoi Westlake 5★ kết hợp Limousine VIP du ngoạn Tràng An, Vịnh Hạ Long và Bát Tràng.',
+            'bac.t05.spec1': 'Khởi hành: TP. HCM',
+            'bac.t05.spec2': 'InterContinental Hanoi Westlake 5★',
+            'bac.t05.tag1': 'Hoàng thành Thăng Long',
+            'bac.t05.tag2': 'Làng gốm Bát Tràng',
+
+            'bac.food.eyebrow': 'Bản Đồ Mỹ Vị Phương Bắc',
+            'bac.food.title': 'Tinh Hoa <span class="text-italic-accent">Ẩm Thực Miền Bắc</span>',
+            'bac.food.subtitle': 'Không phô trương gia vị nồng gắt, ẩm thực xứ Bắc chinh phục thực khách quốc tế bằng sự thanh tao, chuẩn mực và chiều sâu hương vị trau chuốt qua hàng thế kỷ.',
+            'bac.food.m1Origin': 'Hà Nội',
+            'bac.food.m1Tag': 'Thanh tao • Thảo mộc',
+            'bac.food.m1Title': 'Phở Bò Hà Nội',
+            'bac.food.m1Desc': 'Nước dùng trong vắt ninh xương ống suốt 12 giờ cùng gừng nướng, quế chi và hoa hồi, chan lên bánh phở mềm mượt và thịt bò thái mỏng dậy hương sương sớm phố cổ.',
+            'bac.food.m1Note': 'Thưởng thức trọn vị nhất vào bình minh tại phố cổ Hà Nội',
+            'bac.food.m2Origin': 'Hà Nội',
+            'bac.food.m2Tag': 'Thơm nồng • Nghệ & Thì là',
+            'bac.food.m2Title': 'Chả Cá Lã Vọng',
+            'bac.food.m2Desc': 'Miếng cá lăng ngọt thịt ướp nghệ và riềng mẻ nướng vàng, đảo nóng xèo xèo trên chảo cùng thì là, hành hoa xanh mướt, dùng kèm bún rối và lạc rang bùi ngậy.',
+            'bac.food.m2Note': 'Tuyệt tác trăm năm được vinh danh trên bản đồ ẩm thực thế giới',
+            'bac.food.m3Origin': 'Hà Nội',
+            'bac.food.m3Tag': 'Đậm đà • Khói than & Chua ngọt',
+            'bac.food.m3Title': 'Bún Chả',
+            'bac.food.m3Desc': 'Đặc sản trưa Hà Nội kinh điển với thịt nướng than hoa thơm lừng ăn kèm bún tươi, rau sống và nước mắm đu đủ chua ngọt hài hòa.',
+            'bac.food.m3Note': 'Hành trình vị giác đường phố làm say lòng mọi du khách quốc tế',
+            'bac.food.m4Origin': 'Hải Phòng',
+            'bac.food.m4Tag': 'Đậm đà • Gạch cua & Bánh đa đỏ',
+            'bac.food.m4Title': 'Bánh Đa Cua Hải Phòng',
+            'bac.food.m4Desc': 'Đặc sản trứ danh đất Cảng với sợi bánh đa đỏ dẻo dai, nước dùng ngọt thanh từ cua đồng hòa quyện gạch cua béo ngậy, chả lá lốt, tôm, bề bề và rau muống giòn mát.',
+            'bac.food.m4Note': 'Hương vị biển cả và ẩm thực phố Cảng khó quên',
+
+            'bac.culture.eyebrow': 'Chiều Sâu Di Sản Nghìn Năm',
+            'bac.culture.title': 'Văn Hóa <span class="text-italic-accent">Kinh Kỳ & Vùng Cao</span>',
+            'bac.culture.subtitle': 'Cái nôi của văn minh sông Hồng — nơi nghệ thuật dân gian độc bản, phố nghề trăm tuổi và sắc màu thổ cẩm vùng cao vẫn bừng sáng giữa đời sống đương đại.',
+            'bac.culture.c1Kicker': 'Di Sản UNESCO • Kinh Bắc',
+            'bac.culture.c1Title': 'Quan Họ Bắc Ninh & Dân Ca Kinh Bắc',
+            'bac.culture.c1Desc': 'Lối hát giao duyên mượt mà giữa liền anh áo the khăn xếp và liền chị nón quai thao từ lâu đã trở thành biểu tượng văn hóa trọng nghĩa tình của vùng đồng bằng Bắc Bộ. Mỗi câu ca vang lên bên bến nước sân đình kèm miếng trầu cánh phượng đều gói trọn sự hiếu khách tao nhã của người Việt xưa.',
+            'bac.culture.c1Note': '<strong>Trải nghiệm gợi ý:</strong> Lắng nghe canh hát Quan họ mộc trên thuyền rồng hồ Vua Bà và thưởng trà sen truyền thống.',
+            'bac.culture.c2Kicker': 'Tinh Hoa Thủ Công • Gia Lâm – Hà Nội',
+            'bac.culture.c2Title': 'Làng Gốm Cổ Truyền Bát Tràng',
+            'bac.culture.c2Desc': 'Hơn bảy thế kỷ giữ lửa bên bờ sông Hồng, Bát Tràng lưu giữ tinh hoa nghệ thuật gốm sứ Việt qua từng đường nét tạo hình thủ công và những bài men cổ độc đáo như men lam, men rạn, men ngọc. Mỗi tác phẩm là sự kết tinh hài hòa giữa đất, nước, lửa và bàn tay tài hoa của các thế hệ nghệ nhân.',
+            'bac.culture.c2Note': '<strong>Trải nghiệm gợi ý:</strong> Dạo bước giữa những con ngõ cổ rêu phong, tự tay vuốt nặn gốm trên bàn xoay và khám phá Bảo tàng Gốm Bát Tràng độc đáo.',
+            'bac.culture.c3Kicker': 'Đa Sắc Tộc • Tây Bắc & Đông Bắc',
+            'bac.culture.c3Title': 'Bản Sắc Vùng Cao & Phiên Chợ Thổ Cẩm Tây Bắc',
+            'bac.culture.c3Desc': 'Trên những sườn mây Sapa và cao nguyên đá Hà Giang, đồng bào H’Mông, Dao Đỏ, Tày, Lô Lô vẫn bền bỉ lưu giữ nếp nhà trình tường và nghệ thuật vẽ sáp ong nhuộm chàm kỳ công. Mỗi phiên chợ cuối tuần là một ngày hội của sắc váy thổ cẩm, tiếng khèn gọi bạn và những nụ cười hồn hậu giữa núi rừng.',
+            'bac.culture.c3Note': '<strong>Trải nghiệm gợi ý:</strong> Hòa mình vào phiên chợ sớm vùng cao Bắc Hà – Đồng Văn và học vẽ sáp ong trên vải lanh thủ công.',
+
+            'bac.fest.eyebrow': 'Mùa Trẩy Hội Xứ Bắc',
+            'bac.fest.title': 'Lễ Hội Truyền Thống <span class="text-italic-accent">Đặc Sắc Quanh Năm</span>',
+            'bac.fest.subtitle': 'Hòa mình vào không khí linh thiêng, rực rỡ cờ hoa và những phong tục lâu đời làm nên sức hút kỳ diệu của du lịch văn hóa Miền Bắc.',
+            'bac.fest.f1Time': '12 – 13 Tháng Giêng ÂL',
+            'bac.fest.f1Loc': 'Tiên Du • Bắc Ninh',
+            'bac.fest.f1Title': 'Hội Lim — Ngày Hội Dân Ca Quan Họ',
+            'bac.fest.f1Desc': 'Lễ hội mùa xuân lớn nhất vùng Kinh Bắc, nơi hàng chục câu lạc bộ Quan họ hội tụ hát đối trên đồi Lim, dưới thuyền rồng và trong các canh hát đêm. Du khách còn được hòa mình vào các trò chơi dân gian như đánh đu, kéo co và dệt cửi truyền thống.',
+            'bac.fest.f2Time': 'Tháng 1 – Tháng 3 ÂL',
+            'bac.fest.f2Loc': 'Mỹ Đức • Hà Nội',
+            'bac.fest.f2Title': 'Lễ Hội Chùa Hương — Hành Trình Về Miền Đất Phật',
+            'bac.fest.f2Desc': 'Lễ hội kéo dài và đông vui bậc nhất cả nước. Du khách ngồi đò xuôi dòng suối Yến thơ mộng giữa núi non trùng điệp, vãn cảnh chùa Thiên Trù và hành hương lên động Hương Tích — nơi được mệnh danh là “Nam Thiên Đệ Nhất Động”.',
+            'bac.fest.f3Time': 'Mùng 10 Tháng 3 ÂL',
+            'bac.fest.f3Loc': 'Việt Trì • Phú Thọ',
+            'bac.fest.f3Title': 'Lễ Hội Đền Hùng — Giỗ Tổ Hùng Vương',
+            'bac.fest.f3Desc': 'Quốc lễ thiêng liêng tôn vinh cội nguồn dân tộc Việt với nghi thức rước kiệu trang nghiêm trên núi Nghĩa Lĩnh, hội thi gói bánh chưng, giã bánh giầy và những làn điệu Hát Xoan cổ truyền đã được UNESCO ghi danh.',
+            'bac.fest.f4Time': 'Tháng 10 – Tháng 11',
+            'bac.fest.f4Loc': 'Đồng Văn • Hà Giang',
+            'bac.fest.f4Title': 'Lễ Hội Hoa Tam Giác Mạch & Sắc Thu Cao Nguyên',
+            'bac.fest.f4Desc': 'Khi những thung lũng đá xám Đồng Văn khoác lên tấm áo hồng tím dịu dàng của hoa tam giác mạch, cả cao nguyên rộn ràng với đêm hội khèn Mông, trình diễn trang phục dân tộc và thưởng thức bánh tam giác mạch nướng thơm lừng.'
+          },
+
+          en: {
+            'bac.pageTitle': 'Northern Vietnam — Heritage, Cuisine & Festivals | AZURE VIETNAM',
+            'bac.hero.title': 'Northern Vietnam — Heritage Wonders & Millennia Culture',
+            'bac.hero.desc': 'Journey across emerald limestone bays, misty highland peaks, a thousand years of Hanoi heritage, and Vietnam’s most refined culinary traditions.',
+
+            'bac.tours.eyebrow': 'Northern Collection',
+            'bac.tours.title': '5 Curated <span class="text-italic-accent">Northern Journeys</span>',
+            'bac.tours.subtitle': 'Signature routes connecting iconic bays, ancient streets, and dramatic mountain passes.',
+
+            'bac.t01.duration': '3 Days 2 Nights',
+            'bac.t01.location': 'Quang Ninh • North',
+            'bac.t01.title': 'Ha Long Bay — 5-Star Resort Stay & Sun World Ha Long',
+            'bac.t01.desc': 'Coastal luxury stay at Oakwood Hạ Long Resort 5★ by Bai Chay Beach, all-inclusive Sun World Ha Long pass, and a 5-star day cruise across the UNESCO bay.',
+            'bac.t01.spec1': 'Departure: Hanoi',
+            'bac.t01.spec2': 'Oakwood Hạ Long Resort 5★',
+            'bac.t01.tag1': 'Sun World Ha Long',
+            'bac.t01.tag2': '5-Star Day Boat',
+
+            'bac.t02.duration': '3 Days 2 Nights',
+            'bac.t02.location': 'Lao Cai • North',
+            'bac.t02.title': 'Sapa — Fansipan Cloud Hunting & Highland Villages',
+            'bac.t02.desc': 'Ascend 3,143m Fansipan Summit by cable car, stroll Cat Cat and Ta Van villages, admire Muong Hoa terraces, and unwind with traditional Red Dao herbal baths.',
+            'bac.t02.spec1': 'Departure: Hanoi',
+            'bac.t02.spec2': 'Hotel de la Coupole — MGallery 5★',
+            'bac.t02.tag1': 'Fansipan Cable Car',
+            'bac.t02.tag2': 'Red Dao Bath',
+
+            'bac.t03.duration': '2 Days 1 Night',
+            'bac.t03.location': 'Ninh Binh • North',
+            'bac.t03.title': 'Ninh Binh — Trang An Heritage, Hoa Lu & Hang Mua Peak',
+            'bac.t03.desc': 'Glide by sampan through Trang An karst caves, explore Hoa Lu Ancient Capital & Bai Dinh Pagoda, climb Ngoa Long Peak, and stay at Emeralda Resort Ninh Bình 5★.',
+            'bac.t03.spec1': 'Departure: Hanoi',
+            'bac.t03.spec2': 'Emeralda Resort Ninh Bình 5★',
+            'bac.t03.tag1': 'Trang An Sampan',
+            'bac.t03.tag2': 'Hang Mua Peak',
+
+            'bac.t04.duration': '4 Days 3 Nights',
+            'bac.t04.location': 'Ha Giang • North',
+            'bac.t04.title': 'Ha Giang — Dong Van Karst Plateau, Ma Pi Leng & Nho Que River',
+            'bac.t04.desc': 'Conquer Ma Pi Leng Pass, cruise the Nho Que River through Tu San Canyon, visit Lung Cu Flag Tower & Lo Lo Chai, and stay all 3 nights at H\'mong Village Resort Hà Giang 4★.',
+            'bac.t04.spec1': 'Departure: Hanoi',
+            'bac.t04.spec2': 'H\'mong Village Resort Hà Giang 4★',
+            'bac.t04.tag1': 'Tu San Canyon',
+            'bac.t04.tag2': 'Lo Lo Chai Village',
+
+            'bac.t05.duration': '7 Days 6 Nights',
+            'bac.t05.location': 'Hanoi • Ninh Binh • Ha Long',
+            'bac.t05.title': 'Grand Northern Odyssey — Hanoi, Ninh Binh & Ha Long Bay',
+            'bac.t05.desc': 'Includes round-trip Vietnam Airlines flights from Ho Chi Minh City, 6 uninterrupted nights at InterContinental Hanoi Westlake 5★, and VIP Limousine trips to Trang An, Ha Long Bay & Bat Trang.',
+            'bac.t05.spec1': 'Departure: Ho Chi Minh City',
+            'bac.t05.spec2': 'InterContinental Hanoi Westlake 5★',
+            'bac.t05.tag1': 'Imperial Citadel',
+            'bac.t05.tag2': 'Bat Trang Village',
+
+            'bac.food.eyebrow': 'Northern Culinary Map',
+            'bac.food.title': 'Essence of <span class="text-italic-accent">Northern Cuisine</span>',
+            'bac.food.subtitle': 'Celebrated for subtle elegance and pure balance, Northern Vietnamese gastronomy captivates global palates with crystal-clear broths, fresh herbs, and centuries-old mastery.',
+            'bac.food.m1Origin': 'Hanoi',
+            'bac.food.m1Tag': 'Delicate • Herbal Clarity',
+            'bac.food.m1Title': 'Hanoi Beef Pho',
+            'bac.food.m1Desc': 'Crystal-clear bone broth simmered for 12 hours with charred ginger, cinnamon, and star anise, poured over silky rice noodles and tender sliced beef.',
+            'bac.food.m1Note': 'Best savored at dawn in Hanoi’s historic Old Quarter',
+            'bac.food.m2Origin': 'Hanoi',
+            'bac.food.m2Tag': 'Aromatic • Turmeric & Dill',
+            'bac.food.m2Title': 'Cha Ca La Vong',
+            'bac.food.m2Desc': 'Golden turmeric-marinated catfish sizzled tableside with fragrant dill and scallions, served over rice vermicelli with roasted peanuts.',
+            'bac.food.m2Note': 'A century-old culinary icon celebrated worldwide',
+            'bac.food.m3Origin': 'Hanoi',
+            'bac.food.m3Tag': 'Savory • Charcoal Smoke & Sweet-Sour',
+            'bac.food.m3Title': 'Bun Cha (Grilled Pork with Rice Vermicelli)',
+            'bac.food.m3Desc': 'A classic Hanoi lunch specialty featuring fragrant charcoal-grilled pork served with rice vermicelli, fresh herbs, and a balanced sweet-and-sour dipping sauce with pickled green papaya.',
+            'bac.food.m3Note': 'A street-food flavor journey that captivates every international traveler',
+            'bac.food.m4Origin': 'Hai Phong',
+            'bac.food.m4Tag': 'Rich • Crab Roe & Red Rice Noodles',
+            'bac.food.m4Title': 'Hai Phong Crab Noodle Soup',
+            'bac.food.m4Desc': 'A signature port-city specialty featuring chewy red rice noodles in a sweet, savory crab broth topped with rich crab roe, betel-leaf pork rolls, shrimp, mantis shrimp, and crisp water spinach.',
+            'bac.food.m4Note': 'An unforgettable taste of coastal and street-food culture',
+
+            'bac.culture.eyebrow': 'Millennia of Heritage',
+            'bac.culture.title': 'Royal Capital & <span class="text-italic-accent">Highland Culture</span>',
+            'bac.culture.subtitle': 'Cradle of Red River civilization—where unique folk theater, century-old guild streets, and highland brocade traditions thrive today.',
+            'bac.culture.c1Kicker': 'UNESCO Heritage • Kinh Bac',
+            'bac.culture.c1Title': 'Bac Ninh Quan Ho & Kinh Bac Folk Songs',
+            'bac.culture.c1Desc': 'Lyrical antiphonal duets sung between gentlemen in silk tunics and ladies in wide palm hats embody Northern grace and poetic hospitality. Every melody shared over phoenix-wing betel quids reflects a timeless culture of warmth and respect.',
+            'bac.culture.c1Note': '<strong>Suggested Experience:</strong> Listen to acoustic Quan Ho duets aboard a traditional dragon boat while sipping lotus tea.',
+            'bac.culture.c2Kicker': 'Artisanal Heritage • Gia Lam – Hanoi',
+            'bac.culture.c2Title': 'Bat Trang Traditional Pottery Village',
+            'bac.culture.c2Desc': 'Keeping the kiln fires burning along the Red River for over seven centuries, Bat Trang preserves the quintessence of Vietnamese ceramics through intricate hand-shaping and signature glazes such as cobalt blue, crackle, and celadon. Every piece embodies a timeless harmony of earth, water, fire, and master craftsmanship.',
+            'bac.culture.c2Note': '<strong>Suggested experience:</strong> Wander through moss-covered ancient alleys, shape your own clay on a potter’s wheel, and explore the iconic Bat Trang Pottery Museum.',
+            'bac.culture.c3Kicker': 'Ethnic Tapestry • Northwest & Northeast',
+            'bac.culture.c3Title': 'Highland Identity & Northwest Brocade Markets',
+            'bac.culture.c3Desc': 'Across Sapa’s cloud-kissed terraces and Ha Giang’s karst plateau, H’Mong, Red Dao, Tay, and Lo Lo communities preserve rammed-earth homes and beeswax indigo dyeing. Weekend markets burst with vibrant brocade, panpipe melodies, and radiant smiles.',
+            'bac.culture.c3Note': '<strong>Suggested Experience:</strong> Visit an early-morning highland market in Bac Ha or Dong Van and try traditional beeswax linen painting.',
+
+            'bac.fest.eyebrow': 'Seasonal Celebrations',
+            'bac.fest.title': 'Iconic Traditional <span class="text-italic-accent">Northern Festivals</span>',
+            'bac.fest.subtitle': 'Step into sacred rituals, vibrant processions, and joyful folk games that bring Northern Vietnam’s heritage to life throughout the year.',
+            'bac.fest.f1Time': '12th–13th Lunar Jan',
+            'bac.fest.f1Loc': 'Tien Du • Bac Ninh',
+            'bac.fest.f1Title': 'Lim Festival — Celebration of Quan Ho',
+            'bac.fest.f1Desc': 'The grandest spring festival of Kinh Bac, where singers gather on Lim Hill and dragon boats for poetic duets alongside traditional bamboo swinging, tug-of-war, and folk weaving.',
+            'bac.fest.f2Time': 'Lunar Jan – Mar',
+            'bac.fest.f2Loc': 'My Duc • Hanoi',
+            'bac.fest.f2Title': 'Perfume Pagoda Pilgrimage Festival',
+            'bac.fest.f2Desc': 'Vietnam’s longest spring pilgrimage: glide by rowboat along scenic Yen Stream through limestone peaks to worship at Thien Tru Pagoda and Huong Tich Cave.',
+            'bac.fest.f3Time': '10th Lunar Mar',
+            'bac.fest.f3Loc': 'Viet Tri • Phu Tho',
+            'bac.fest.f3Title': 'Hung Kings Temple Festival',
+            'bac.fest.f3Desc': 'A solemn national commemoration honoring Vietnam’s founding kings with ceremonial palanquin processions, square cake competitions, and UNESCO-listed Xoan singing.',
+            'bac.fest.f4Time': 'Oct – Nov',
+            'bac.fest.f4Loc': 'Dong Van • Ha Giang',
+            'bac.fest.f4Title': 'Buckwheat Flower Festival',
+            'bac.fest.f4Desc': 'As Dong Van’s rugged valleys bloom in soft pink and violet, the plateau comes alive with H\'Mong panpipe performances, ethnic fashion showcases, and toasted buckwheat cakes.'
+          },
+
+          zh: {
+            'bac.pageTitle': '越南北部 — 遗产奇观、美食与节庆 | AZURE VIETNAM',
+            'bac.hero.title': '越南北部 — 遗产奇观与千年文脉',
+            'bac.hero.desc': '邂逅翡翠海湾、壮美西北云海、千年升龙古都底蕴以及越南最清雅考究的饮食艺术。',
+
+            'bac.tours.eyebrow': '北越臻选',
+            'bac.tours.title': '5条 <span class="text-italic-accent">北越精华线路</span>',
+            'bac.tours.subtitle': '串联世界遗产海湾、千年古街与壮美高山天路。',
+
+            'bac.t01.duration': '3天2晚',
+            'bac.t01.location': '广宁 • 越南北部',
+            'bac.t01.title': '下龙湾 — 五星海滨度假村与太阳世界乐园',
+            'bac.t01.desc': '入住拜斋海滨五星 Oakwood Hạ Long Resort 5★，畅玩太阳世界乐园，并乘五星日间游船深度巡游世界遗产海湾。',
+            'bac.t01.spec1': '出发地：河内',
+            'bac.t01.spec2': 'Oakwood Hạ Long Resort 5★',
+            'bac.t01.tag1': '太阳世界乐园',
+            'bac.t01.tag2': '五星海湾游船',
+
+            'bac.t02.duration': '3天2晚',
+            'bac.t02.location': '老街 • 越南北部',
+            'bac.t02.title': '沙巴 — 番西邦峰追云与西北高原村落',
+            'bac.t02.desc': '乘穿云缆车登顶3,143米番西邦峰，漫步吉吉村与塔万古村，俯瞰芒花谷梯田并体验红瑶族传统草药浴。',
+            'bac.t02.spec1': '出发地：河内',
+            'bac.t02.spec2': 'Hotel de la Coupole — MGallery 5★',
+            'bac.t02.tag1': '番西邦缆车',
+            'bac.t02.tag2': '红瑶草药浴',
+
+            'bac.t03.duration': '2天1晚',
+            'bac.t03.location': '宁平 • 越南北部',
+            'bac.t03.title': '宁平 — 长安遗产、华闾古都与舞洞全景',
+            'bac.t03.desc': '乘手摇船穿行长安水洞，探访华闾古都与拜订寺，登顶舞洞卧龙峰，下榻五星生态 Emeralda Resort Ninh Bình 5★。',
+            'bac.t03.spec1': '出发地：河内',
+            'bac.t03.spec2': 'Emeralda Resort Ninh Bình 5★',
+            'bac.t03.tag1': '长安手摇船',
+            'bac.t03.tag2': '舞洞卧龙峰',
+
+            'bac.t04.duration': '4天3晚',
+            'bac.t04.location': '河江 • 越南北部',
+            'bac.t04.title': '河江 — 同文岩石高原、马皮岭与儒桂江',
+            'bac.t04.desc': '驰骋马皮岭天路，泛舟儒桂江穿越图山大峡谷，探访龙鼓旗台与倮倮寨，全程3晚连住 H\'mong Village Resort Hà Giang 4★。',
+            'bac.t04.spec1': '出发地：河内',
+            'bac.t04.spec2': 'H\'mong Village Resort Hà Giang 4★',
+            'bac.t04.tag1': '图山大峡谷',
+            'bac.t04.tag2': '极北倮倮寨',
+
+            'bac.t05.duration': '7天6晚',
+            'bac.t05.location': '河内 • 宁平 • 下龙湾',
+            'bac.t05.title': '北越全景大环线 — 河内、宁平与下龙湾',
+            'bac.t05.desc': '含胡志明市往返越南航空直飞机票，连续6晚固定下榻 InterContinental Hanoi Westlake 5★，乘VIP商务车畅游长安、下龙湾与钵场古村。',
+            'bac.t05.spec1': '出发地：胡志明市',
+            'bac.t05.spec2': 'InterContinental Hanoi Westlake 5★',
+            'bac.t05.tag1': '升龙皇城',
+            'bac.t05.tag2': '钵场陶瓷村',
+
+            'bac.food.eyebrow': '北越美食版图',
+            'bac.food.title': '清雅细腻的 <span class="text-italic-accent">北越美食精髓</span>',
+            'bac.food.subtitle': '北越料理不靠浓烈调味取胜，而是以清澈甘甜的汤底、草本芬芳与百年考究匠心征服全球食客。',
+            'bac.food.m1Origin': '河内',
+            'bac.food.m1Tag': '清雅鲜甜 • 草本醇香',
+            'bac.food.m1Title': '河内传统牛肉河粉',
+            'bac.food.m1Desc': '牛骨配烤姜、肉桂与八角慢火细熬12小时成就清澈高汤，浇在柔滑河粉与鲜嫩牛肉片上，香气四溢。',
+            'bac.food.m1Note': '清晨在河内古街品尝最为地道',
+            'bac.food.m2Origin': '河内',
+            'bac.food.m2Tag': '馥郁鲜香 • 姜黄与莳萝',
+            'bac.food.m2Title': '吕望烤鱼 (Cha Ca)',
+            'bac.food.m2Desc': '姜黄腌制鲜嫩鱼块炭烤至金黄，桌边热锅翻炒茴香与香葱，佐细米线与烤花生满口留香。',
+            'bac.food.m2Note': '传承百年并享誉全球美食指南的传奇名菜',
+            'bac.food.m3Origin': '河内',
+            'bac.food.m3Tag': '浓郁 • 炭火香与酸甜味',
+            'bac.food.m3Title': '烤肉米线',
+            'bac.food.m3Desc': '经典的河内午餐美味，炭火烤肉香气扑鼻，搭配爽滑米线、新鲜时蔬以及酸甜开胃的青木瓜鱼露蘸汁。',
+            'bac.food.m3Note': '令每一位国际游客沉醉的街头味觉之旅',
+            'bac.food.m4Origin': '海防',
+            'bac.food.m4Tag': '鲜美 • 蟹膏与红米线',
+            'bac.food.m4Title': '海防蟹肉米线',
+            'bac.food.m4Desc': '极具代表性的海防港口美食，劲道红米线搭配鲜甜蟹汤与浓郁蟹膏，配以假蒟叶肉卷、虾仁、皮皮虾和爽脆空心菜。',
+            'bac.food.m4Note': '令人难忘的滨海与街头美食风味',
+
+            'bac.culture.eyebrow': '千年文脉底蕴',
+            'bac.culture.title': '京畿雅韵与 <span class="text-italic-accent">高原民族文化</span>',
+            'bac.culture.subtitle': '红河文明摇篮——独一无二的民间水戏、百年手作行街与高原绚丽织锦在当代依旧生机勃勃。',
+            'bac.culture.c1Kicker': '联合国非遗 • 京北',
+            'bac.culture.c1Title': '北宁官贺与京北民歌',
+            'bac.culture.c1Desc': '身着传统丝绸长衫与斗笠的男女歌者婉转对唱，将北部平原重情尚礼的人文气度展现得淋漓尽致。古亭水畔的每一曲清音与凤翼槟榔，皆凝聚着千年风雅的待客深情。',
+            'bac.culture.c1Note': '<strong>推荐体验：</strong>乘传统龙舟聆听原生态官贺对唱，细品清雅莲花茶。',
+            'bac.culture.c2Kicker': '匠心非遗 • 河内嘉林',
+            'bac.culture.c2Title': '钵场传统陶瓷古村',
+            'bac.culture.c2Desc': '七百余年来在红河畔窑火不熄，钵场村凭借精湛的手工拉坯技艺与青花、开片、青釉等独门古法釉色，完整传承了越南陶瓷艺术的精髓。每一件器物都是泥土、水流、火焰与世代匠人巧思的完美结晶。',
+            'bac.culture.c2Note': '<strong>推荐体验：</strong> 漫步青苔斑驳的古村小巷，亲手体验拉坯制陶，并参观造型独特的钵场陶瓷博物馆。',
+            'bac.culture.c3Kicker': '多彩民族 • 西北与东北',
+            'bac.culture.c3Title': '高原民族风情与西北织锦集市',
+            'bac.culture.c3Desc': '在沙巴梯田云海与河江岩石高原间，赫蒙族、红瑶族、岱依族世代守护着夯土民居与蜂蜡靛蓝染织技艺。每逢周末赶集，绚丽百褶裙、悠扬芦笙与纯真笑脸汇成最动人的山野画卷。',
+            'bac.culture.c3Note': '<strong>推荐体验：</strong>探访北河或同文清晨高山集市，向当地匠人学习传统蜂蜡麻布画。',
+
+            'bac.fest.eyebrow': '四季节庆盛会',
+            'bac.fest.title': '绚丽多彩的 <span class="text-italic-accent">北越传统节庆</span>',
+            'bac.fest.subtitle': '融入庄严祈福仪式、绚烂民俗巡游与欢快传统游戏，感受鲜活的北越文化魅力。',
+            'bac.fest.f1Time': '农历正月十二至十三',
+            'bac.fest.f1Loc': '北宁 • 仙游',
+            'bac.fest.f1Title': '林会 — 官贺民歌盛典',
+            'bac.fest.f1Desc': '京北地区最盛大的新春庙会，数十支官贺乐团齐聚林山与龙舟对唱，并伴有荡秋千、拔河等民俗活动。',
+            'bac.fest.f2Time': '农历正月至三月',
+            'bac.fest.f2Loc': '河内 • 美德',
+            'bac.fest.f2Title': '香寺庙会 — 碧水朝圣之旅',
+            'bac.fest.f2Desc': '越南持续时间最长的春季盛会。乘小舟穿行诗意燕溪，参拜天厨寺并登临被誉为“南天第一洞”的香迹洞。',
+            'bac.fest.f3Time': '农历三月初十',
+            'bac.fest.f3Loc': '富寿 • 越池',
+            'bac.fest.f3Title': '雄王庙会 — 越南祖忌国礼',
+            'bac.fest.f3Desc': '缅怀越南建国先祖的庄严盛典，包含义岭山迎轿仪仗、包粽子比赛与联合国非遗春曲演出。',
+            'bac.fest.f4Time': '每年10月 – 11月',
+            'bac.fest.f4Loc': '河江 • 同文',
+            'bac.fest.f4Title': '河江荞麦花节',
+            'bac.fest.f4Desc': '当粉紫色的荞麦花海铺满同文岩石山谷，芦笙舞会、民族服饰展演与现烤荞麦饼点亮整个高原之秋。'
+          }
+        });
+      }
+
+      function syncTitle() {
+        if (typeof window.t === 'function') {
+          document.title = window.t('bac.pageTitle', document.title);
+        }
+      }
+      syncTitle();
+      window.addEventListener('languageChanged', syncTitle);
+
+      const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+      if (!prefersReducedMotion && window.matchMedia('(pointer: fine)').matches) {
+        document.querySelectorAll('#regional-tours-section .tour-card').forEach((card) => {
+          card.addEventListener('mousemove', (e) => {
+            const rect = card.getBoundingClientRect();
+            const x = e.clientX - rect.left;
+            const y = e.clientY - rect.top;
+            card.style.setProperty('--mouse-x', `${x}px`);
+            card.style.setProperty('--mouse-y', `${y}px`);
+
+            const rotateY = ((x / rect.width) - 0.5) * 4.5;
+            const rotateX = ((y / rect.height) - 0.5) * -4.5;
+            card.style.transform = `perspective(900px) rotateX(${rotateX}deg) rotateY(${rotateY}deg) translateY(-6px)`;
+          });
+
+          card.addEventListener('mouseleave', () => {
+            card.style.transform = '';
+          });
+        });
+      }
+
+      const heroImg = document.querySelector('.region-hero-img');
+      if (heroImg && !prefersReducedMotion) {
+        let parallaxTicking = false;
+        window.addEventListener(
+          'scroll',
+          () => {
+            if (parallaxTicking) return;
+            parallaxTicking = true;
+            requestAnimationFrame(() => {
+              const offset = Math.min(window.scrollY * 0.22, 120);
+              heroImg.style.transform = `translate3d(0, ${offset}px, 0) scale(1.06)`;
+              parallaxTicking = false;
+            });
+          },
+          { passive: true }
+        );
+      }
+
+      document.querySelectorAll('.tour-wishlist-btn').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const active = btn.classList.toggle('is-active');
+          if (typeof window.showToast === 'function' && typeof window.t === 'function') {
+            window.showToast(
+              window.t(active ? 'toast.wishlistAdded' : 'toast.wishlistRemoved'),
+              active ? 'success' : 'info'
+            );
+          }
+        });
+      });
+
+      document.querySelectorAll('#regional-tours-section .btn-add-to-cart').forEach((btn) => {
+        btn.addEventListener('click', (event) => {
+          if (event.defaultPrevented) return;
+          btn.style.transform = 'scale(0.9)';
+          setTimeout(() => (btn.style.transform = ''), 160);
+          if (typeof window.showToast === 'function' && typeof window.t === 'function') {
+            window.showToast(window.t('toast.addedToCart'), 'success');
+          }
+        });
+      });
+    })();
+  </script>
+</body>
+</html>

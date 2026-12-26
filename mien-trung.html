@@ -1,0 +1,1314 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta
+    name="description"
+    content="AZURE VIETNAM — 5 hành trình du lịch Miền Trung: Đà Nẵng, Hội An, Huế, Quy Nhơn, Nha Trang và Quảng Bình cùng tinh hoa ẩm thực, văn hóa & lễ hội."
+  />
+  <title>Miền Trung — Con Đường Di Sản &amp; Biển Xanh Cát Trắng | AZURE VIETNAM</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/pages.css" />
+</head>
+
+<body data-page="trung" data-root="">
+  <!-- Header -->
+  <header id="site-header" class="site-header header-transparent">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-logo" aria-label="AZURE VIETNAM">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 2L14.8 8.6L22 9.4L16.5 14L18.2 21L12 17.3L5.8 21L7.5 14L2 9.4L9.2 8.6L12 2Z" />
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name" data-i18n="brand.name">AZURE VIETNAM</span>
+          <span class="brand-tagline" data-i18n="brand.tagline">Hành Trình Tinh Hoa</span>
+        </span>
+      </a>
+
+      <nav class="header-nav" aria-label="Điều hướng chính">
+        <ul class="nav-list">
+          <li><a href="index.html" class="nav-link" data-nav="home" data-i18n="nav.home">Trang chủ</a></li>
+          <li><a href="mien-bac.html" class="nav-link" data-nav="bac" data-i18n="nav.north">Miền Bắc</a></li>
+          <li><a href="mien-trung.html" class="nav-link" data-nav="trung" data-i18n="nav.central">Miền Trung</a></li>
+          <li><a href="mien-nam.html" class="nav-link" data-nav="nam" data-i18n="nav.south">Miền Nam</a></li>
+          <li><a href="vouchers.html" class="nav-link" data-nav="vouchers" data-i18n="nav.vouchers">Ưu đãi</a></li>
+          <li><a href="contact.html" class="nav-link" data-nav="contact" data-i18n="nav.contact">Liên hệ</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <div class="lang-switcher" id="desktop-lang-switcher">
+          <button type="button" class="lang-trigger" aria-haspopup="listbox" aria-expanded="false" aria-label="Chọn ngôn ngữ">
+            <span data-lang-current-code>VI</span>
+            <svg class="lang-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline points="6 9 12 15 18 9" />
+            </svg>
+          </button>
+
+          <div class="lang-dropdown" role="listbox">
+            <button type="button" class="lang-option is-active" data-lang="vi">
+              <span class="lang-option-left"><span>Tiếng Việt</span></span>
+              <span class="lang-option-code">VI</span>
+            </button>
+            <button type="button" class="lang-option" data-lang="en">
+              <span class="lang-option-left"><span>English</span></span>
+              <span class="lang-option-code">EN</span>
+            </button>
+            <button type="button" class="lang-option" data-lang="zh">
+              <span class="lang-option-left"><span>简体中文</span></span>
+              <span class="lang-option-code">ZH</span>
+            </button>
+          </div>
+        </div>
+
+        <a href="cart.html" id="header-cart-link" class="header-cart-btn" data-i18n-aria="nav.cartAria" aria-label="Xem giỏ tour">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z" />
+            <line x1="3" y1="6" x2="21" y2="6" />
+            <path d="M16 10a4 4 0 0 1-8 0" />
+          </svg>
+          <span id="cart-count" class="cart-badge">0</span>
+        </a>
+
+        <a href="login.html" id="header-login-btn" class="btn btn-primary header-login-btn" data-i18n="nav.login">Đăng nhập</a>
+
+        <button type="button" id="mobile-menu-btn" class="hamburger-btn" aria-expanded="false" aria-controls="mobile-drawer" data-i18n-aria="nav.menuOpen" aria-label="Mở menu điều hướng">
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div id="mobile-drawer-overlay" class="mobile-drawer-overlay" aria-hidden="true"></div>
+  <aside id="mobile-drawer" class="mobile-drawer" aria-hidden="true" aria-label="Menu di động">
+    <div class="mobile-drawer-head">
+      <a href="index.html" class="brand-logo">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+            <path d="M12 2L14.8 8.6L22 9.4L16.5 14L18.2 21L12 17.3L5.8 21L7.5 14L2 9.4L9.2 8.6L12 2Z" />
+          </svg>
+        </span>
+        <span class="brand-name" data-i18n="brand.name">AZURE VIETNAM</span>
+      </a>
+      <button type="button" id="mobile-drawer-close" class="mobile-drawer-close" data-i18n-aria="nav.menuClose" aria-label="Đóng menu điều hướng">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+          <line x1="18" y1="6" x2="6" y2="18" />
+          <line x1="6" y1="6" x2="18" y2="18" />
+        </svg>
+      </button>
+    </div>
+
+    <ul class="mobile-nav-list">
+      <li><a href="index.html" class="mobile-nav-link" data-nav="home" data-i18n="nav.home">Trang chủ</a></li>
+      <li><a href="mien-bac.html" class="mobile-nav-link" data-nav="bac" data-i18n="nav.north">Miền Bắc</a></li>
+      <li><a href="mien-trung.html" class="mobile-nav-link" data-nav="trung" data-i18n="nav.central">Miền Trung</a></li>
+      <li><a href="mien-nam.html" class="mobile-nav-link" data-nav="nam" data-i18n="nav.south">Miền Nam</a></li>
+      <li><a href="vouchers.html" class="mobile-nav-link" data-nav="vouchers" data-i18n="nav.vouchers">Ưu đãi</a></li>
+      <li><a href="contact.html" class="mobile-nav-link" data-nav="contact" data-i18n="nav.contact">Liên hệ</a></li>
+    </ul>
+
+    <div class="mobile-drawer-footer">
+      <div class="mobile-lang-bar" role="group" aria-label="Chọn ngôn ngữ">
+        <button type="button" class="lang-option is-active" data-lang="vi">VI</button>
+        <button type="button" class="lang-option" data-lang="en">EN</button>
+        <button type="button" class="lang-option" data-lang="zh">ZH</button>
+      </div>
+      <a href="login.html" class="btn btn-primary" data-i18n="nav.login">Đăng nhập</a>
+    </div>
+  </aside>
+
+  <main>
+    <!-- Banner đầu trang -->
+    <section class="region-hero" id="region-hero">
+      <div class="region-hero-media">
+        <img
+          src="assets/images/mien-trung/p17.jpg"
+          alt="Tuyệt tác lễ hội pháo hoa Đà Nẵng"
+          class="region-hero-img"
+        />
+      </div>
+      <div class="region-hero-overlay" aria-hidden="true"></div>
+
+      <div class="container">
+        <div class="region-hero-content">
+          <nav class="breadcrumb" aria-label="Breadcrumb">
+            <a href="index.html" data-i18n="nav.home">Trang chủ</a>
+            <span class="breadcrumb-sep" aria-hidden="true">/</span>
+            <span class="breadcrumb-current" data-i18n="common.regionCentral">Miền Trung</span>
+          </nav>
+
+          <h1 class="region-hero-title" data-i18n="trung.hero.title">
+            Miền Trung — Con Đường Di Sản &amp; Biển Xanh Cát Trắng
+          </h1>
+
+          <p class="region-hero-quote" data-i18n="trung.hero.desc">
+            Nơi hội tụ những di sản UNESCO uy nghiêm, phố cổ đèn lồng huyền ảo, vương quốc hang động kỳ vĩ và dải bờ biển nắng vàng rực rỡ nhất Việt Nam.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Danh sách tour -->
+    <section class="section-padding" id="regional-tours-section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow" data-i18n="trung.tours.eyebrow">Tuyển Chọn Miền Trung</span>
+          <h2 class="section-title" data-i18n-html="trung.tours.title">
+            5 Hành Trình <span class="text-italic-accent">Di Sản &amp; Biển Ngọc</span>
+          </h2>
+          <p class="section-subtitle" data-i18n="trung.tours.subtitle">
+            Những cung đường kết nối cố đô Huế trầm mặc, phố cổ Hội An lung linh, vịnh biển Quy Nhơn – Nha Trang và kỳ quan hang động Quảng Bình.
+          </p>
+        </div>
+
+        <div class="tour-grid" id="tour-list-container">
+          <article
+            class="tour-card reveal"
+            data-tour-id="tour-06"
+            data-region="trung"
+            data-price="8390000"
+            data-duration="4"
+            data-rating="4.9"
+            data-tour-name="Đà Nẵng — Hội An & Cầu Vàng Bà Nà Hills"
+          >
+            <div class="tour-card-media">
+              <img src="assets/images/mien-trung/p1.avif" alt="Đà Nẵng - Hội An và Cầu Vàng Bà Nà Hills" class="tour-card-img" loading="lazy" />
+              <div class="tour-card-badges">
+                <span class="tour-badge-duration">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10" /><polyline points="12 6 12 12 16 14" /></svg>
+                  <span data-i18n="trung.t06.duration">4 Ngày 3 Đêm</span>
+                </span>
+                <span class="badge badge-gold" data-i18n="common.hotBadge">Nổi bật</span>
+              </div>
+              <button type="button" class="tour-wishlist-btn" data-wishlist-id="tour-06" data-i18n-aria="common.saveFavorite" aria-label="Lưu yêu thích">
+                <svg viewBox="0 0 24 24"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z" /></svg>
+              </button>
+            </div>
+
+            <div class="tour-card-body">
+              <div class="tour-card-meta">
+                <span class="tour-card-location">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" /><circle cx="12" cy="10" r="3" /></svg>
+                  <span data-i18n="trung.t06.location">Đà Nẵng • Miền Trung</span>
+                </span>
+                <span class="tour-rating">
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" /></svg>
+                  4.9 <span class="tour-rating-count">(156)</span>
+                </span>
+              </div>
+
+              <h3 class="tour-card-title">
+                <a href="tours/tour-06.html" data-i18n="trung.t06.title">Đà Nẵng — Hội An &amp; Cầu Vàng Bà Nà Hills</a>
+              </h3>
+              <p class="tour-card-desc" data-i18n="trung.t06.desc">
+                Dạo bước giữa phố cổ đèn lồng, thả hoa đăng trên sông Hoài, nghỉ dưỡng resort biển Mỹ Khê 5 sao và đón bình minh trên Cầu Vàng giữa mây trời Bà Nà.
+              </p>
+
+              <div class="tour-specs-box">
+                <span class="tour-spec-item">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10" /><path d="M12 8v4l3 3" /></svg>
+                  <span data-i18n="trung.t06.spec1">Khởi hành: TP. HCM</span>
+                </span>
+                <span class="tour-spec-item">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z" /></svg>
+                  <span data-i18n="trung.t06.spec2">Indochine Oceanfront Resort 5★</span>
+                </span>
+              </div>
+
+              <div class="tour-card-tags">
+                <span class="tour-highlight-tag" data-i18n="trung.t06.tag1">Cầu Vàng Bà Nà</span>
+                <span class="tour-highlight-tag" data-i18n="trung.t06.tag2">Đèn lồng Hội An</span>
+              </div>
+
+              <div class="tour-card-footer">
+                <div class="tour-price-group">
+                  <span class="tour-price-label" data-i18n="common.fromPrice">Giá từ</span>
+                  <span class="tour-price-old" data-i18n="trung.t06.priceOld">9.200.000đ</span>
+                  <span class="tour-price-current" data-i18n="trung.t06.priceCurrent">8.390.000đ</span>
+                </div>
+                <div class="tour-card-actions">
+                  <a href="tours/tour-06.html" class="btn btn-outline tour-detail-btn" data-i18n="common.viewDetails">Xem chi tiết</a>
+                  <button type="button" class="tour-add-cart-btn btn-add-cart-quick btn-add-to-cart" data-tour-id="tour-06" data-price="8390000" data-i18n-aria="common.addToCart" aria-label="Thêm vào giỏ">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z" /><line x1="3" y1="6" x2="21" y2="6" /><line x1="12" y1="11" x2="12" y2="17" /><line x1="9" y1="14" x2="15" y2="14" /></svg>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article
+            class="tour-card reveal reveal-delay-1"
+            data-tour-id="tour-07"
+            data-region="trung"
+            data-price="9290000"
+            data-duration="3"
+            data-rating="4.9"
+            data-tour-name="Huế — Kinh Thành Cổ Kính & Nhã Nhạc Sông Hương"
+          >
+            <div class="tour-card-media">
+              <img src="assets/images/mien-trung/p2.avif" alt="Huế - Kinh thành cổ kính và sông Hương" class="tour-card-img" loading="lazy" />
+              <div class="tour-card-badges">
+                <span class="tour-badge-duration">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10" /><polyline points="12 6 12 12 16 14" /></svg>
+                  <span data-i18n="trung.t07.duration">5 Ngày 4 Đêm</span>
+                </span>
+              </div>
+              <button type="button" class="tour-wishlist-btn" data-wishlist-id="tour-07" data-i18n-aria="common.saveFavorite" aria-label="Lưu yêu thích">
+                <svg viewBox="0 0 24 24"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z" /></svg>
+              </button>
+            </div>
+
+            <div class="tour-card-body">
+              <div class="tour-card-meta">
+                <span class="tour-card-location">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" /><circle cx="12" cy="10" r="3" /></svg>
+                  <span data-i18n="trung.t07.location">Thừa Thiên Huế • Miền Trung</span>
+                </span>
+                <span class="tour-rating">
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" /></svg>
+                  4.9 <span class="tour-rating-count">(168)</span>
+                </span>
+              </div>
+
+              <h3 class="tour-card-title">
+                <a href="tours/tour-07.html" data-i18n="trung.t07.title">Huế — Kinh Thành Cổ Kính &amp; Nhã Nhạc Sông Hương</a>
+              </h3>
+              <p class="tour-card-desc" data-i18n="trung.t07.desc">
+                Khám phá Đại Nội, lăng Khải Định, chùa Thiên Mụ uy nghiêm, thưởng thức yến tiệc cung đình và lắng nghe ca Huế trên thuyền rồng xuôi dòng sông Hương về đêm.
+              </p>
+
+              <div class="tour-specs-box">
+                <span class="tour-spec-item">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10" /><path d="M12 8v4l3 3" /></svg>
+                  <span data-i18n="trung.t07.spec1">Khởi hành: TP. HCM</span>
+                </span>
+                <span class="tour-spec-item">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z" /></svg>
+                  <span data-i18n="trung.t07.spec2">Azerai La Residence Hue 5★ &amp; Pilgrimage Village 5★</span>
+                </span>
+              </div>
+
+              <div class="tour-card-tags">
+                <span class="tour-highlight-tag" data-i18n="trung.t07.tag1">Đại Nội Huế</span>
+                <span class="tour-highlight-tag" data-i18n="trung.t07.tag2">Thuyền rồng sông Hương</span>
+              </div>
+
+              <div class="tour-card-footer">
+                <div class="tour-price-group">
+                  <span class="tour-price-label" data-i18n="common.fromPrice">Giá từ</span>
+                  <span class="tour-price-old" data-i18n="trung.t07.priceOld">10.490.000đ</span>
+                  <span class="tour-price-current" data-i18n="trung.t07.priceCurrent">9.290.000đ</span>
+                </div>
+                <div class="tour-card-actions">
+                  <a href="tours/tour-07.html" class="btn btn-outline tour-detail-btn" data-i18n="common.viewDetails">Xem chi tiết</a>
+                  <button type="button" class="tour-add-cart-btn btn-add-cart-quick btn-add-to-cart" data-tour-id="tour-07" data-price="9290000" data-i18n-aria="common.addToCart" aria-label="Thêm vào giỏ">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z" /><line x1="3" y1="6" x2="21" y2="6" /><line x1="12" y1="11" x2="12" y2="17" /><line x1="9" y1="14" x2="15" y2="14" /></svg>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article
+            class="tour-card reveal reveal-delay-2"
+            data-tour-id="tour-08"
+            data-region="trung"
+            data-price="5890000"
+            data-duration="3"
+            data-rating="4.8"
+            data-tour-name="Quy Nhơn — Phú Yên: Kỳ Co Eo Gió & Xứ Hoa Vàng Cỏ Xanh"
+          >
+            <div class="tour-card-media">
+              <img src="assets/images/mien-trung/p3.png" alt="Biển Kỳ Co Eo Gió Quy Nhơn và Phú Yên" class="tour-card-img" loading="lazy" />
+              <div class="tour-card-badges">
+                <span class="tour-badge-duration">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10" /><polyline points="12 6 12 12 16 14" /></svg>
+                  <span data-i18n="trung.t08.duration">4 Ngày 3 Đêm</span>
+                </span>
+              </div>
+              <button type="button" class="tour-wishlist-btn" data-wishlist-id="tour-08" data-i18n-aria="common.saveFavorite" aria-label="Lưu yêu thích">
+                <svg viewBox="0 0 24 24"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z" /></svg>
+              </button>
+            </div>
+
+            <div class="tour-card-body">
+              <div class="tour-card-meta">
+                <span class="tour-card-location">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" /><circle cx="12" cy="10" r="3" /></svg>
+                  <span data-i18n="trung.t08.location">Bình Định • Phú Yên</span>
+                </span>
+                <span class="tour-rating">
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" /></svg>
+                  4.8 <span class="tour-rating-count">(194)</span>
+                </span>
+              </div>
+
+              <h3 class="tour-card-title">
+                <a href="tours/tour-08.html" data-i18n="trung.t08.title">Quy Nhơn — Phú Yên: Kỳ Co Eo Gió &amp; Xứ Hoa Vàng Cỏ Xanh</a>
+              </h3>
+              <p class="tour-card-desc" data-i18n="trung.t08.desc">
+                Lặn ngắm san hô tại bãi Kỳ Co trong vắt, ngắm hoàng hôn trên cung đường ven biển Eo Gió, khám phá Gành Đá Đĩa kỳ thú và Bãi Xép thơ mộng.
+              </p>
+
+              <div class="tour-specs-box">
+                <span class="tour-spec-item">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10" /><path d="M12 8v4l3 3" /></svg>
+                  <span data-i18n="trung.t08.spec1">Khởi hành: TP. HCM</span>
+                </span>
+                <span class="tour-spec-item">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z" /></svg>
+                  <span data-i18n="trung.t08.spec2">Anantara Quy Nhon Villas 5★ &amp; Zannier Hotels Bãi San Hô 5★</span>
+                </span>
+              </div>
+
+              <div class="tour-card-tags">
+                <span class="tour-highlight-tag" data-i18n="trung.t08.tag1">Kỳ Co – Eo Gió</span>
+                <span class="tour-highlight-tag" data-i18n="trung.t08.tag2">Gành Đá Đĩa</span>
+              </div>
+
+              <div class="tour-card-footer">
+                <div class="tour-price-group">
+                  <span class="tour-price-label" data-i18n="common.fromPrice">Giá từ</span>
+                  <span class="tour-price-old" data-i18n="trung.t08.priceOld">6.790.000đ</span>
+                  <span class="tour-price-current" data-i18n="trung.t08.priceCurrent">5.890.000đ</span>
+                </div>
+                <div class="tour-card-actions">
+                  <a href="tours/tour-08.html" class="btn btn-outline tour-detail-btn" data-i18n="common.viewDetails">Xem chi tiết</a>
+                  <button type="button" class="tour-add-cart-btn btn-add-cart-quick btn-add-to-cart" data-tour-id="tour-08" data-price="5890000" data-i18n-aria="common.addToCart" aria-label="Thêm vào giỏ">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z" /><line x1="3" y1="6" x2="21" y2="6" /><line x1="12" y1="11" x2="12" y2="17" /><line x1="9" y1="14" x2="15" y2="14" /></svg>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article
+            class="tour-card reveal"
+            data-tour-id="tour-09"
+            data-region="trung"
+            data-price="19490000"
+            data-duration="3"
+            data-rating="4.9"
+            data-tour-name="Nha Trang — Vịnh Biển Thiên Đường, Hòn Mun & Tháp Bà Ponagar"
+          >
+            <div class="tour-card-media">
+              <img src="assets/images/mien-trung/p4.png" alt="Vịnh biển Nha Trang xanh ngọc" class="tour-card-img" loading="lazy" />
+              <div class="tour-card-badges">
+                <span class="tour-badge-duration">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10" /><polyline points="12 6 12 12 16 14" /></svg>
+                  <span data-i18n="trung.t09.duration">12 ngày 11 đêm</span>
+                </span>
+                <span class="badge badge-gold" data-i18n="common.hotBadge">Nổi bật</span>
+              </div>
+              <button type="button" class="tour-wishlist-btn" data-wishlist-id="tour-09" data-i18n-aria="common.saveFavorite" aria-label="Lưu yêu thích">
+                <svg viewBox="0 0 24 24"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z" /></svg>
+              </button>
+            </div>
+
+            <div class="tour-card-body">
+              <div class="tour-card-meta">
+                <span class="tour-card-location">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" /><circle cx="12" cy="10" r="3" /></svg>
+                  <span data-i18n="trung.t09.location">Khánh Hòa • Miền Trung</span>
+                </span>
+                <span class="tour-rating">
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" /></svg>
+                  4.9 <span class="tour-rating-count">(218)</span>
+                </span>
+              </div>
+
+              <h3 class="tour-card-title">
+                <a href="tours/tour-09.html" data-i18n="trung.t09.title">Nha Trang — Vịnh Biển Thiên Đường, Hòn Mun &amp; Tháp Bà Ponagar</a>
+              </h3>
+              <p class="tour-card-desc" data-i18n="trung.t09.desc">
+                Du ngoạn vịnh biển đẹp bậc nhất thế giới bằng du thuyền, lặn ngắm rạn san hô Hòn Mun, tắm bùn khoáng nóng và chiêm ngưỡng quần thể Tháp Bà Ponagar cổ kính.
+              </p>
+
+              <div class="tour-specs-box">
+                <span class="tour-spec-item">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10" /><path d="M12 8v4l3 3" /></svg>
+                  <span data-i18n="trung.t09.spec1">Khởi hành: TP. HCM</span>
+                </span>
+                <span class="tour-spec-item">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z" /></svg>
+                  <span data-i18n="trung.t09.spec2">Six Senses Ninh Van Bay 5★</span>
+                </span>
+              </div>
+
+              <div class="tour-card-tags">
+                <span class="tour-highlight-tag" data-i18n="trung.t09.tag1">Lặn san hô Hòn Mun</span>
+                <span class="tour-highlight-tag" data-i18n="trung.t09.tag2">Tắm bùn khoáng</span>
+              </div>
+
+              <div class="tour-card-footer">
+                <div class="tour-price-group">
+                  <span class="tour-price-label" data-i18n="common.fromPrice">Giá từ</span>
+                  <span class="tour-price-old" data-i18n="trung.t09.priceOld">21.990.000đ</span>
+                  <span class="tour-price-current" data-i18n="trung.t09.priceCurrent">19.490.000đ</span>
+                </div>
+                <div class="tour-card-actions">
+                  <a href="tours/tour-09.html" class="btn btn-outline tour-detail-btn" data-i18n="common.viewDetails">Xem chi tiết</a>
+                  <button type="button" class="tour-add-cart-btn btn-add-cart-quick btn-add-to-cart" data-tour-id="tour-09" data-price="19490000" data-i18n-aria="common.addToCart" aria-label="Thêm vào giỏ">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z" /><line x1="3" y1="6" x2="21" y2="6" /><line x1="12" y1="11" x2="12" y2="17" /><line x1="9" y1="14" x2="15" y2="14" /></svg>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article
+            class="tour-card reveal reveal-delay-1"
+            data-tour-id="tour-10"
+            data-region="trung"
+            data-price="10990000"
+            data-duration="3"
+            data-rating="4.7"
+            data-tour-name="Quảng Bình — Vương Quốc Hang Động Phong Nha, Động Thiên Đường & Sông Chày"
+          >
+            <div class="tour-card-media">
+              <img src="assets/images/mien-trung/p5.png" alt="Động Phong Nha và thiên nhiên Quảng Bình" class="tour-card-img" loading="lazy" />
+              <div class="tour-card-badges">
+                <span class="tour-badge-duration">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10" /><polyline points="12 6 12 12 16 14" /></svg>
+                  <span data-i18n="trung.t10.duration">6 Ngày 5 Đêm</span>
+                </span>
+              </div>
+              <button type="button" class="tour-wishlist-btn" data-wishlist-id="tour-10" data-i18n-aria="common.saveFavorite" aria-label="Lưu yêu thích">
+                <svg viewBox="0 0 24 24"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z" /></svg>
+              </button>
+            </div>
+
+            <div class="tour-card-body">
+              <div class="tour-card-meta">
+                <span class="tour-card-location">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" /><circle cx="12" cy="10" r="3" /></svg>
+                  <span data-i18n="trung.t10.location">Quảng Bình • Miền Trung</span>
+                </span>
+                <span class="tour-rating">
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" /></svg>
+                  4.7 <span class="tour-rating-count">(186)</span>
+                </span>
+              </div>
+
+              <h3 class="tour-card-title">
+                <a href="tours/tour-10.html" data-i18n="trung.t10.title">Quảng Bình — Vương Quốc Hang Động Phong Nha, Động Thiên Đường &amp; Sông Chày</a>
+              </h3>
+              <p class="tour-card-desc" data-i18n="trung.t10.desc">
+                Chiêm ngưỡng kiệt tác thạch nhũ hàng triệu năm tại Động Thiên Đường, đi thuyền ngược sông Son vào Động Phong Nha và trải nghiệm zipline trên dòng Sông Chày xanh ngọc.
+              </p>
+
+              <div class="tour-specs-box">
+                <span class="tour-spec-item">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10" /><path d="M12 8v4l3 3" /></svg>
+                  <span data-i18n="trung.t10.spec1">Khởi hành: TP. HCM</span>
+                </span>
+                <span class="tour-spec-item">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z" /></svg>
+                  <span data-i18n="trung.t10.spec2">Sun Spa Resort &amp; Villas 5★</span>
+                </span>
+              </div>
+
+              <div class="tour-card-tags">
+                <span class="tour-highlight-tag" data-i18n="trung.t10.tag1">Động Thiên Đường</span>
+                <span class="tour-highlight-tag" data-i18n="trung.t10.tag2">Zipline Sông Chày</span>
+              </div>
+
+              <div class="tour-card-footer">
+                <div class="tour-price-group">
+                  <span class="tour-price-label" data-i18n="common.fromPrice">Giá từ</span>
+                  <span class="tour-price-old" data-i18n="trung.t10.priceOld">12.590.000đ</span>
+                  <span class="tour-price-current" data-i18n="trung.t10.priceCurrent">10.990.000đ</span>
+                </div>
+                <div class="tour-card-actions">
+                  <a href="tours/tour-10.html" class="btn btn-outline tour-detail-btn" data-i18n="common.viewDetails">Xem chi tiết</a>
+                  <button type="button" class="tour-add-cart-btn btn-add-cart-quick btn-add-to-cart" data-tour-id="tour-10" data-price="10990000" data-i18n-aria="common.addToCart" aria-label="Thêm vào giỏ">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z" /><line x1="3" y1="6" x2="21" y2="6" /><line x1="12" y1="11" x2="12" y2="17" /><line x1="9" y1="14" x2="15" y2="14" /></svg>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Ẩm thực -->
+    <section class="section-padding bg-tint" id="central-cuisine">
+      <div class="container">
+        <div class="section-header text-center reveal">
+          <span class="section-eyebrow" data-i18n="trung.food.eyebrow">Bản Đồ Mỹ Vị Miền Trung</span>
+          <h2 class="section-title" data-i18n-html="trung.food.title">
+            Tinh Hoa <span class="text-italic-accent">Ẩm Thực Miền Trung</span>
+          </h2>
+          <p class="section-subtitle" data-i18n="trung.food.subtitle">
+            Đậm đà hương sả ruốc, cầu kỳ từ nghệ thuật yến tiệc cung đình Huế đến những thức quà di sản phố Hội và hải sản tươi ngọt duyên hải.
+          </p>
+        </div>
+
+        <div class="culinary-grid">
+          <article class="culinary-card reveal">
+            <div class="culinary-media">
+              <img src="assets/images/mien-trung/p6.png" alt="Bún bò Huế đậm đà" loading="lazy" />
+              <span class="culinary-origin" data-i18n="trung.food.m1Origin">Cố Đô Huế</span>
+              <span class="culinary-num-badge" aria-hidden="true">01</span>
+            </div>
+            <div class="culinary-body">
+              <span class="culinary-flavor-tag" data-i18n="trung.food.m1Tag">Đậm đà • Cung đình</span>
+              <h3 class="culinary-title" data-i18n="trung.food.m1Title">Bún Bò Huế</h3>
+              <p class="culinary-desc" data-i18n="trung.food.m1Desc">
+                Nước dùng óng ánh dầu điều quyện hương sả tươi và mắm ruốc Huế lắng trong, ăn cùng bắp bò hoa, chả cua và đĩa rau ghém hoa chuối thái mỏng tinh tế.
+              </p>
+              <div class="culinary-note" data-i18n="trung.food.m1Note">Niềm tự hào ẩm thực hàng đầu của kinh thành Huế</div>
+            </div>
+          </article>
+
+          <article class="culinary-card reveal reveal-delay-1">
+            <div class="culinary-media">
+              <img src="assets/images/mien-trung/p7.png" alt="Mì Quảng xứ Quảng" loading="lazy" />
+              <span class="culinary-origin" data-i18n="trung.food.m2Origin">Quảng Nam • Đà Nẵng</span>
+              <span class="culinary-num-badge" aria-hidden="true">02</span>
+            </div>
+            <div class="culinary-body">
+              <span class="culinary-flavor-tag" data-i18n="trung.food.m2Tag">Sánh đậm • Thảo mộc Trà Quế</span>
+              <h3 class="culinary-title" data-i18n="trung.food.m2Title">Mì Quảng Xứ Quảng</h3>
+              <p class="culinary-desc" data-i18n="trung.food.m2Desc">
+                Sợi mì gạo vàng nghệ bản dày thấm đẫm nước nhưn tôm thịt rim sánh, bẻ thêm miếng bánh tráng mè nướng giòn rụm và đậu phộng rang thơm bùi.
+              </p>
+              <div class="culinary-note" data-i18n="trung.food.m2Note">Hồn cốt mộc mạc mà sâu sắc của người dân đất Quảng</div>
+            </div>
+          </article>
+
+          <article class="culinary-card reveal reveal-delay-2">
+            <div class="culinary-media">
+              <img src="assets/images/mien-trung/p8.png" alt="Cao lầu Hội An" loading="lazy" />
+              <span class="culinary-origin" data-i18n="trung.food.m3Origin">Phố Cổ Hội An</span>
+              <span class="culinary-num-badge" aria-hidden="true">03</span>
+            </div>
+            <div class="culinary-body">
+              <span class="culinary-flavor-tag" data-i18n="trung.food.m3Tag">Dai giòn • Giao thoa thương cảng</span>
+              <h3 class="culinary-title" data-i18n="trung.food.m3Title">Cao Lầu Phố Hội</h3>
+              <p class="culinary-desc" data-i18n="trung.food.m3Desc">
+                Sợi mì nhào từ nước giếng cổ Bá Lễ và tro củi Cù Lao Chàm tạo độ dai giòn độc nhất, hòa quyện cùng thịt xá xíu rim mật và da heo chiên giòn tan.
+              </p>
+              <div class="culinary-note" data-i18n="trung.food.m3Note">Di sản vị giác thế kỷ XVII chỉ trọn vẹn ngay tại Hội An</div>
+            </div>
+          </article>
+
+          <article class="culinary-card reveal reveal-delay-3">
+            <div class="culinary-media">
+              <img src="assets/images/mien-trung/p9.png" alt="Bánh bèo nậm lọc Huế và hải sản duyên hải miền Trung" loading="lazy" />
+              <span class="culinary-origin" data-i18n="trung.food.m4Origin">Huế • Nha Trang</span>
+              <span class="culinary-num-badge" aria-hidden="true">04</span>
+            </div>
+            <div class="culinary-body">
+              <span class="culinary-flavor-tag" data-i18n="trung.food.m4Tag">Tinh xảo • Mặn mòi biển ngọc</span>
+              <h3 class="culinary-title" data-i18n="trung.food.m4Title">Bánh Bèo Nậm Lọc</h3>
+              <p class="culinary-desc" data-i18n="trung.food.m4Desc">
+                Khay bánh Huế chén nhỏ rắc tôm chấy cầu kỳ đối xứng cùng tôm hùm, nhum nướng và bún chả cá ngọt thanh vừa đánh bắt từ vịnh biển Nam Trung Bộ.
+              </p>
+              <div class="culinary-note" data-i18n="trung.food.m4Note">Trọn vẹn cả nét khéo léo kinh kỳ lẫn vị tươi nguyên biển cả</div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Văn hóa và di sản -->
+    <section class="section-padding" id="central-culture">
+      <div class="container">
+        <div class="section-header text-center reveal">
+          <span class="section-eyebrow" data-i18n="trung.culture.eyebrow">Con Đường Di Sản Thế Giới</span>
+          <h2 class="section-title" data-i18n-html="trung.culture.title">
+            Văn Hóa <span class="text-italic-accent">Cung Đình &amp; Giao Thoa</span>
+          </h2>
+          <p class="section-subtitle" data-i18n="trung.culture.subtitle">
+            Cung đường tập trung mật độ di sản UNESCO dày đặc nhất Việt Nam — nơi hoàng cung triều Nguyễn, thương cảng Hội An và tháp cổ Chăm Pa cùng tỏa sáng.
+          </p>
+        </div>
+
+        <div class="culture-editorial-list">
+          <article class="culture-editorial-row reveal">
+            <div class="culture-media">
+              <img src="assets/images/mien-trung/p10.png" alt="Nhã nhạc cung đình và Đại Nội Huế" loading="lazy" />
+              <span class="culture-pillar-index">01 / HERITAGE</span>
+            </div>
+            <div class="culture-content">
+              <span class="culture-kicker" data-i18n="trung.culture.c1Kicker">Di Sản Kép UNESCO • Thừa Thiên Huế</span>
+              <h3 class="culture-title" data-i18n="trung.culture.c1Title">Nhã Nhạc Cung Đình &amp; Quần Thể Cố Đô Huế</h3>
+              <p class="culture-desc" data-i18n="trung.culture.c1Desc">
+                Từng là kinh đô của vương triều Nguyễn suốt 143 năm, Huế bảo tồn nguyên vẹn vẻ uy nghiêm của Hoàng Thành, Tử Cấm Thành và các lăng tẩm ẩn mình giữa đồi thông soi bóng sông Hương. Trong không gian vàng son ấy, thanh âm Nhã nhạc cung đình trang nhã vang lên như đưa lữ khách chạm vào chiều sâu hoàng triều xưa.
+              </p>
+              <div class="culture-highlight-box">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <circle cx="12" cy="12" r="10" /><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76" />
+                </svg>
+                <span data-i18n-html="trung.culture.c1Note"><strong>Trải nghiệm gợi ý:</strong> Thưởng thức Nhã nhạc tại Duyệt Thị Đường cổ kính và thả hoa đăng nghe ca Huế trên sông Hương.</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="culture-editorial-row is-reversed reveal">
+            <div class="culture-media">
+              <img src="assets/images/mien-trung/p11.png" alt="Phố cổ Hội An và nghệ thuật đèn lồng" loading="lazy" />
+              <span class="culture-pillar-index">02 / HERITAGE</span>
+            </div>
+            <div class="culture-content">
+              <span class="culture-kicker" data-i18n="trung.culture.c2Kicker">Thương Cảng Trăm Năm • Quảng Nam</span>
+              <h3 class="culture-title" data-i18n="trung.culture.c2Title">Phố Cổ Hội An &amp; Nghệ Thuật Đèn Lồng</h3>
+              <p class="culture-desc" data-i18n="trung.culture.c2Desc">
+                Những nếp nhà gỗ tường vàng phủ giàn hoa giấy, Chùa Cầu hơn bốn thế kỷ và hàng vạn chiếc đèn lồng lụa thủ công dệt nên vẻ đẹp giao thoa Việt – Nhật – Hoa hiếm có. Khi màn đêm buông xuống bên dòng sông Hoài, cả phố cổ hóa thành một miền ký ức yên bình, lãng mạn tựa tranh vẽ.
+              </p>
+              <div class="culture-highlight-box">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <circle cx="12" cy="12" r="10" /><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76" />
+                </svg>
+                <span data-i18n-html="trung.culture.c2Note"><strong>Trải nghiệm gợi ý:</strong> Tự tay làm đèn lồng lụa tre cùng nghệ nhân phố Hội và đi thuyền nan ngắm phố lên đèn.</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="culture-editorial-row reveal">
+            <div class="culture-media">
+              <img src="assets/images/mien-trung/p12.png" alt="Thánh địa Mỹ Sơn và nghệ thuật Bài Chòi Trung Bộ" loading="lazy" />
+              <span class="culture-pillar-index">03 / HERITAGE</span>
+            </div>
+            <div class="culture-content">
+              <span class="culture-kicker" data-i18n="trung.culture.c3Kicker">Văn Minh Cổ Đại &amp; Dân Gian • Trung Bộ</span>
+              <h3 class="culture-title" data-i18n="trung.culture.c3Title">Di Sản Tháp Chăm Mỹ Sơn &amp; Nghệ Thuật Bài Chòi</h3>
+              <p class="culture-desc" data-i18n="trung.culture.c3Desc">
+                Ẩn giữa thung lũng xanh thẳm, những cụm đền tháp gạch nung không mạch vữa tại Mỹ Sơn và Ponagar cùng vũ điệu Apsara uyển chuyển kể lại huyền sử rực rỡ của vương quốc Chăm Pa cổ. Hòa nhịp cùng di sản ấy là hội hô Bài Chòi dân gian dí dỏm, mộc mạc gắn kết cộng đồng cư dân miền biển suốt bao đời.
+              </p>
+              <div class="culture-highlight-box">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <circle cx="12" cy="12" r="10" /><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76" />
+                </svg>
+                <span data-i18n-html="trung.culture.c3Note"><strong>Trải nghiệm gợi ý:</strong> Chiêm ngưỡng múa Chăm dưới chân tháp cổ Mỹ Sơn lúc bình minh và dự hội Bài Chòi đêm phố cổ.</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Lễ hội -->
+    <section class="section-padding bg-tint" id="central-festivals">
+      <div class="container">
+        <div class="section-header text-center reveal">
+          <span class="section-eyebrow" data-i18n="trung.fest.eyebrow">Sắc Màu Lễ Hội Duyên Hải</span>
+          <h2 class="section-title" data-i18n-html="trung.fest.title">
+            Lễ Hội Miền Trung <span class="text-italic-accent">Rực Rỡ Bốn Mùa</span>
+          </h2>
+          <p class="section-subtitle" data-i18n="trung.fest.subtitle">
+            Từ ánh pháo hoa rực sáng sông Hàn đến đêm hội đèn lồng cổ tích và lễ hội cung đình trang trọng, miền Trung luôn biết cách níu chân du khách.
+          </p>
+        </div>
+
+        <div class="festival-grid">
+          <article class="festival-card reveal">
+            <div class="festival-media">
+              <img src="assets/images/mien-trung/p13.png" alt="Festival Huế" loading="lazy" />
+              <span class="festival-time-badge" data-i18n="trung.fest.f1Time">Tháng 4 – Tháng 6</span>
+            </div>
+            <div class="festival-body">
+              <span class="festival-location" data-i18n="trung.fest.f1Loc">TP. Huế • Thừa Thiên Huế</span>
+              <h3 class="festival-title" data-i18n="trung.fest.f1Title">Festival Huế — Đêm Hoàng Cung &amp; Lễ Hội Áo Dài</h3>
+              <p class="festival-desc" data-i18n="trung.fest.f1Desc">
+                Sự kiện văn hóa nghệ thuật tầm cỡ quốc tế tái hiện trọn vẹn vẻ lộng lẫy của Hoàng cung triều Nguyễn, lễ hội Áo dài rực rỡ, biểu diễn nghệ thuật đường phố và ẩm thực cung đình.
+              </p>
+            </div>
+          </article>
+
+          <article class="festival-card reveal reveal-delay-1">
+            <div class="festival-media">
+              <img src="assets/images/mien-trung/p14.png" alt="Lễ hội Pháo hoa Quốc tế Đà Nẵng" loading="lazy" />
+              <span class="festival-time-badge" data-i18n="trung.fest.f2Time">Tháng 6 – Tháng 7</span>
+            </div>
+            <div class="festival-body">
+              <span class="festival-location" data-i18n="trung.fest.f2Loc">Sông Hàn • Đà Nẵng</span>
+              <h3 class="festival-title" data-i18n="trung.fest.f2Title">Lễ Hội Pháo Hoa Quốc Tế Đà Nẵng (DIFF)</h3>
+              <p class="festival-desc" data-i18n="trung.fest.f2Desc">
+                Bầu trời sông Hàn bừng sáng suốt mùa hè với những màn trình diễn pháo hoa nghệ thuật kết hợp âm nhạc đỉnh cao từ các đội thi hàng đầu thế giới, biến Đà Nẵng thành tâm điểm lễ hội châu Á.
+              </p>
+            </div>
+          </article>
+
+          <article class="festival-card reveal">
+            <div class="festival-media">
+              <img src="assets/images/mien-trung/p15.png" alt="Đêm rằm phố cổ Hội An" loading="lazy" />
+              <span class="festival-time-badge" data-i18n="trung.fest.f3Time">Ngày 14 Âm Lịch Hàng Tháng</span>
+            </div>
+            <div class="festival-body">
+              <span class="festival-location" data-i18n="trung.fest.f3Loc">Phố Cổ • Hội An</span>
+              <h3 class="festival-title" data-i18n="trung.fest.f3Title">Đêm Rằm Phố Cổ &amp; Lễ Hội Thả Hoa Đăng</h3>
+              <p class="festival-desc" data-i18n="trung.fest.f3Desc">
+                Toàn bộ phố cổ tắt đèn điện, chỉ còn ánh sáng lung linh từ hàng nghìn chiếc đèn lồng lụa và hoa đăng trôi trên dòng sông Hoài, mang lại cảm giác như bước ngược thời gian về thế kỷ XVII.
+              </p>
+            </div>
+          </article>
+
+          <article class="festival-card reveal reveal-delay-1">
+            <div class="festival-media">
+              <img src="assets/images/mien-trung/p16.png" alt="Lễ hội Cầu Ngư miền biển" loading="lazy" />
+              <span class="festival-time-badge" data-i18n="trung.fest.f4Time">Tháng 1 – Tháng 3 ÂL</span>
+            </div>
+            <div class="festival-body">
+              <span class="festival-location" data-i18n="trung.fest.f4Loc">Đà Nẵng • Nha Trang • Quy Nhơn</span>
+              <h3 class="festival-title" data-i18n="trung.fest.f4Title">Lễ Hội Cầu Ngư — Tín Ngưỡng Biển Cả</h3>
+              <p class="festival-desc" data-i18n="trung.fest.f4Desc">
+                Lễ hội truyền thống lâu đời của ngư dân duyên hải cầu cho mưa thuận gió hòa, tôm cá đầy khoang với nghi thức rước Cá Ông trên biển, hát Bả Trạo và hội đua thuyền rộn ràng.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Chân trang -->
+  <div class="footer-wave from-tint" aria-hidden="true">
+    <svg viewBox="0 0 1440 84" preserveAspectRatio="none">
+      <path d="M0,48 C280,92 560,6 880,44 C1120,72 1300,30 1440,18 L1440,84 L0,84 Z" />
+    </svg>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container footer-main">
+      <div class="footer-grid">
+        <div>
+          <a href="index.html" class="brand-logo footer-brand-logo">
+            <span class="brand-mark" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <path d="M12 2L14.8 8.6L22 9.4L16.5 14L18.2 21L12 17.3L5.8 21L7.5 14L2 9.4L9.2 8.6L12 2Z" />
+              </svg>
+            </span>
+            <span class="brand-text">
+              <span class="brand-name" data-i18n="brand.name">AZURE VIETNAM</span>
+              <span class="brand-tagline" data-i18n="brand.tagline">Hành Trình Tinh Hoa</span>
+            </span>
+          </a>
+          <p class="footer-desc" data-i18n="footer.desc">
+            Kiến tạo những hành trình du lịch bản địa tinh tế, tôn vinh vẻ đẹp thiên nhiên, chiều sâu văn hóa và nghệ thuật ẩm thực Việt Nam.
+          </p>
+        </div>
+
+        <div>
+          <h3 class="footer-col-title" data-i18n="footer.colExplore">Khám Phá Miền Đất</h3>
+          <ul class="footer-links">
+            <li><a href="index.html" data-i18n="nav.home">Trang chủ</a></li>
+            <li><a href="mien-bac.html" data-i18n="nav.north">Miền Bắc</a></li>
+            <li><a href="mien-trung.html" data-i18n="nav.central">Miền Trung</a></li>
+            <li><a href="mien-nam.html" data-i18n="nav.south">Miền Nam</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-col-title" data-i18n="footer.colSupport">Hỗ Trợ Du Khách</h3>
+          <ul class="footer-links">
+
+            <li><a href="cart.html" data-i18n="footer.linkCart">Giỏ hành trình</a></li>
+            <li><a href="vouchers.html" data-i18n="footer.linkVouchers">Kho mã ưu đãi</a></li>
+            <li><a href="contact.html" data-i18n="footer.linkContact">Tư vấn riêng 24/7</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-col-title" data-i18n="footer.colContact">Kết Nối &amp; Bản Tin</h3>
+          <ul class="footer-contact-list">
+            <li class="footer-contact-item"><span data-i18n="footer.address">Tầng 12, Số 88 Đồng Khởi, Quận 1, TP. Hồ Chí Minh</span></li>
+            <li class="footer-contact-item"><span data-i18n="footer.phone">1900 6886 (08:00 – 22:00)</span></li>
+            <li class="footer-contact-item"><span data-i18n="footer.email">concierge@azurevietnam.vn</span></li>
+          </ul>
+          <form id="footer-newsletter-form" class="footer-newsletter" novalidate>
+            <input type="email" name="newsletter_email" data-i18n-placeholder="footer.newsletterPlaceholder" placeholder="Nhập email nhận ưu đãi riêng..." required />
+            <button type="submit" data-i18n="footer.newsletterBtn">Đăng ký</button>
+          </form>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <span data-i18n="footer.copyright">© 2026 AZURE VIETNAM. Bảo lưu mọi quyền.</span>
+        <div class="footer-legal-links">
+          <a href="policy.html#privacy" data-i18n="footer.privacy">Chính sách bảo mật</a>
+          <a href="policy.html#terms" data-i18n="footer.terms">Điều khoản dịch vụ</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <div id="music-pill" class="music-pill" role="region" aria-label="Trình phát nhạc nền">
+    <button type="button" id="music-toggle-btn" class="music-play-btn" aria-pressed="false" data-i18n-aria="music.toggleAria" aria-label="Phát hoặc tạm dừng nhạc nền">
+      <span class="music-pulse-dot" aria-hidden="true"></span>
+      <svg class="icon-play" viewBox="0 0 24 24" aria-hidden="true"><polygon points="6 4 20 12 6 20 6 4" /></svg>
+      <svg class="icon-pause" viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="4" width="4" height="16" rx="1" /><rect x="14" y="4" width="4" height="16" rx="1" /></svg>
+    </button>
+    <div class="music-eq" aria-hidden="true"><span class="eq-bar"></span><span class="eq-bar"></span><span class="eq-bar"></span></div>
+    <div class="music-info">
+      <span id="music-status-label" class="music-status-label" data-i18n="music.paused">Tạm dừng</span>
+      <div class="music-track-viewport">
+        <span id="music-track-title" class="music-track-title" data-i18n="music.track.trung">Khúc Ca Miền Trung — Di Sản &amp; Biển Xanh</span>
+      </div>
+    </div>
+    <div class="music-volume-wrap">
+      <svg class="music-volume-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+        <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5" />
+        <path d="M15.54 8.46a5 5 0 0 1 0 7.07" />
+      </svg>
+      <input type="range" id="music-volume-slider" class="music-volume-slider" min="0" max="1" step="0.01" value="0.45" data-i18n-aria="music.volumeAria" aria-label="Điều chỉnh âm lượng nhạc nền" />
+    </div>
+  </div>
+
+  <script src="js/lang.js"></script>
+  <script src="js/audio.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/cart.js"></script>
+
+  <script>
+    (function () {
+      'use strict';
+
+      if (typeof window.registerTranslations === 'function') {
+        window.registerTranslations({
+          vi: {
+            'trung.pageTitle': 'Miền Trung — Con Đường Di Sản & Biển Xanh Cát Trắng | AZURE VIETNAM',
+            'trung.hero.title': 'Miền Trung — Con Đường Di Sản & Biển Xanh Cát Trắng',
+            'trung.hero.desc': 'Nơi hội tụ những di sản UNESCO uy nghiêm, phố cổ đèn lồng huyền ảo, vương quốc hang động kỳ vĩ và dải bờ biển nắng vàng rực rỡ nhất Việt Nam.',
+            'trung.tours.eyebrow': 'Tuyển Chọn Miền Trung',
+            'trung.tours.title': '5 Hành Trình <span class="text-italic-accent">Di Sản & Biển Ngọc</span>',
+            'trung.tours.subtitle': 'Những cung đường kết nối cố đô Huế trầm mặc, phố cổ Hội An lung linh, vịnh biển Quy Nhơn – Nha Trang và kỳ quan hang động Quảng Bình.',
+
+            'trung.t06.duration': '4 Ngày 3 Đêm',
+            'trung.t06.location': 'Đà Nẵng • Miền Trung',
+            'trung.t06.title': 'Đà Nẵng — Hội An & Cầu Vàng Bà Nà Hills',
+            'trung.t06.desc': 'Dạo bước giữa phố cổ đèn lồng, thả hoa đăng trên sông Hoài, nghỉ dưỡng resort biển Mỹ Khê 5 sao và đón bình minh trên Cầu Vàng giữa mây trời Bà Nà.',
+            'trung.t06.spec1': 'Khởi hành: TP. HCM',
+            'trung.t06.spec2': 'Indochine Oceanfront Resort 5★',
+            'trung.t06.tag1': 'Cầu Vàng Bà Nà',
+            'trung.t06.tag2': 'Đèn lồng Hội An',
+            'trung.t06.priceOld': '9.200.000đ',
+            'trung.t06.priceCurrent': '8.390.000đ',
+
+            'trung.t07.duration': '5 Ngày 4 Đêm',
+            'trung.t07.location': 'Thừa Thiên Huế • Miền Trung',
+            'trung.t07.title': 'Huế — Kinh Thành Cổ Kính & Nhã Nhạc Sông Hương',
+            'trung.t07.desc': 'Khám phá Đại Nội, lăng Khải Định, chùa Thiên Mụ uy nghiêm, thưởng thức yến tiệc cung đình và lắng nghe ca Huế trên thuyền rồng xuôi dòng sông Hương về đêm.',
+            'trung.t07.spec1': 'Khởi hành: TP. HCM',
+            'trung.t07.spec2': 'Azerai La Residence Hue 5★ & Pilgrimage Village 5★',
+            'trung.t07.tag1': 'Đại Nội Huế',
+            'trung.t07.tag2': 'Thuyền rồng sông Hương',
+            'trung.t07.priceOld': '10.490.000đ',
+            'trung.t07.priceCurrent': '9.290.000đ',
+
+            'trung.t08.duration': '4 Ngày 3 Đêm',
+            'trung.t08.location': 'Bình Định • Phú Yên',
+            'trung.t08.title': 'Quy Nhơn — Phú Yên: Kỳ Co Eo Gió & Xứ Hoa Vàng Cỏ Xanh',
+            'trung.t08.desc': 'Lặn ngắm san hô tại bãi Kỳ Co trong vắt, ngắm hoàng hôn trên cung đường ven biển Eo Gió, khám phá Gành Đá Đĩa kỳ thú và Bãi Xép thơ mộng.',
+            'trung.t08.spec1': 'Khởi hành: TP. HCM',
+            'trung.t08.spec2': 'Anantara Quy Nhon Villas 5★ & Zannier Hotels Bãi San Hô 5★',
+            'trung.t08.tag1': 'Kỳ Co – Eo Gió',
+            'trung.t08.tag2': 'Gành Đá Đĩa',
+            'trung.t08.priceOld': '6.790.000đ',
+            'trung.t08.priceCurrent': '5.890.000đ',
+
+            'trung.t09.duration': '12 Ngày 11 Đêm',
+            'trung.t09.location': 'Khánh Hòa • Đà Lạt',
+            'trung.t09.title': 'Nha Trang — Vịnh Biển Thiên Đường, Hòn Mun & Cao Nguyên Lâm Viên',
+            'trung.t09.desc': 'Du ngoạn vịnh biển đẹp bậc nhất thế giới bằng du thuyền, lặn ngắm rạn san hô Hòn Mun, tắm bùn khoáng nóng và chiêm ngưỡng quần thể Tháp Bà Ponagar cổ kính.',
+            'trung.t09.spec1': 'Khởi hành: TP. HCM',
+            'trung.t09.spec2': 'Six Senses Ninh Van Bay 5★',
+            'trung.t09.tag1': 'Lặn san hô Hòn Mun',
+            'trung.t09.tag2': 'Tắm bùn khoáng',
+            'trung.t09.priceOld': '21.990.000đ',
+            'trung.t09.priceCurrent': '19.490.000đ',
+
+            'trung.t10.duration': '6 Ngày 5 Đêm',
+            'trung.t10.location': 'Quảng Bình • Miền Trung',
+            'trung.t10.title': 'Quảng Bình — Vương Quốc Hang Động Phong Nha, Động Thiên Đường & Sông Chày',
+            'trung.t10.desc': 'Chiêm ngưỡng kiệt tác thạch nhũ hàng triệu năm tại Động Thiên Đường, đi thuyền ngược sông Son vào Động Phong Nha và trải nghiệm zipline trên dòng Sông Chày xanh ngọc.',
+            'trung.t10.spec1': 'Khởi hành: TP. HCM',
+            'trung.t10.spec2': 'Sun Spa Resort & Villas 5★',
+            'trung.t10.tag1': 'Động Thiên Đường',
+            'trung.t10.tag2': 'Zipline Sông Chày',
+            'trung.t10.priceOld': '12.590.000đ',
+            'trung.t10.priceCurrent': '10.990.000đ',
+
+            'trung.food.eyebrow': 'Bản Đồ Mỹ Vị Miền Trung',
+            'trung.food.title': 'Tinh Hoa <span class="text-italic-accent">Ẩm Thực Miền Trung</span>',
+            'trung.food.subtitle': 'Đậm đà hương sả ruốc, cầu kỳ từ nghệ thuật yến tiệc cung đình Huế đến những thức quà di sản phố Hội và hải sản tươi ngọt duyên hải.',
+            'trung.food.m1Origin': 'Cố Đô Huế',
+            'trung.food.m1Tag': 'Đậm đà • Cung đình',
+            'trung.food.m1Title': 'Bún Bò Huế',
+            'trung.food.m1Desc': 'Nước dùng óng ánh dầu điều quyện hương sả tươi và mắm ruốc Huế lắng trong, ăn cùng bắp bò hoa, chả cua và đĩa rau ghém hoa chuối thái mỏng tinh tế.',
+            'trung.food.m1Note': 'Niềm tự hào ẩm thực hàng đầu của kinh thành Huế',
+            'trung.food.m2Origin': 'Quảng Nam • Đà Nẵng',
+            'trung.food.m2Tag': 'Sánh đậm • Thảo mộc Trà Quế',
+            'trung.food.m2Title': 'Mì Quảng Xứ Quảng',
+            'trung.food.m2Desc': 'Sợi mì gạo vàng nghệ bản dày thấm đẫm nước nhưn tôm thịt rim sánh, bẻ thêm miếng bánh tráng mè nướng giòn rụm và đậu phộng rang thơm bùi.',
+            'trung.food.m2Note': 'Hồn cốt mộc mạc mà sâu sắc của người dân đất Quảng',
+            'trung.food.m3Origin': 'Phố Cổ Hội An',
+            'trung.food.m3Tag': 'Dai giòn • Giao thoa thương cảng',
+            'trung.food.m3Title': 'Cao Lầu Phố Hội',
+            'trung.food.m3Desc': 'Sợi mì nhào từ nước giếng cổ Bá Lễ và tro củi Cù Lao Chàm tạo độ dai giòn độc nhất, hòa quyện cùng thịt xá xíu rim mật và da heo chiên giòn tan.',
+            'trung.food.m3Note': 'Di sản vị giác thế kỷ XVII chỉ trọn vẹn ngay tại Hội An',
+            'trung.food.m4Origin': 'Huế • Nha Trang',
+            'trung.food.m4Tag': 'Tinh xảo • Mặn mòi biển ngọc',
+            'trung.food.m4Title': 'Bánh Bèo Nậm Lọc',
+            'trung.food.m4Desc': 'Khay bánh Huế chén nhỏ rắc tôm chấy cầu kỳ đối xứng cùng tôm hùm, nhum nướng và bún chả cá ngọt thanh vừa đánh bắt từ vịnh biển Nam Trung Bộ.',
+            'trung.food.m4Note': 'Trọn vẹn cả nét khéo léo kinh kỳ lẫn vị tươi nguyên biển cả',
+
+            'trung.culture.eyebrow': 'Con Đường Di Sản Thế Giới',
+            'trung.culture.title': 'Văn Hóa <span class="text-italic-accent">Cung Đình & Giao Thoa</span>',
+            'trung.culture.subtitle': 'Cung đường tập trung mật độ di sản UNESCO dày đặc nhất Việt Nam — nơi hoàng cung triều Nguyễn, thương cảng Hội An và tháp cổ Chăm Pa cùng tỏa sáng.',
+            'trung.culture.c1Kicker': 'Di Sản Kép UNESCO • Thừa Thiên Huế',
+            'trung.culture.c1Title': 'Nhã Nhạc Cung Đình & Quần Thể Cố Đô Huế',
+            'trung.culture.c1Desc': 'Từng là kinh đô của vương triều Nguyễn suốt 143 năm, Huế bảo tồn nguyên vẹn vẻ uy nghiêm của Hoàng Thành, Tử Cấm Thành và các lăng tẩm ẩn mình giữa đồi thông soi bóng sông Hương. Trong không gian vàng son ấy, thanh âm Nhã nhạc cung đình trang nhã vang lên như đưa lữ khách chạm vào chiều sâu hoàng triều xưa.',
+            'trung.culture.c1Note': '<strong>Trải nghiệm gợi ý:</strong> Thưởng thức Nhã nhạc tại Duyệt Thị Đường cổ kính và thả hoa đăng nghe ca Huế trên sông Hương.',
+            'trung.culture.c2Kicker': 'Thương Cảng Trăm Năm • Quảng Nam',
+            'trung.culture.c2Title': 'Phố Cổ Hội An & Nghệ Thuật Đèn Lồng',
+            'trung.culture.c2Desc': 'Những nếp nhà gỗ tường vàng phủ giàn hoa giấy, Chùa Cầu hơn bốn thế kỷ và hàng vạn chiếc đèn lồng lụa thủ công dệt nên vẻ đẹp giao thoa Việt – Nhật – Hoa hiếm có. Khi màn đêm buông xuống bên dòng sông Hoài, cả phố cổ hóa thành một miền ký ức yên bình, lãng mạn tựa tranh vẽ.',
+            'trung.culture.c2Note': '<strong>Trải nghiệm gợi ý:</strong> Tự tay làm đèn lồng lụa tre cùng nghệ nhân phố Hội và đi thuyền nan ngắm phố lên đèn.',
+            'trung.culture.c3Kicker': 'Văn Minh Cổ Đại & Dân Gian • Trung Bộ',
+            'trung.culture.c3Title': 'Di Sản Tháp Chăm Mỹ Sơn & Nghệ Thuật Bài Chòi',
+            'trung.culture.c3Desc': 'Ẩn giữa thung lũng xanh thẳm, những cụm đền tháp gạch nung không mạch vữa tại Mỹ Sơn và Ponagar cùng vũ điệu Apsara uyển chuyển kể lại huyền sử rực rỡ của vương quốc Chăm Pa cổ. Hòa nhịp cùng di sản ấy là hội hô Bài Chòi dân gian dí dỏm, mộc mạc gắn kết cộng đồng cư dân miền biển suốt bao đời.',
+            'trung.culture.c3Note': '<strong>Trải nghiệm gợi ý:</strong> Chiêm ngưỡng múa Chăm dưới chân tháp cổ Mỹ Sơn lúc bình minh và dự hội Bài Chòi đêm phố cổ.',
+
+            'trung.fest.eyebrow': 'Sắc Màu Lễ Hội Duyên Hải',
+            'trung.fest.title': 'Lễ Hội Miền Trung <span class="text-italic-accent">Rực Rỡ Bốn Mùa</span>',
+            'trung.fest.subtitle': 'Từ ánh pháo hoa rực sáng sông Hàn đến đêm hội đèn lồng cổ tích và lễ hội cung đình trang trọng, miền Trung luôn biết cách níu chân du khách.',
+            'trung.fest.f1Time': 'Tháng 4 – Tháng 6',
+            'trung.fest.f1Loc': 'TP. Huế • Thừa Thiên Huế',
+            'trung.fest.f1Title': 'Festival Huế — Đêm Hoàng Cung & Lễ Hội Áo Dài',
+            'trung.fest.f1Desc': 'Sự kiện văn hóa nghệ thuật tầm cỡ quốc tế tái hiện trọn vẹn vẻ lộng lẫy của Hoàng cung triều Nguyễn, lễ hội Áo dài rực rỡ, biểu diễn nghệ thuật đường phố và ẩm thực cung đình.',
+            'trung.fest.f2Time': 'Tháng 6 – Tháng 7',
+            'trung.fest.f2Loc': 'Sông Hàn • Đà Nẵng',
+            'trung.fest.f2Title': 'Lễ Hội Pháo Hoa Quốc Tế Đà Nẵng (DIFF)',
+            'trung.fest.f2Desc': 'Bầu trời sông Hàn bừng sáng suốt mùa hè với những màn trình diễn pháo hoa nghệ thuật kết hợp âm nhạc đỉnh cao từ các đội thi hàng đầu thế giới, biến Đà Nẵng thành tâm điểm lễ hội châu Á.',
+            'trung.fest.f3Time': 'Ngày 14 Âm Lịch Hàng Tháng',
+            'trung.fest.f3Loc': 'Phố Cổ • Hội An',
+            'trung.fest.f3Title': 'Đêm Rằm Phố Cổ & Lễ Hội Thả Hoa Đăng',
+            'trung.fest.f3Desc': 'Toàn bộ phố cổ tắt đèn điện, chỉ còn ánh sáng lung linh từ hàng nghìn chiếc đèn lồng lụa và hoa đăng trôi trên dòng sông Hoài, mang lại cảm giác như bước ngược thời gian về thế kỷ XVII.',
+            'trung.fest.f4Time': 'Tháng 1 – Tháng 3 ÂL',
+            'trung.fest.f4Loc': 'Đà Nẵng • Nha Trang • Quy Nhơn',
+            'trung.fest.f4Title': 'Lễ Hội Cầu Ngư — Tín Ngưỡng Biển Cả',
+            'trung.fest.f4Desc': 'Lễ hội truyền thống lâu đời của ngư dân duyên hải cầu cho mưa thuận gió hòa, tôm cá đầy khoang với nghi thức rước Cá Ông trên biển, hát Bả Trạo và hội đua thuyền rộn ràng.'
+          },
+
+          en: {
+            'trung.pageTitle': 'Central Vietnam — Heritage Road & Emerald Coasts | AZURE VIETNAM',
+            'trung.hero.title': 'Central Vietnam — Heritage Road & Emerald Coasts',
+            'trung.hero.desc': 'Home to UNESCO imperial citadels, lantern-lit Hoi An, colossal karst caves, and Vietnam’s most radiant sun-drenched coastlines.',
+            'trung.tours.eyebrow': 'Central Collection',
+            'trung.tours.title': '5 Curated <span class="text-italic-accent">Heritage & Coastal Escapes</span>',
+            'trung.tours.subtitle': 'Signature journeys linking imperial Hue, ancient Hoi An, Quy Nhon & Nha Trang bays, and Quang Binh’s cave kingdom.',
+
+            'trung.t06.duration': '4 Days 3 Nights',
+            'trung.t06.location': 'Da Nang • Central',
+            'trung.t06.title': 'Da Nang — Hoi An Ancient Town & Ba Na Golden Bridge',
+            'trung.t06.desc': 'Stroll beneath glowing lanterns, release river blossoms on the Hoai River, relax at 5-star My Khe beach resorts, and walk the Golden Bridge above the clouds.',
+            'trung.t06.spec1': 'Departure: Ho Chi Minh City',
+            'trung.t06.spec2': 'Indochine Oceanfront Resort 5★',
+            'trung.t06.tag1': 'Golden Bridge',
+            'trung.t06.tag2': 'Hoi An Lanterns',
+            'trung.t06.priceOld': '$368',
+            'trung.t06.priceCurrent': '$336',
+
+            'trung.t07.duration': '5 Days 4 Nights',
+            'trung.t07.location': 'Hue • Central',
+            'trung.t07.title': 'Hue — Imperial Citadel & Perfume River Royal Music',
+            'trung.t07.desc': 'Explore the Forbidden Purple City, Khai Dinh Tomb, and Thien Mu Pagoda, savor an imperial banquet, and enjoy Nha Nhac court music aboard a dragon boat.',
+            'trung.t07.spec1': 'Departure: Ho Chi Minh City',
+            'trung.t07.spec2': 'Azerai La Residence Hue 5★ & Pilgrimage Village 5★',
+            'trung.t07.tag1': 'Imperial Citadel',
+            'trung.t07.tag2': 'Dragon Boat Cruise',
+            'trung.t07.priceOld': '$420',
+            'trung.t07.priceCurrent': '$372',
+
+            'trung.t08.duration': '4 Days 3 Nights',
+            'trung.t08.location': 'Binh Dinh • Phu Yen',
+            'trung.t08.title': 'Quy Nhon — Phu Yen: Ky Co, Eo Gio & Emerald Cliffs',
+            'trung.t08.desc': 'Snorkel crystal-clear Ky Co beach, watch sunset along dramatic Eo Gio coastal cliffs, and marvel at basalt columns at Ganh Da Dia.',
+            'trung.t08.spec1': 'Departure: Ho Chi Minh City',
+            'trung.t08.spec2': 'Anantara Quy Nhon Villas 5★ & Zannier Hotels Bai San Ho 5★',
+            'trung.t08.tag1': 'Ky Co – Eo Gio',
+            'trung.t08.tag2': 'Ganh Da Dia',
+            'trung.t08.priceOld': '$272',
+            'trung.t08.priceCurrent': '$236',
+
+            'trung.t09.duration': '12 Days 11 Nights',
+            'trung.t09.location': 'Khanh Hoa • Da Lat',
+            'trung.t09.title': 'Nha Trang — Paradise Bay, Hon Mun Reef & Lam Vien Plateau',
+            'trung.t09.desc': 'Cruise one of the world’s finest bays, snorkel vibrant coral reefs at Hon Mun Island, unwind in mineral mud baths, and visit ancient Ponagar Cham Towers.',
+            'trung.t09.spec1': 'Departure: Ho Chi Minh City',
+            'trung.t09.spec2': 'Six Senses Ninh Van Bay 5★',
+            'trung.t09.tag1': 'Hon Mun Snorkeling',
+            'trung.t09.tag2': 'Mineral Mud Bath',
+            'trung.t09.priceOld': '$880',
+            'trung.t09.priceCurrent': '$780',
+
+            'trung.t10.duration': '6 Days 5 Nights',
+            'trung.t10.location': 'Quang Binh • Central',
+            'trung.t10.title': 'Quang Binh — Phong Nha, Paradise Cave & Chay River',
+            'trung.t10.desc': 'Marvel at million-year-old stalactites in Paradise Cave, cruise the Son River into Phong Nha Cave, and zipline across emerald Chay River.',
+            'trung.t10.spec1': 'Departure: Ho Chi Minh City',
+            'trung.t10.spec2': 'Sun Spa Resort & Villas 5★',
+            'trung.t10.tag1': 'Paradise Cave',
+            'trung.t10.tag2': 'Chay River Zipline',
+            'trung.t10.priceOld': '$504',
+            'trung.t10.priceCurrent': '$440',
+
+            'trung.food.eyebrow': 'Central Culinary Map',
+            'trung.food.title': 'Essence of <span class="text-italic-accent">Central Cuisine</span>',
+            'trung.food.subtitle': 'Bold lemongrass depth, royal imperial presentation, and fresh ocean catch spanning Hue, ancient Hoi An, and Central bays.',
+            'trung.food.m1Origin': 'Imperial Hue',
+            'trung.food.m1Tag': 'Bold & Aromatic • Royal Heritage',
+            'trung.food.m1Title': 'Bun Bo Hue',
+            'trung.food.m1Desc': 'Fragrant lemongrass and Hue shrimp paste enrich a ruby broth poured over thick rice noodles, marbled beef shank, crab patties, and shredded banana blossom.',
+            'trung.food.m1Note': 'The crowning culinary pride of Imperial Hue',
+            'trung.food.m2Origin': 'Quang Nam • Da Nang',
+            'trung.food.m2Tag': 'Savory & Rich • Tra Que Herbs',
+            'trung.food.m2Title': 'Mi Quang Turmeric Noodles',
+            'trung.food.m2Desc': 'Golden turmeric rice noodles tossed in savory braised shrimp-and-pork reduction, topped with crunchy sesame rice crackers and roasted peanuts.',
+            'trung.food.m2Note': 'The soulful, rustic signature of Quang Nam',
+            'trung.food.m3Origin': 'Hoi An Old Town',
+            'trung.food.m3Tag': 'Springy & Crisp • Trading-Port Fusion',
+            'trung.food.m3Title': 'Hoi An Cao Lau',
+            'trung.food.m3Desc': 'Artisanal noodles kneaded with water from ancient Ba Le Well and island wood ash, crowned with honey-glazed pork and crispy crackers.',
+            'trung.food.m3Note': 'A 17th-century port delicacy found authentically only in Hoi An',
+            'trung.food.m4Origin': 'Hue • Nha Trang',
+            'trung.food.m4Tag': 'Delicate • Coastal Ocean Sweetness',
+            'trung.food.m4Title': 'Royal Rice Cakes',
+            'trung.food.m4Desc': 'Petite steamed Banh Beo, Nam, and Loc topped with golden shrimp floss paired alongside freshly grilled lobster, sea urchin, and Nha Trang fish-cake noodles.',
+            'trung.food.m4Note': 'Uniting royal court delicacy with pure coastal freshness',
+
+            'trung.culture.eyebrow': 'World Heritage Road',
+            'trung.culture.title': 'Imperial & <span class="text-italic-accent">Cross-Cultural Heritage</span>',
+            'trung.culture.subtitle': 'Home to Vietnam’s highest concentration of UNESCO treasures—where Nguyen palaces, Hoi An’s trading port, and Cham sanctuaries converge.',
+            'trung.culture.c1Kicker': 'Dual UNESCO Heritage • Hue',
+            'trung.culture.c1Title': 'Royal Court Music & Complex of Hue Monuments',
+            'trung.culture.c1Desc': 'Seat of the Nguyen Dynasty for 143 years, Hue preserves the majestic Imperial Citadel, Forbidden Purple City, and pine-shaded royal tombs along the Perfume River. Inside historic pavilions, classical Nha Nhac court music transports guests back to imperial ceremonies.',
+            'trung.culture.c1Note': '<strong>Suggested Experience:</strong> Attend a Royal Nha Nhac performance at Duyet Thi Duong Theater and release lanterns on the Perfume River.',
+            'trung.culture.c2Kicker': 'Historic Trading Port • Quang Nam',
+            'trung.culture.c2Title': 'Hoi An Ancient Town & Silk Lantern Craft',
+            'trung.culture.c2Desc': 'Bougainvillea-draped yellow shophouses, the 400-year-old Japanese Covered Bridge, and thousands of handmade silk lanterns weave a rare Vietnamese-Japanese-Chinese tapestry. By nightfall along the Hoai River, the entire Old Town glows like a living painting.',
+            'trung.culture.c2Note': '<strong>Suggested Experience:</strong> Craft your own bamboo-and-silk lantern with local artisans and glide by sampan beneath glowing streets.',
+            'trung.culture.c3Kicker': 'Ancient Kingdom & Folk Art • Central Coast',
+            'trung.culture.c3Title': 'My Son Cham Sanctuary & Bai Choi Folk Art',
+            'trung.culture.c3Desc': 'Nestled inside a lush valley, mortarless red-brick temple towers at My Son and Ponagar awaken over a millennium of Cham Pa civilization through graceful Apsara dances. Along the coast, witty evening Bai Choi sung-card games bring locals and travelers together in laughter.',
+            'trung.culture.c3Note': '<strong>Suggested Experience:</strong> Witness sunrise Cham Apsara dances at My Son Sanctuary and join an evening Bai Choi gathering in Hoi An.',
+
+            'trung.fest.eyebrow': 'Coastal Celebrations',
+            'trung.fest.title': 'Vibrant Central <span class="text-italic-accent">Festivals All Year</span>',
+            'trung.fest.subtitle': 'From international fireworks over the Han River to enchanting full-moon lantern nights and royal pageants.',
+            'trung.fest.f1Time': 'Apr – Jun',
+            'trung.fest.f1Loc': 'Hue • Thua Thien Hue',
+            'trung.fest.f1Title': 'Hue Festival — Royal Night & Ao Dai Show',
+            'trung.fest.f1Desc': 'An international cultural showcase reviving Nguyen Dynasty grandeur with illuminated palace nights, Ao Dai parades, and royal gastronomy.',
+            'trung.fest.f2Time': 'Jun – Jul',
+            'trung.fest.f2Loc': 'Han River • Da Nang',
+            'trung.fest.f2Title': 'Da Nang International Fireworks Festival (DIFF)',
+            'trung.fest.f2Desc': 'Summer skies ignite with choreographed fireworks and music from top global teams, turning Da Nang into Asia’s festival capital.',
+            'trung.fest.f3Time': '14th Lunar Day Monthly',
+            'trung.fest.f3Loc': 'Old Town • Hoi An',
+            'trung.fest.f3Title': 'Hoi An Full-Moon Lantern Night',
+            'trung.fest.f3Desc': 'Electric lights dim as thousands of silk lanterns and floating river candles illuminate the Hoai River in timeless magic.',
+            'trung.fest.f4Time': 'Lunar Jan – Mar',
+            'trung.fest.f4Loc': 'Da Nang • Nha Trang • Quy Nhon',
+            'trung.fest.f4Title': 'Cau Ngu Whale Worship Festival',
+            'trung.fest.f4Desc': 'A centuries-old maritime ritual praying for calm seas and abundant catches with sea processions, Ba Trao chants, and boat races.'
+          },
+
+          zh: {
+            'trung.pageTitle': '越南中部 — 遗产之路与白沙碧海 | AZURE VIETNAM',
+            'trung.hero.title': '越南中部 — 遗产之路与白沙碧海',
+            'trung.hero.desc': '汇聚世界遗产皇城、灯笼古镇会安、奇幻溶洞王国与越南最璀璨的阳光海岸线。',
+            'trung.tours.eyebrow': '中越臻选',
+            'trung.tours.title': '5条 <span class="text-italic-accent">遗产与碧海线路</span>',
+            'trung.tours.subtitle': '串联古都顺化、会安古镇、归仁芽庄海湾以及广平洞穴奇观。',
+
+            'trung.t06.duration': '4天3晚',
+            'trung.t06.location': '岘港 • 越南中部',
+            'trung.t06.title': '岘港 — 会安灯笼古镇与巴拿山佛手金桥',
+            'trung.t06.desc': '漫步灯笼古街与秋盆河放水灯，下榻美溪海滩五星度假村，清晨打卡云端佛手金桥。',
+            'trung.t06.spec1': '出发地：胡志明市',
+            'trung.t06.spec2': 'Indochine Oceanfront Resort 5★',
+            'trung.t06.tag1': '巴拿山金桥',
+            'trung.t06.tag2': '会安灯笼',
+            'trung.t06.priceOld': '¥2,629',
+            'trung.t06.priceCurrent': '¥2,397',
+
+            'trung.t07.duration': '5天4晚',
+            'trung.t07.location': '顺化 • 越南中部',
+            'trung.t07.title': '顺化 — 皇城古韵与香江宫廷雅乐之夜',
+            'trung.t07.desc': '探访阮朝皇城、启定皇陵与天姥寺，品鉴宫廷御膳，夜游香江龙舟聆听顺化雅乐。',
+            'trung.t07.spec1': '出发地：胡志明市',
+            'trung.t07.spec2': 'Azerai La Residence Hue 5★ & Pilgrimage Village 5★',
+            'trung.t07.tag1': '顺化皇城',
+            'trung.t07.tag2': '香江龙舟',
+            'trung.t07.priceOld': '¥2,997',
+            'trung.t07.priceCurrent': '¥2,654',
+
+            'trung.t08.duration': '4天3晚',
+            'trung.t08.location': '平定 • 富安',
+            'trung.t08.title': '归仁 — 富安：奇科海湾、风腰与玄武岩奇观',
+            'trung.t08.desc': '在清澈如镜的奇科海滩浮潜，漫步风腰海景步道赏落日，探访神奇玄武岩石盘滩。',
+            'trung.t08.spec1': '出发地：胡志明市',
+            'trung.t08.spec2': 'Anantara Quy Nhon Villas 5★ & Zannier Hotels Bai San Ho 5★',
+            'trung.t08.tag1': '奇科风腰',
+            'trung.t08.tag2': '石盘滩奇观',
+            'trung.t08.priceOld': '¥1,940',
+            'trung.t08.priceCurrent': '¥1,683',
+
+            'trung.t09.duration': '12天11晚',
+            'trung.t09.location': '庆和 • 大叻',
+            'trung.t09.title': '芽庄 — 天堂海湾、黑岛珊瑚保护区与大叻高原',
+            'trung.t09.desc': '乘游轮畅游世界最美海湾，在黑岛珊瑚保护区浮潜，体验特色泥浆浴并探访千年占婆古塔。',
+            'trung.t09.spec1': '出发地：胡志明市',
+            'trung.t09.spec2': 'Six Senses Ninh Van Bay 5★',
+            'trung.t09.tag1': '黑岛浮潜',
+            'trung.t09.tag2': '矿物泥浆浴',
+            'trung.t09.priceOld': '¥6,283',
+            'trung.t09.priceCurrent': '¥5,569',
+
+            'trung.t10.duration': '6天5晚',
+            'trung.t10.location': '广平 • 越南中部',
+            'trung.t10.title': '广平 — 峰牙溶洞王国、天堂洞与翠绿河滑索',
+            'trung.t10.desc': '惊叹天堂洞百万年钟乳奇观，乘船溯河探秘峰牙水洞，在翡翠色河流上体验高空滑索。',
+            'trung.t10.spec1': '出发地：胡志明市',
+            'trung.t10.spec2': 'Sun Spa Resort & Villas 5★',
+            'trung.t10.tag1': '天堂溶洞',
+            'trung.t10.tag2': '高空滑索',
+            'trung.t10.priceOld': '¥3,597',
+            'trung.t10.priceCurrent': '¥3,140',
+
+            'trung.food.eyebrow': '中越美食版图',
+            'trung.food.title': '醇厚鲜香的 <span class="text-italic-accent">中越美食精髓</span>',
+            'trung.food.subtitle': '香茅虾酱的浓郁风味、顺化宫廷御膳的雕琢工艺与阳光海湾的鲜甜海产在此交汇。',
+            'trung.food.m1Origin': '古都顺化',
+            'trung.food.m1Tag': '浓郁鲜香 • 宫廷风范',
+            'trung.food.m1Title': '顺化牛肉粉',
+            'trung.food.m1Desc': '红亮汤底融汇鲜香茅与顺化虾酱精华，配弹牙粗米线、牛腱、蟹肉丸与清爽芭蕉花丝。',
+            'trung.food.m1Note': '顺化古都享誉世界的头号美食名片',
+            'trung.food.m2Origin': '广南 • 岘港',
+            'trung.food.m2Tag': '浓醇鲜美 • 茶桂香草',
+            'trung.food.m2Title': '广南姜黄宽面 (Mi Quang)',
+            'trung.food.m2Desc': '金黄宽米面裹满浓郁虾肉卤汁，拌入酥脆烤芝麻米饼、花生碎与茶桂村有机香草。',
+            'trung.food.m2Note': '质朴却层次丰富的广南灵魂风味',
+            'trung.food.m3Origin': '会安古镇',
+            'trung.food.m3Tag': '弹牙酥脆 • 百年商港交融',
+            'trung.food.m3Title': '会安高楼面 (Cao Lau)',
+            'trung.food.m3Desc': '取古井水与海岛草木灰揉制出独特筋道面条，配蜜汁叉烧与金黄脆片，咸香入味。',
+            'trung.food.m3Note': '唯独在会安古街方能品尝到的十七世纪遗产风味',
+            'trung.food.m4Origin': '顺化 • 芽庄',
+            'trung.food.m4Tag': '玲珑精巧 • 碧海鲜甜',
+            'trung.food.m4Title': '顺化宫廷米糕',
+            'trung.food.m4Desc': '撒满金黄虾松的顺化萍饼、南饼、水晶饺，搭配中南海岸现捕炭烤龙虾、海胆与鲜鱼饼米线。',
+            'trung.food.m4Note': '兼收皇城巧思与海洋本真鲜甜的味觉盛宴',
+
+            'trung.culture.eyebrow': '世界遗产之路',
+            'trung.culture.title': '宫廷雅韵与 <span class="text-italic-accent">多元文明交汇</span>',
+            'trung.culture.subtitle': '越南世界遗产最密集的黄金走廊——阮朝皇城、会安商港与占婆圣地在此交相辉映。',
+            'trung.culture.c1Kicker': '联合国双遗产 • 顺化',
+            'trung.culture.c1Title': '顺化宫廷雅乐与古都建筑群',
+            'trung.culture.c1Desc': '作为阮朝143年帝都，顺化完整保存了威严皇城、紫禁城以及掩映于松林香江畔的帝王陵寝。在古雅宫苑之中，庄重悠扬的顺化宫廷雅乐缓缓奏响，引领旅人步入昔日王朝盛景。',
+            'trung.culture.c1Note': '<strong>推荐体验：</strong>在百年阅是堂聆听宫廷雅乐，夜乘龙舟于香江放飞祈福水灯。',
+            'trung.culture.c2Kicker': '百年商港 • 广南',
+            'trung.culture.c2Title': '会安古镇与手工丝绸灯笼艺术',
+            'trung.culture.c2Desc': '三角梅簇拥的明黄古宅、四百年来远桥与万盏手工丝绸灯笼，绘就越、日、华文化交融的绝美画卷。夜幕降临秋盆河畔，灯影摇曳的古镇静谧浪漫如诗。',
+            'trung.culture.c2Note': '<strong>推荐体验：</strong>跟随会安老匠人亲手制作竹骨丝绸灯笼，泛舟欣赏古镇璀璨灯火。',
+            'trung.culture.c3Kicker': '古国遗风与民俗 • 中部海岸',
+            'trung.culture.c3Title': '美山占婆塔遗址与中部牌艺民歌',
+            'trung.culture.c3Desc': '深谷之中的美山圣地与婆那加占婆塔以神秘无灰浆红砖工艺及曼妙飞天舞，诉说千年占婆王国传奇；而沿海热闹诙谐的联合国非遗“牌艺民歌”，更凝聚着中部百姓乐观淳朴的温情。',
+            'trung.culture.c3Note': '<strong>推荐体验：</strong>清晨在美山古塔下观赏占婆飞天舞，夜晚在会安广场参与趣味牌艺互动。',
+
+            'trung.fest.eyebrow': '四季海岸盛会',
+            'trung.fest.title': '绚烂多彩的 <span class="text-italic-accent">中越传统与国际节庆</span>',
+            'trung.fest.subtitle': '从瀚江国际烟花到会安满月灯笼夜与顺化皇宫盛典，四季皆精彩。',
+            'trung.fest.f1Time': '每年4月 – 6月',
+            'trung.fest.f1Loc': '顺化 • 承天顺化',
+            'trung.fest.f1Title': '顺化艺术节 — 皇宫之夜与奥黛大秀',
+            'trung.fest.f1Desc': '国际级文化盛会，重现阮朝皇宫华彩、奥黛霓裳巡游与精致宫廷盛宴。',
+            'trung.fest.f2Time': '每年6月 – 7月',
+            'trung.fest.f2Loc': '瀚江 • 岘港',
+            'trung.fest.f2Title': '岘港国际烟花节 (DIFF)',
+            'trung.fest.f2Desc': '全球顶尖烟花团队齐聚瀚江畔，以音乐与光影点亮整个夏日夜空。',
+            'trung.fest.f3Time': '每月农历十四',
+            'trung.fest.f3Loc': '古镇 • 会安',
+            'trung.fest.f3Title': '会安满月灯笼与水灯节',
+            'trung.fest.f3Desc': '全城熄灭电灯，万盏丝绸灯笼与秋盆河水灯交相辉映，宛若穿越回十七世纪古港。',
+            'trung.fest.f4Time': '农历正月至三月',
+            'trung.fest.f4Loc': '岘港 • 芽庄 • 归仁',
+            'trung.fest.f4Title': '沿海求鱼节 — 海洋祈福大典',
+            'trung.fest.f4Desc': '渔民世代相传的海上盛会，包含迎鲸鱼神仪式、划桨民歌与热闹龙舟竞渡。'
+          }
+        });
+      }
+
+      function syncTitle() {
+        if (typeof window.t === 'function') {
+          document.title = window.t('trung.pageTitle', document.title);
+        }
+      }
+      syncTitle();
+      window.addEventListener('languageChanged', syncTitle);
+
+      const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+      if (!prefersReducedMotion && window.matchMedia('(pointer: fine)').matches) {
+        document.querySelectorAll('#regional-tours-section .tour-card').forEach((card) => {
+          card.addEventListener('mousemove', (e) => {
+            const rect = card.getBoundingClientRect();
+            const x = e.clientX - rect.left;
+            const y = e.clientY - rect.top;
+            card.style.setProperty('--mouse-x', `${x}px`);
+            card.style.setProperty('--mouse-y', `${y}px`);
+            const rotateY = ((x / rect.width) - 0.5) * 4.5;
+            const rotateX = ((y / rect.height) - 0.5) * -4.5;
+            card.style.transform = `perspective(900px) rotateX(${rotateX}deg) rotateY(${rotateY}deg) translateY(-6px)`;
+          });
+          card.addEventListener('mouseleave', () => { card.style.transform = ''; });
+        });
+      }
+
+      const heroImg = document.querySelector('.region-hero-img');
+      if (heroImg && !prefersReducedMotion) {
+        let parallaxTicking = false;
+        window.addEventListener('scroll', () => {
+          if (parallaxTicking) return;
+          parallaxTicking = true;
+          requestAnimationFrame(() => {
+            const offset = Math.min(window.scrollY * 0.22, 120);
+            heroImg.style.transform = `translate3d(0, ${offset}px, 0) scale(1.06)`;
+            parallaxTicking = false;
+          });
+        }, { passive: true });
+      }
+
+      document.querySelectorAll('.tour-wishlist-btn').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const active = btn.classList.toggle('is-active');
+          if (typeof window.showToast === 'function' && typeof window.t === 'function') {
+            window.showToast(window.t(active ? 'toast.wishlistAdded' : 'toast.wishlistRemoved'), active ? 'success' : 'info');
+          }
+        });
+      });
+
+      document.querySelectorAll('#regional-tours-section .btn-add-to-cart').forEach((btn) => {
+        btn.addEventListener('click', (event) => {
+          if (event.defaultPrevented) return;
+          btn.style.transform = 'scale(0.9)';
+          setTimeout(() => (btn.style.transform = ''), 160);
+          if (typeof window.showToast === 'function' && typeof window.t === 'function') {
+            window.showToast(window.t('toast.addedToCart'), 'success');
+          }
+        });
+      });
+    })();
+  </script>
+</body>
+</html>

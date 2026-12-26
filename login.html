@@ -1,0 +1,502 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Đăng nhập tài khoản AZURE VIETNAM để quản lý hành trình và nhận ưu đãi độc quyền." />
+  <title>Đăng Nhập | AZURE VIETNAM</title>
+
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/pages.css" />
+</head>
+
+<body data-page="login" data-root="">
+  <div class="auth-page">
+    <aside class="auth-visual">
+      <img
+        src="assets/images/login/p1.png"
+        alt="Vịnh Hạ Long Việt Nam"
+        class="auth-visual-bg"
+      />
+      <div class="auth-visual-overlay" aria-hidden="true"></div>
+
+      <div class="auth-visual-top">
+        <a href="index.html" class="brand-logo" aria-label="AZURE VIETNAM">
+          <span class="brand-mark" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+              <path d="M12 2L14.8 8.6L22 9.4L16.5 14L18.2 21L12 17.3L5.8 21L7.5 14L2 9.4L9.2 8.6L12 2Z" />
+            </svg>
+          </span>
+          <span class="brand-text">
+            <span class="brand-name" data-i18n="brand.name">AZURE VIETNAM</span>
+            <span class="brand-tagline" data-i18n="brand.tagline">Hành Trình Tinh Hoa</span>
+          </span>
+        </a>
+
+        <div class="auth-lang-pills" role="group" aria-label="Chọn ngôn ngữ">
+          <button type="button" class="auth-lang-btn lang-option is-active" data-lang="vi">VI</button>
+          <button type="button" class="auth-lang-btn lang-option" data-lang="en">EN</button>
+          <button type="button" class="auth-lang-btn lang-option" data-lang="zh">ZH</button>
+        </div>
+      </div>
+
+      <div class="auth-visual-bottom">
+        <span class="auth-quote-mark" aria-hidden="true">“</span>
+        <p class="auth-quote-text" data-i18n="auth.login.quote">
+          Mỗi chuyến đi qua dải đất hình chữ S là một lần ta chạm vào vẻ đẹp nguyên bản của thiên nhiên và lòng hiếu khách nồng hậu.
+        </p>
+        <p class="auth-quote-author" data-i18n="auth.login.quoteAuthor">AZURE VIETNAM • Di Sản &amp; Trải Nghiệm</p>
+        <div class="auth-dots" aria-hidden="true">
+          <span class="auth-dot is-active"></span>
+          <span class="auth-dot"></span>
+          <span class="auth-dot"></span>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Form đăng nhập -->
+    <main class="auth-form-panel">
+      <div class="auth-form-container">
+        <a href="index.html" class="auth-back-link" data-i18n="auth.backHome">← Về trang chủ</a>
+
+        <h1 class="auth-heading" data-i18n="auth.login.title">Chào Mừng Trở Lại</h1>
+        <p class="auth-subheading" data-i18n="auth.login.subtitle">
+          Đăng nhập để tiếp tục lên kế hoạch cho hành trình Việt Nam của bạn.
+        </p>
+
+        <form id="login-form" novalidate>
+          <div class="auth-field">
+            <label for="login-email" class="auth-label" data-i18n="auth.emailOrPhone">Email hoặc Số điện thoại</label>
+            <div class="auth-input-wrap">
+              <svg class="auth-input-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true">
+                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+                <polyline points="22,6 12,13 2,6" />
+              </svg>
+              <input
+                type="text"
+                id="login-email"
+                name="email"
+                class="auth-input"
+                autocomplete="username"
+                data-i18n-placeholder="auth.emailPlaceholder"
+                placeholder="name@example.com hoặc 09xx..."
+                required
+              />
+            </div>
+            <span id="login-email-error" class="auth-field-error" role="alert"></span>
+          </div>
+
+          <div class="auth-field">
+            <label for="login-password" class="auth-label" data-i18n="auth.password">Mật khẩu</label>
+            <div class="auth-input-wrap">
+              <svg class="auth-input-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true">
+                <rect x="3" y="11" width="18" height="11" rx="2" ry="2" />
+                <path d="M7 11V7a5 5 0 0 1 10 0v4" />
+              </svg>
+              <input
+                type="password"
+                id="login-password"
+                name="password"
+                class="auth-input"
+                autocomplete="current-password"
+                data-i18n-placeholder="auth.passwordPlaceholder"
+                placeholder="Nhập mật khẩu của bạn"
+                required
+              />
+              <button type="button" class="auth-eye-btn" data-toggle-password="login-password" aria-label="Ẩn/hiện mật khẩu">
+                <svg class="eye-on" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z" /><circle cx="12" cy="12" r="3" /></svg>
+                <svg class="eye-off" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M17.94 17.94A10.07 10.07 0 0 1 12 20c-7 0-11-8-11-8a18.45 18.45 0 0 1 5.06-5.94M9.9 4.24A9.12 9.12 0 0 1 12 4c7 0 11 8 11 8a18.5 18.5 0 0 1-2.16 3.19m-6.72-1.07a3 3 0 1 1-4.24-4.24" /><line x1="1" y1="1" x2="23" y2="23" /></svg>
+              </button>
+            </div>
+            <span id="login-password-error" class="auth-field-error" role="alert"></span>
+          </div>
+
+          <div class="auth-row-between">
+            <label class="auth-checkbox-label">
+              <input type="checkbox" id="login-remember" name="remember" />
+              <span data-i18n="auth.remember">Ghi nhớ đăng nhập</span>
+            </label>
+            <button type="button" id="btn-open-forgot" class="auth-link" data-i18n="auth.forgot">
+              Quên mật khẩu?
+            </button>
+          </div>
+
+          <div id="login-error-msg" class="form-error" style="display: none;"></div>
+
+          <button type="submit" id="btn-login-submit" class="btn btn-primary auth-submit-btn" data-i18n="nav.login">
+            Đăng nhập
+          </button>
+        </form>
+
+        <div class="auth-divider" data-i18n="auth.orContinue">Hoặc tiếp tục với</div>
+
+        <div class="auth-social-grid">
+          <button type="button" class="auth-social-btn" id="btn-login-google">
+            <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path fill="#EA4335" d="M12 10.2v3.9h5.5c-.2 1.3-1.5 3.8-5.5 3.8-3.3 0-6-2.7-6-6s2.7-6 6-6c1.9 0 3.1.8 3.8 1.5l2.6-2.5C16.7 3.3 14.6 2.4 12 2.4 6.7 2.4 2.4 6.7 2.4 12s4.3 9.6 9.6 9.6c5.5 0 9.2-3.9 9.2-9.4 0-.6-.1-1.1-.2-1.6H12z" /></svg>
+            <span>Google</span>
+          </button>
+          <button type="button" class="auth-social-btn" id="btn-login-facebook">
+            <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path fill="#1877F2" d="M22 12a10 10 0 1 0-11.6 9.9v-7h-2.4V12h2.4V9.8c0-2.4 1.4-3.7 3.6-3.7 1 0 2.1.2 2.1.2v2.3h-1.2c-1.2 0-1.5.7-1.5 1.5V12h2.6l-.4 2.9h-2.2v7A10 10 0 0 0 22 12z" /></svg>
+            <span>Facebook</span>
+          </button>
+        </div>
+
+        <p class="auth-switch-text">
+          <span data-i18n="auth.noAccount">Chưa có tài khoản?</span>
+          <a href="register.html" class="auth-link" data-i18n="auth.registerNow">Đăng ký ngay</a>
+        </p>
+      </div>
+    </main>
+  </div>
+
+  <div id="forgot-modal" class="auth-modal-overlay" role="dialog" aria-modal="true" aria-hidden="true">
+    <div class="auth-modal-card">
+      <div class="auth-modal-head">
+        <h2 class="auth-modal-title" data-i18n="auth.forgotTitle">Khôi Phục Mật Khẩu</h2>
+        <button type="button" id="btn-close-forgot" class="auth-modal-close" aria-label="Đóng">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><line x1="18" y1="6" x2="6" y2="18" /><line x1="6" y1="6" x2="18" y2="18" /></svg>
+        </button>
+      </div>
+      <p class="auth-modal-desc" data-i18n="auth.forgotDesc">
+        Nhập địa chỉ email đã đăng ký, chúng tôi sẽ gửi liên kết đặt lại mật khẩu cho bạn.
+      </p>
+      <form id="forgot-password-form" novalidate>
+        <div class="auth-field">
+          <label for="forgot-email" class="auth-label" data-i18n="auth.emailLabel">Địa chỉ Email</label>
+          <div class="auth-input-wrap">
+            <svg class="auth-input-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" /><polyline points="22,6 12,13 2,6" /></svg>
+            <input type="email" id="forgot-email" class="auth-input" data-i18n-placeholder="auth.forgotPlaceholder" placeholder="Nhập email của bạn..." required />
+          </div>
+        </div>
+        <button type="submit" class="btn btn-primary auth-submit-btn" data-i18n="auth.forgotSubmit">
+          Gửi liên kết khôi phục
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <script src="js/lang.js"></script>
+  <script src="js/main.js"></script>
+  <script>
+    (function () {
+      'use strict';
+
+      if (typeof window.registerTranslations === 'function') {
+        window.registerTranslations({
+          vi: {
+            'auth.login.pageTitle': 'Đăng Nhập | AZURE VIETNAM',
+            'auth.backHome': '← Về trang chủ',
+            'auth.login.quote': 'Mỗi chuyến đi qua dải đất hình chữ S là một lần ta chạm vào vẻ đẹp nguyên bản của thiên nhiên và lòng hiếu khách nồng hậu.',
+            'auth.login.quoteAuthor': 'AZURE VIETNAM • Di Sản & Trải Nghiệm',
+            'auth.login.title': 'Chào Mừng Trở Lại',
+            'auth.login.subtitle': 'Đăng nhập để tiếp tục lên kế hoạch cho hành trình Việt Nam của bạn.',
+            'auth.emailOrPhone': 'Email hoặc Số điện thoại',
+            'auth.emailPlaceholder': 'name@example.com hoặc 09xx...',
+            'auth.password': 'Mật khẩu',
+            'auth.passwordPlaceholder': 'Nhập mật khẩu của bạn',
+            'auth.remember': 'Ghi nhớ đăng nhập',
+            'auth.forgot': 'Quên mật khẩu?',
+            'auth.orContinue': 'Hoặc tiếp tục với',
+            'auth.noAccount': 'Chưa có tài khoản?',
+            'auth.registerNow': 'Đăng ký ngay',
+            'auth.forgotTitle': 'Khôi Phục Mật Khẩu',
+            'auth.forgotDesc': 'Nhập địa chỉ email đã đăng ký, chúng tôi sẽ gửi liên kết đặt lại mật khẩu cho bạn.',
+            'auth.emailLabel': 'Địa chỉ Email',
+            'auth.forgotPlaceholder': 'Nhập email của bạn...',
+            'auth.forgotSubmit': 'Gửi liên kết khôi phục',
+            'auth.forgotSuccess': 'Đã gửi hướng dẫn khôi phục mật khẩu tới email của bạn!',
+            'auth.err.accountRequired': 'Vui lòng nhập email hoặc số điện thoại.',
+            'auth.err.emailInvalid': 'Địa chỉ email không đúng định dạng (VD: name@example.com).',
+            'auth.err.phoneInvalid': 'Số điện thoại Việt Nam không hợp lệ (cần đủ 10 số, đầu 03/05/07/08/09 hoặc +84).',
+            'auth.err.accountInvalid': 'Vui lòng nhập đúng định dạng email hoặc số điện thoại Việt Nam hợp lệ.',
+            'auth.err.pwdRequired': 'Vui lòng nhập mật khẩu.',
+            'auth.err.pwdShort': 'Mật khẩu phải có ít nhất 6 ký tự.',
+            'auth.err.accountNotFound': 'Tài khoản chưa được đăng ký. Vui lòng đăng ký trước.',
+            'auth.err.wrongPassword': 'Mật khẩu không chính xác.',
+            'auth.login.prefillHint': 'Đăng ký thành công! Vui lòng nhập mật khẩu để đăng nhập.'
+          },
+          en: {
+            'auth.login.pageTitle': 'Sign In | AZURE VIETNAM',
+            'auth.backHome': '← Back to Home',
+            'auth.login.quote': 'Every journey along Vietnam’s S-shaped coast brings you closer to timeless landscapes and heartfelt hospitality.',
+            'auth.login.quoteAuthor': 'AZURE VIETNAM • Heritage & Journeys',
+            'auth.login.title': 'Welcome Back',
+            'auth.login.subtitle': 'Sign in to continue planning your curated Vietnamese getaway.',
+            'auth.emailOrPhone': 'Email or Phone Number',
+            'auth.emailPlaceholder': 'name@example.com or +84...',
+            'auth.password': 'Password',
+            'auth.passwordPlaceholder': 'Enter your password',
+            'auth.remember': 'Remember me',
+            'auth.forgot': 'Forgot password?',
+            'auth.orContinue': 'Or continue with',
+            'auth.noAccount': 'Don’t have an account?',
+            'auth.registerNow': 'Sign up now',
+            'auth.forgotTitle': 'Reset Password',
+            'auth.forgotDesc': 'Enter your registered email address and we will send you a password reset link.',
+            'auth.emailLabel': 'Email Address',
+            'auth.forgotPlaceholder': 'Enter your email...',
+            'auth.forgotSubmit': 'Send Reset Link',
+            'auth.forgotSuccess': 'Password recovery instructions have been sent to your email!',
+            'auth.err.accountRequired': 'Please enter your email address or phone number.',
+            'auth.err.emailInvalid': 'Please enter a valid email address (e.g. name@example.com).',
+            'auth.err.phoneInvalid': 'Please enter a valid 10-digit Vietnamese phone number (03/05/07/08/09 or +84).',
+            'auth.err.accountInvalid': 'Please enter a valid email address or Vietnamese phone number.',
+            'auth.err.pwdRequired': 'Please enter your password.',
+            'auth.err.pwdShort': 'Password must be at least 6 characters long.',
+            'auth.err.accountNotFound': 'Account is not registered. Please sign up first.',
+            'auth.err.wrongPassword': 'Incorrect password.',
+            'auth.login.prefillHint': 'Registration successful! Please enter your password to sign in.'
+          },
+          zh: {
+            'auth.login.pageTitle': '登录 | AZURE VIETNAM',
+            'auth.backHome': '← 返回首页',
+            'auth.login.quote': '纵贯越南S形海岸线的每一次出发，都是一场与原真自然和淳朴温情的深度邂逅。',
+            'auth.login.quoteAuthor': 'AZURE VIETNAM • 遗产与臻选之旅',
+            'auth.login.title': '欢迎回来',
+            'auth.login.subtitle': '登录您的账号，继续规划专属越南奢华之旅。',
+            'auth.emailOrPhone': '电子邮箱或手机号',
+            'auth.emailPlaceholder': 'name@example.com 或手机号...',
+            'auth.password': '密码',
+            'auth.passwordPlaceholder': '请输入您的密码',
+            'auth.remember': '记住登录状态',
+            'auth.forgot': '忘记密码？',
+            'auth.orContinue': '或使用以下方式继续',
+            'auth.noAccount': '还没有账号？',
+            'auth.registerNow': '立即注册',
+            'auth.forgotTitle': '找回密码',
+            'auth.forgotDesc': '请输入您注册时使用的电子邮箱，我们将为您发送重置密码链接。',
+            'auth.emailLabel': '电子邮箱',
+            'auth.forgotPlaceholder': '请输入您的邮箱...',
+            'auth.forgotSubmit': '发送重置链接',
+            'auth.forgotSuccess': '密码重置指引已发送至您的邮箱！',
+            'auth.err.accountRequired': '请输入电子邮箱或手机号码。',
+            'auth.err.emailInvalid': '电子邮箱格式不正确（例如：name@example.com）。',
+            'auth.err.phoneInvalid': '请输入有效的10位越南手机号（03/05/07/08/09 或 +84 开头）。',
+            'auth.err.accountInvalid': '请输入格式正确的电子邮箱或越南手机号码。',
+            'auth.err.pwdRequired': '请输入您的密码。',
+            'auth.err.pwdShort': '密码长度至少为 6 位字符。',
+            'auth.err.accountNotFound': '该账号尚未注册，请先注册账号。',
+            'auth.err.wrongPassword': '密码不正确。',
+            'auth.login.prefillHint': '注册成功！请输入密码登录您的账号。'
+          }
+        });
+      }
+
+      function syncTitle() {
+        if (typeof window.t === 'function') document.title = window.t('auth.login.pageTitle', document.title);
+      }
+      syncTitle();
+      window.addEventListener('languageChanged', syncTitle);
+
+      document.querySelectorAll('[data-toggle-password]').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const input = document.getElementById(btn.dataset.togglePassword);
+          if (!input) return;
+          const isPassword = input.type === 'password';
+          input.type = isPassword ? 'text' : 'password';
+          btn.classList.toggle('is-visible', isPassword);
+        });
+      });
+
+      const forgotModal = document.getElementById('forgot-modal');
+      function openForgot() {
+        forgotModal?.classList.add('is-open');
+        forgotModal?.setAttribute('aria-hidden', 'false');
+      }
+      function closeForgot() {
+        forgotModal?.classList.remove('is-open');
+        forgotModal?.setAttribute('aria-hidden', 'true');
+      }
+
+      document.getElementById('btn-open-forgot')?.addEventListener('click', openForgot);
+      document.getElementById('btn-close-forgot')?.addEventListener('click', closeForgot);
+      forgotModal?.addEventListener('click', (e) => { if (e.target === forgotModal) closeForgot(); });
+      document.addEventListener('keydown', (e) => { if (e.key === 'Escape') closeForgot(); });
+
+      const EMAIL_REGEX = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
+      const VN_PHONE_REGEX = /^(0|\+84|84)(3|5|7|8|9)\d{8}$/;
+      const USERS_STORAGE_KEY = 'azure_vietnam_users';
+      const PREFILL_KEY = 'azure_prefill_login';
+
+      function tr(key, fallback) {
+        return typeof window.t === 'function' ? window.t(key, fallback) : (fallback || key);
+      }
+
+      function normalizePhone(raw) {
+        const cleaned = String(raw || '').replace(/[\s.\-()]+/g, '');
+        if (!VN_PHONE_REGEX.test(cleaned)) return '';
+        if (cleaned.startsWith('+84')) return '0' + cleaned.slice(3);
+        if (cleaned.startsWith('84')) return '0' + cleaned.slice(2);
+        return cleaned;
+      }
+
+      function getSavedUsers() {
+        try {
+          const list = JSON.parse(sessionStorage.getItem(USERS_STORAGE_KEY) || '[]');
+          return Array.isArray(list) ? list : [];
+        } catch (e) {
+          return [];
+        }
+      }
+
+      function setFieldError(inputEl, errorEl, errKey) {
+        if (inputEl) inputEl.classList.add('is-invalid');
+        if (errorEl) {
+          errorEl.dataset.errKey = errKey;
+          errorEl.textContent = tr(errKey);
+          errorEl.classList.add('is-visible');
+        }
+      }
+
+      function clearFieldError(inputEl, errorEl) {
+        if (inputEl) inputEl.classList.remove('is-invalid');
+        if (errorEl) {
+          delete errorEl.dataset.errKey;
+          errorEl.textContent = '';
+          errorEl.classList.remove('is-visible');
+        }
+      }
+
+      const loginForm = document.getElementById('login-form');
+      const loginAccountInput = document.getElementById('login-email');
+      const loginAccountErr = document.getElementById('login-email-error');
+      const loginPwdInput = document.getElementById('login-password');
+      const loginPwdErr = document.getElementById('login-password-error');
+      const loginGlobalErr = document.getElementById('login-error-msg');
+
+      function refreshVisibleErrors() {
+        document.querySelectorAll('.auth-field-error.is-visible[data-err-key]').forEach((el) => {
+          el.textContent = tr(el.dataset.errKey);
+        });
+        if (loginGlobalErr && loginGlobalErr.style.display !== 'none' && loginGlobalErr.dataset.errKey) {
+          loginGlobalErr.textContent = tr(loginGlobalErr.dataset.errKey);
+        }
+      }
+      window.addEventListener('languageChanged', refreshVisibleErrors);
+
+      loginAccountInput?.addEventListener('input', () => {
+        clearFieldError(loginAccountInput, loginAccountErr);
+        if (loginGlobalErr) loginGlobalErr.style.display = 'none';
+      });
+
+      loginPwdInput?.addEventListener('input', () => {
+        clearFieldError(loginPwdInput, loginPwdErr);
+        if (loginGlobalErr) loginGlobalErr.style.display = 'none';
+      });
+
+      try {
+        const prefillAccount = sessionStorage.getItem(PREFILL_KEY);
+        if (prefillAccount && loginAccountInput) {
+          sessionStorage.removeItem(PREFILL_KEY);
+          loginAccountInput.value = prefillAccount;
+          setTimeout(() => {
+            loginPwdInput?.focus();
+            if (typeof window.showToast === 'function') {
+              window.showToast(tr('auth.login.prefillHint'), 'success');
+            }
+          }, 120);
+        }
+      } catch (e) {}
+
+      document.getElementById('forgot-password-form')?.addEventListener('submit', (e) => {
+        e.preventDefault();
+        const forgotInput = document.getElementById('forgot-email');
+        const email = forgotInput ? forgotInput.value.trim() : '';
+        if (!email || !EMAIL_REGEX.test(email)) {
+          forgotInput?.classList.add('is-invalid');
+          forgotInput?.focus();
+          if (typeof window.showToast === 'function') window.showToast(tr('auth.err.emailInvalid'), 'warning');
+          return;
+        }
+        forgotInput?.classList.remove('is-invalid');
+        closeForgot();
+        e.target.reset();
+        if (typeof window.showToast === 'function') window.showToast(tr('auth.forgotSuccess'), 'success');
+      });
+
+      document.getElementById('forgot-email')?.addEventListener('input', function () {
+        this.classList.remove('is-invalid');
+      });
+
+      loginForm?.addEventListener('submit', (e) => {
+        e.preventDefault();
+        clearFieldError(loginAccountInput, loginAccountErr);
+        clearFieldError(loginPwdInput, loginPwdErr);
+        if (loginGlobalErr) {
+          loginGlobalErr.style.display = 'none';
+          delete loginGlobalErr.dataset.errKey;
+        }
+
+        const rawAccount = (loginAccountInput?.value || '').trim();
+        if (loginAccountInput) loginAccountInput.value = rawAccount;
+        const password = loginPwdInput?.value || '';
+
+        let firstInvalid = null;
+        let accountType = '';
+        let normalizedPhone = '';
+
+        if (!rawAccount) {
+          setFieldError(loginAccountInput, loginAccountErr, 'auth.err.accountRequired');
+          firstInvalid = firstInvalid || loginAccountInput;
+        } else if (rawAccount.includes('@')) {
+          if (!EMAIL_REGEX.test(rawAccount)) {
+            setFieldError(loginAccountInput, loginAccountErr, 'auth.err.emailInvalid');
+            firstInvalid = firstInvalid || loginAccountInput;
+          } else {
+            accountType = 'email';
+          }
+        } else if (/^[\d+\s.\-()]+$/.test(rawAccount)) {
+          normalizedPhone = normalizePhone(rawAccount);
+          if (!normalizedPhone) {
+            setFieldError(loginAccountInput, loginAccountErr, 'auth.err.phoneInvalid');
+            firstInvalid = firstInvalid || loginAccountInput;
+          } else {
+            accountType = 'phone';
+          }
+        } else {
+          setFieldError(loginAccountInput, loginAccountErr, 'auth.err.accountInvalid');
+          firstInvalid = firstInvalid || loginAccountInput;
+        }
+
+        if (!password) {
+          setFieldError(loginPwdInput, loginPwdErr, 'auth.err.pwdRequired');
+          firstInvalid = firstInvalid || loginPwdInput;
+        } else if (password.length < 6) {
+          setFieldError(loginPwdInput, loginPwdErr, 'auth.err.pwdShort');
+          firstInvalid = firstInvalid || loginPwdInput;
+        }
+
+        if (firstInvalid) {
+          firstInvalid.focus();
+          return;
+        }
+
+        const users = getSavedUsers();
+        const matchedUser = users.find((u) => {
+          if (accountType === 'email') {
+            return String(u.email || '').toLowerCase() === rawAccount.toLowerCase();
+          }
+          return normalizePhone(u.phone) === normalizedPhone;
+        });
+
+        if (!matchedUser) {
+          setFieldError(loginAccountInput, loginAccountErr, 'auth.err.accountNotFound');
+          loginAccountInput?.focus();
+          return;
+        }
+
+        if (matchedUser.password !== password) {
+          setFieldError(loginPwdInput, loginPwdErr, 'auth.err.wrongPassword');
+          loginPwdInput?.focus();
+          return;
+        }
+
+        const displayName = matchedUser.fullname || rawAccount;
+        sessionStorage.setItem('tenDangNhap', displayName);
+        window.location.href = 'index.html';
+      });
+
+    })();
+  </script>
+</body>
+</html>
